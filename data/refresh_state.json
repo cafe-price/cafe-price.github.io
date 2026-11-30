@@ -12638,24 +12638,24 @@
       }
     },
     "9579630009": {
-      "lastAttemptAt": "2026-11-29 12:11 KST",
-      "attempts": 3,
+      "lastAttemptAt": "2026-11-30 15:31 KST",
+      "attempts": 4,
       "query": "녹차수도보성 산 녹차 티백 1.2g 50개입 1개",
-      "status": "api_error",
-      "consecutiveMisses": 1,
+      "status": "ok",
+      "consecutiveMisses": 0,
       "lookup": {
         "productId": "9579630009",
         "vendorItemId": "95538613030",
         "itemId": "28594840571",
         "productName": "녹차수도보성 산 녹차 티백, 1.2g, 50개입, 1개",
-        "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9579630009&itemId=28594840571&vendorItemId=95538613030&traceid=V0-153-793451df89cdd929&clickBeacon=88833210-eb4b-11f1-99a0-23c2e610bde6%7E3&requestid=20261129014826989323608010&token=31850C%7CMIXED&pt=1&slot=4",
+        "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9579630009&itemId=28594840571&vendorItemId=95538613030&traceid=V0-153-793451df89cdd929&clickBeacon=a3950af0-ec87-11f1-a756-bceb1b445fc1%7E3&requestid=20261130153113371172785632&token=31850C%7CMIXED&pt=1&slot=5",
         "canonicalUrl": "https://www.coupang.com/vp/products/9579630009?itemId=28594840571&vendorItemId=95538613030",
-        "lastSuccessAt": "2026-11-29 01:48 KST",
+        "lastSuccessAt": "2026-11-30 15:31 KST",
         "queries": [
           {
             "query": "녹차수도보성 산 녹차 티백 1.2g 50개입 1개",
-            "lastSuccessAt": "2026-11-29 01:48 KST",
-            "successes": 2
+            "lastSuccessAt": "2026-11-30 15:31 KST",
+            "successes": 3
           },
           {
             "query": "녹차수도보성 보성 산 녹차 티백 1.2g 100개입 1개",
@@ -72316,10 +72316,40 @@
         "observedIds": [],
         "newTodayIds": [],
         "apiStatus": "error"
+      },
+      {
+        "at": "2026-11-30 15:31 KST",
+        "query": "녹차수도보성 산 녹차 티백 1.2g 50개입 1개",
+        "strategy": "recovery_probe",
+        "targetId": "9579630009",
+        "status": "ok",
+        "observedIds": [
+          "9579630009"
+        ],
+        "newTodayIds": [
+          "9579630009"
+        ],
+        "apiStatus": "ok",
+        "returnedCount": 5,
+        "sameProductOffers": [
+          {
+            "productId": "9579630009",
+            "vendorItemId": "95538613030",
+            "productName": "녹차수도보성 산 녹차 티백, 1.2g, 50개입, 1개",
+            "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9579630009&itemId=28594840571&vendorItemId=95538613030&traceid=V0-153-793451df89cdd929&clickBeacon=a3950af0-ec87-11f1-a756-bceb1b445fc1%7E3&requestid=20261130153113371172785632&token=31850C%7CMIXED&pt=1&slot=5",
+            "price": 4850,
+            "isRocket": true
+          }
+        ]
       }
     ]
   },
-  "blockedUntil": "2026-11-30 12:12 KST",
-  "apiPaused": true,
-  "pauseReason": "Invalid or error API response"
+  "recoveryHistory": [
+    {
+      "at": "2026-11-30 15:31 KST",
+      "previousReason": "Invalid or error API response",
+      "previousBlockedUntil": "2026-11-30 12:12 KST",
+      "githubRunId": "46366877764"
+    }
+  ]
 }

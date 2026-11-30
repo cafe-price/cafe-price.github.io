@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 12:11 KST",
+  "updatedAt": "2026-11-30 15:31 KST",
   "source": "git snapshots",
   "products": {
     "8436480488": {
@@ -50660,15 +50660,20 @@
           "at": "2026-11-29 01:48 KST",
           "price": 4850,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-11-30 15:31 KST",
+          "price": 4850,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95538613030",
-      "priceCount": 9,
+      "priceCount": 10,
       "avgPrice": 4850,
       "minPrice": 4850,
       "maxPrice": 4850,
       "lastPrice": 4850,
-      "lastAt": "2026-11-29 01:48 KST",
+      "lastAt": "2026-11-30 15:31 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -50725,9 +50730,17 @@
           4850,
           4850,
           1
+        ],
+        [
+          "2026-11-30",
+          4850,
+          4850,
+          4850,
+          4850,
+          1
         ]
       ],
-      "uniqueDays": 7
+      "uniqueDays": 8
     },
     "8504992601": {
       "productName": "미세플라스틱 없는 생분해필터 미담식품 결명자차 삼각티백, 1개, 100개입, 1g",

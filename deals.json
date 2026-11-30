@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-11-29 12:11 KST",
+  "updatedAt": "2026-11-30 15:31 KST",
   "statsAt": "2026-11-25 13:05 KST",
   "notice": "",
   "watchlist": [],
@@ -33110,8 +33110,8 @@
       "vendorItemId": "95538613030",
       "productName": "녹차수도보성 산 녹차 티백, 1.2g, 50개입, 1개",
       "productPrice": 4850,
-      "productImage": "https://ads-partners.coupang.com/image1/8GlumGAPEpqT0es88ODZcTsaCc0XfUOJbNXrUzdL2OHygTdiGTR-w_By7-cTxPUxvBXtT_97igtPVdZ6nfTU3TN8aXk1mr2gRMZVNjzys9sS5Pb8CydXAa37KX0Bft3gRkTGTys2N7b8U3jdt1FABPqBplNU_qa30EY9TnrLYG3es7-8_XwpUgWQ_4xEgAQXxAACHG74M_drwPpuVmo93cVa3PTUOp98eVQbzrzqQSBoZwZMMWI2pOpY3qKBrIrmEkPW4V606RALZcKMWnA75weLt51Hv-y7ztxzz4peVwz6ypkUHo2iBadfUBVJg0pREzUJPd7gM6MsIHVzggXpa6BRmI27ewCXCpksgTvhJGcukarMTi6VgKqZlr0AhEz8CTeHygHi2hOGqJeR-xH0vD2ATMls_oBgoF8I5PXaBcx7A2LnfGjQuIP6rHOrobmErSss-jJSeQ6pZR_IpYn6sA9b8j7YXDZ_9zU0Rltvqz8UDbqE0IsHHwPmXbAzhpczbRG_z3yMw9u2S3J9VHbjQA==",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9579630009&itemId=28594840571&vendorItemId=95538613030&traceid=V0-153-793451df89cdd929&clickBeacon=88833210-eb4b-11f1-99a0-23c2e610bde6%7E3&requestid=20261129014826989323608010&token=31850C%7CMIXED&pt=1&slot=4",
+      "productImage": "https://ads-partners.coupang.com/image1/KVj6bmpvn3j1gEZMKdlD3cNn0I3bhserAe0q71BOA-T-YbcSfkQ1qxqh1c_PHBZi72xySHDNW2ycuMvpIxoUyNuF43bKYCIs3wrcB5BYNihPcUv-jAF3GyNUzj0F1kdAj3fpcdTfSv3tk1Lg_IkrTSu2gDOUTmmjnb8gjLSqEMM5p95Ga-uAy1mWiqgCvVVAvXtyF8dl5bX5ly5erI7UBYTXuOHTQd1LH80ZnExEaVSUu7Vwg3B8AZw_syFc8qT-QrUq2-mbTCMWjEkEgga064P-1XhruUinrms5BRZ-LyXU_7laDKg2gbcUEM2YR-5QOrbVtGp35RH8LMt23uNaGTXcaPvFZRYayeG2p6O1-wIfO-32Z7ni6eKI2_i9FE0O3ALnoPawHNUN6x3ITEYMBtf3zuses9zfXa7cMMp3zPZinhf2WtCfyNkxYG6z0r71Dkn11fjR1vEFl-wzzCOAjttgkxsLKfCENFXUKKUXRLidIjx_cpAl3U_PSWUlDgfE1wC0fst96in5jv0Ix9I=",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9579630009&itemId=28594840571&vendorItemId=95538613030&traceid=V0-153-793451df89cdd929&clickBeacon=a3950af0-ec87-11f1-a756-bceb1b445fc1%7E3&requestid=20261130153113371172785632&token=31850C%7CMIXED&pt=1&slot=5",
       "isRocket": true,
       "isFreeShipping": false,
       "category": "티·탄산수",
@@ -33122,9 +33122,9 @@
       "avgPrice": 4850,
       "minPrice": 4850,
       "maxPrice": 4850,
-      "priceCount": 9,
+      "priceCount": 10,
       "discountRate": null,
-      "uniqueDays": 7,
+      "uniqueDays": 8,
       "dailyHistory": [
         [
           "2026-11-20",
@@ -33181,6 +33181,14 @@
           4850,
           4850,
           1
+        ],
+        [
+          "2026-11-30",
+          4850,
+          4850,
+          4850,
+          4850,
+          1
         ]
       ],
       "priceHistory": [
@@ -33219,11 +33227,15 @@
         [
           "2026-11-29 01:48 KST",
           4850
+        ],
+        [
+          "2026-11-30 15:31 KST",
+          4850
         ]
       ],
-      "lastCheckedAt": "2026-11-29 01:48 KST",
-      "lastAttemptAt": "2026-11-29 12:11 KST",
-      "refreshStatus": "api_error",
+      "lastCheckedAt": "2026-11-30 15:31 KST",
+      "lastAttemptAt": "2026-11-30 15:31 KST",
+      "refreshStatus": "ok",
       "unitStatus": "ok"
     },
     {
@@ -50604,31 +50616,21 @@
   "prunedAt": "2026-11-25 13:06 KST",
   "pruneNote": "2026-11-25 13시: (1) 로켓 이탈 1종 제외 — 위크위크 부드러운 콜롬비아 1kg(판매자배송 전환, 22,950원 동일) (2) 신규 8건 중 결명자 2건 단가 기준 개당→100g당 보정. 518 → 525건",
   "freshnessStats": {
-    "within24Hours": 393,
-    "needsRecheck": 132,
+    "within24Hours": 1,
+    "needsRecheck": 524,
     "total": 525
   },
-  "lastRunAt": "2026-11-29 12:11 KST",
+  "lastRunAt": "2026-11-30 15:31 KST",
   "refreshRun": {
-    "requests": 215,
-    "attempted": 215,
-    "refreshed": 272,
-    "error": true
+    "requests": 1,
+    "attempted": 1,
+    "refreshed": 1,
+    "error": false
   },
   "coverage": {
-    "generatedAt": "2026-11-29 12:11 KST",
+    "generatedAt": "2026-11-30 15:31 KST",
     "measurementStartedAt": "2026-11-25 14:51 KST",
     "daily": [
-      {
-        "date": "2026-11-27",
-        "confirmed": 303,
-        "total": 525,
-        "percent": 57.7,
-        "requests": 248,
-        "measuredUnique": 303,
-        "uniquePerRequest": 1.22,
-        "partial": false
-      },
       {
         "date": "2026-11-28",
         "confirmed": 461,
@@ -50647,9 +50649,19 @@
         "requests": 574,
         "measuredUnique": 441,
         "uniquePerRequest": 0.77,
+        "partial": false
+      },
+      {
+        "date": "2026-11-30",
+        "confirmed": 1,
+        "total": 525,
+        "percent": 0.2,
+        "requests": 1,
+        "measuredUnique": 1,
+        "uniquePerRequest": 1.0,
         "partial": true
       }
     ],
-    "missing72HoursOrRepeated": 52
+    "missing72HoursOrRepeated": 55
   }
 }
