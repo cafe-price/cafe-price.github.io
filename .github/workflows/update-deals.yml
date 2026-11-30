@@ -108,6 +108,7 @@ jobs:
                   report = json.loads(report_path.read_text())
                   if report.get('githubRunId') == os.environ['GITHUB_RUN_ID']:
                       out.write('\n이번 실행 전체 조회 결과: `' + json.dumps({k: report.get(k) for k in ('mode', 'total', 'examined', 'notAttempted', 'confirmed', 'unconfirmed', 'stopReason')}, ensure_ascii=False) + '`\n')
+                      out.write('\n오류 및 자동 복구 상태: `' + json.dumps({k: report.get(k) for k in ('automaticRecovery', 'recoverySucceeded', 'recoveryStatus', 'nextProbeAt', 'blockStatus', 'error')}, ensure_ascii=False) + '`\n')
           PY
 
   deploy:

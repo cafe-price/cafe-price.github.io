@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 import fetch_cafe_deals as core
 import refresh_metrics as metrics
 import retry_queries
+import recovery_policy
 
 STATE_PATH = core.ROOT / "data" / "refresh_state.json"
 STALE_HOURS = 24
@@ -367,11 +368,16 @@ def main(argv):
     if retry_mode:
         run["targetIds"] = sorted(cohort)
     def blocked_report(reason):
-        run['blockStatus'] = {k:state.get(k) for k in ('apiPaused','pauseReason','blockedUntil','lastError')}
+        run['blockStatus'] = {k:state.get(k) for k in ('apiPaused','pauseReason','blockedUntil','lastError','recovery')}
         save_run_report(deals, run, {}, set(), original_prices, True, reason)
     blocked_until = parse_at(state.get("blockedUntil"))
-    if state.get("apiPaused") and not probe_mode:
-        print("[skip] API restriction recorded; review required before resuming")
+    recovery = state.get('recovery') or {}
+    pending_recovery = bool(state.get('apiPaused') or recovery.get('pending') or blocked_until)
+    manual_required = bool(recovery.get('manualRequired') or recovery_policy.requires_manual(state.get('lastError'),state.get('pauseReason','')))
+    auto_probe = (os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and pending_recovery
+                  and not manual_required and blocked_until is not None and now >= blocked_until)
+    if state.get("apiPaused") and not probe_mode and not auto_probe:
+        print("[skip] API paused; waiting for recovery window or required manual correction")
         blocked_report('api_paused')
         return 1
     if core.cooldown_active(now) or (blocked_until and now < blocked_until):
@@ -381,6 +387,12 @@ def main(argv):
     if probe_mode and not blocked_until and state.get('apiPaused'):
         blocked_report('missing_cooldown_evidence')
         return 1
+    if pending_recovery and not probe_mode and not auto_probe:
+        blocked_report('manual_review_required' if manual_required else 'missing_cooldown_evidence')
+        return 1
+    probe_pending = probe_mode or auto_probe
+    if auto_probe:
+        run['automaticRecovery'] = True
     usage = core.load_usage()
     hist = core.load_history()
     core.reconcile_from_previous(hist, previous)
@@ -401,7 +413,7 @@ def main(argv):
         choice = (retry_queries.choose(deals, state, cohort, retry_counts, observed_run, used_queries, metrics.day_key(now))
                   if retry_mode else choose_search(deals, state, now, used_queries, slot % 2 == 0, full_sweep,
                                targeted_run | observed_run if full_sweep else None))
-        if probe_mode:
+        if probe_pending:
             failed = next((event for event in reversed(state.get('metrics',{}).get('requests',[]))
                            if event.get('status') == 'api_error'), None)
             failed_target = next((d for d in deals if failed and str(d['productId']) == failed.get('targetId')), None)
@@ -442,6 +454,13 @@ def main(argv):
         usage = retained_usage(usage, datetime.now(timezone.utc))
         usage.append(datetime.now(timezone.utc))
         core.save_usage(usage)
+        if probe_pending:
+            # Reserve the next recovery window BEFORE IO. A crash/timeout must
+            # not turn the next scheduled job into another immediate probe.
+            rec = state.setdefault('recovery', {})
+            rec.update(failureCount=max(1,int(rec.get('failureCount',1)))+1,
+                       pending=True, probeReserved=True, lastProbeAt=at)
+            state['blockedUntil'] = core.kst_str(recovery_policy.cooldown_deadline(now,rec['failureCount']))
         event = metrics.record_request(state, now, query, strategy, pid, "interrupted", set(), set())
         save_state(state)
         requests += 1
@@ -491,6 +510,8 @@ def main(argv):
                 detail['apiCode'] = safe_error_text(exc.code,access,secret)
             if isinstance(exc, urllib.error.HTTPError):
                 detail['httpStatus'] = exc.code
+                if exc.headers and exc.headers.get('Retry-After'):
+                    detail['retryAfter'] = safe_error_text(exc.headers.get('Retry-After'),access,secret)
                 try:
                     error_body = json.loads(exc.read(8192).decode('utf-8'))
                     detail['apiCode'] = safe_error_text(error_body.get('rCode', error_body.get('code')),access,secret)
@@ -501,21 +522,29 @@ def main(argv):
             state['lastError'] = detail
             run['error'] = detail
             print('[error] ' + json.dumps(detail,ensure_ascii=False))
-            # Never repeatedly probe a restricted account on the next schedule.
-            state["blockedUntil"] = core.kst_str(datetime.now(timezone.utc) + timedelta(hours=24, minutes=1))
+            rec = state.setdefault('recovery', {})
+            failures = int(rec.get('failureCount',0)) + (0 if rec.get('probeReserved') else 1)
+            kind = recovery_policy.classify_error(detail)
+            rec.update(failureCount=max(1,failures), pending=True, probeReserved=False,
+                       kind=kind, manualRequired=recovery_policy.requires_manual(detail))
+            state['blockedUntil'] = core.kst_str(recovery_policy.cooldown_deadline(
+                datetime.now(timezone.utc), rec['failureCount'],detail.get('retryAfter')))
+            state['pauseReason'] = f"{kind}: {detail.get('httpStatus') or detail.get('apiCode') or detail['exceptionType']}"
+            if phase != 'price_processing':
+                state['apiPaused'] = True
             if isinstance(exc, urllib.error.HTTPError):
-                event["httpStatus"] = exc.code
-                if exc.code in (401, 403, 429):
-                    state.update(apiPaused=True, pauseReason=f"HTTP {exc.code}")
-            elif isinstance(exc, ValueError) and phase != 'price_processing':
-                state.update(apiPaused=True, pauseReason="Invalid or error API response")
-        if probe_mode and not had_error:
+                event['httpStatus'] = exc.code
+        if probe_pending and not had_error:
             state.setdefault('recoveryHistory',[]).append({'at':at,'previousReason':state.get('pauseReason'),
-                'previousBlockedUntil':state.get('blockedUntil'),'githubRunId':os.environ.get('GITHUB_RUN_ID')})
+                'previousBlockedUntil':core.kst_str(blocked_until) if blocked_until else None,
+                'automatic':auto_probe,'githubRunId':os.environ.get('GITHUB_RUN_ID')})
             for key in ('apiPaused','pauseReason','blockedUntil'):
                 state.pop(key,None)
+            state['recovery'].update(pending=False,probeReserved=False,awaitingHealthySweep=True)
             run['recoverySucceeded'] = True
-            stop_reason = 'recovery_probe_complete'
+            probe_pending = False
+            if probe_mode:
+                stop_reason = 'recovery_probe_complete'
         target["refreshStatus"] = result
         record.update(status=result, consecutiveMisses=0 if result == "ok" else record.get("consecutiveMisses", 0) + 1)
         if result == "ok":
@@ -528,14 +557,23 @@ def main(argv):
         print(f"[refresh] {pid}: {result}; API={event['apiStatus']}; exact observations={len(observed)}")
         save_state(state)
         run["requests"] = requests
+        run['recoveryStatus'] = copy.deepcopy(state.get('recovery',{}))
+        run['nextProbeAt'] = state.get('blockedUntil')
         save_run_report(deals, run, outcomes_run, observed_run, original_prices)
         if requests % 25 == 0:
             checkpoint(previous, deals, hist, state, requests, attempted, refreshed, had_error)
         if had_error:
             stop_reason = "api_error"
             break
+    if not had_error and full_sweep and stop_reason == 'queue_complete':
+        # One successful probe alone is not enough to reset consecutive failure
+        # backoff. Reset only after the remaining full sweep completes normally.
+        state.pop('recovery',None)
+        save_state(state)
     if attempted:
         checkpoint(previous, deals, hist, state, requests, attempted, refreshed, had_error)
+    run['recoveryStatus'] = copy.deepcopy(state.get('recovery',{}))
+    run['nextProbeAt'] = state.get('blockedUntil')
     save_run_report(deals, run, outcomes_run, observed_run, original_prices, True, stop_reason)
     print(f"[done] API {requests}회 · 재확인 대상 {attempted}개 · 가격 관측 {refreshed}개")
     return 1 if had_error else 0
