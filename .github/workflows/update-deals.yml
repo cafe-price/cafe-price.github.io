@@ -4,6 +4,8 @@ on:
   schedule:
     # UTC 22/03/08/13 = KST 07/12/17/22.
     - cron: '0 3,8,13,22 * * *'
+    # Catch a missed slot without querying Coupang again after it completed.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       max_requests:
@@ -38,6 +40,7 @@ permissions:
 concurrency:
   group: cafe-price-pipeline
   cancel-in-progress: false
+  queue: max
 
 jobs:
   collect:
@@ -46,6 +49,8 @@ jobs:
     timeout-minutes: 110
     permissions:
       contents: write
+    outputs:
+      run_collector: ${{ steps.schedule.outputs.run_collector }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -55,7 +60,30 @@ jobs:
           python-version: '3.12'
       - name: 수집 로직 검증
         run: python -m unittest discover -s tests -v
+      - name: 예약 누락 및 중복 실행 확인
+        id: schedule
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          FULL_SWEEP: ${{ inputs.full_sweep || 'false' }}
+          MAX_REQUESTS: ${{ inputs.max_requests || '600' }}
+          RETRY_UNCONFIRMED: ${{ inputs.retry_unconfirmed || 'false' }}
+          PROBE_PAUSED: ${{ inputs.probe_paused || 'false' }}
+        run: |
+          args=(decide --claim --event "$EVENT_NAME" --run-id "$GITHUB_RUN_ID" --github-output "$GITHUB_OUTPUT")
+          if [ "$FULL_SWEEP" = 'true' ] && [ "$MAX_REQUESTS" = '600' ] && [ "$RETRY_UNCONFIRMED" != 'true' ] && [ "$PROBE_PAUSED" != 'true' ]; then
+            args+=(--track-full-sweep)
+          fi
+          python scripts/schedule_gate.py "${args[@]}"
+      - name: 조회 회차 기록 먼저 저장
+        if: steps.schedule.outputs.state_changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/schedule_state.json
+          git commit -m "chore: 전체 조회 회차 시작 기록"
+          git push origin HEAD:main
       - name: 기존 상품 재확인
+        if: steps.schedule.outputs.run_collector == 'true'
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
@@ -70,29 +98,33 @@ jobs:
           if [ "$RETRY_UNCONFIRMED" = 'true' ]; then args+=(--retry-unconfirmed); fi
           if [ "$PROBE_PAUSED" = 'true' ]; then args+=(--probe-paused); fi
           python scripts/fetch_cafe_deals.py "${args[@]}"
+      - name: 조회 회차 완료 및 안전 재시도 기록
+        if: always() && steps.schedule.outputs.claim_written == 'true'
+        run: python scripts/schedule_gate.py finish --run-id "$GITHUB_RUN_ID"
       - name: 일일 확인률과 누락 상품 분석
-        if: always()
+        if: always() && steps.schedule.outputs.run_collector == 'true'
         run: python scripts/report_coverage.py >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.schedule.outputs.run_collector == 'true'
         with:
           name: coverage-report
           path: |
             data/coverage_report.json
             data/latest_refresh_run.json
+            data/schedule_state.json
       - name: 관측 및 호출 사용기록 저장
-        if: always()
+        if: always() && steps.schedule.outputs.run_collector == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for file in deals.json data/price_history.json data/refresh_state.json data/api_usage.json data/coverage_report.json data/latest_refresh_run.json; do
+          for file in deals.json data/price_history.json data/refresh_state.json data/api_usage.json data/coverage_report.json data/latest_refresh_run.json data/schedule_state.json; do
             if [ -f "$file" ]; then git add "$file"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "chore: 기존 상품 가격 및 재확인 상태 갱신"
           git push origin HEAD:main
       - name: 수집 결과 요약
-        if: always()
+        if: always() && steps.schedule.outputs.run_collector == 'true'
         run: |
           python - <<'PY'
           import json, os
@@ -106,14 +138,15 @@ jobs:
               report_path = Path('data/latest_refresh_run.json')
               if report_path.exists():
                   report = json.loads(report_path.read_text())
-                  if report.get('githubRunId') == os.environ['GITHUB_RUN_ID']:
+                  if (report.get('githubRunId') == os.environ['GITHUB_RUN_ID']
+                      and str(report.get('githubRunAttempt', '1')) == os.environ.get('GITHUB_RUN_ATTEMPT', '1')):
                       out.write('\n이번 실행 전체 조회 결과: `' + json.dumps({k: report.get(k) for k in ('mode', 'total', 'examined', 'notAttempted', 'confirmed', 'unconfirmed', 'stopReason')}, ensure_ascii=False) + '`\n')
                       out.write('\n오류 및 자동 복구 상태: `' + json.dumps({k: report.get(k) for k in ('automaticRecovery', 'recoverySucceeded', 'recoveryStatus', 'nextProbeAt', 'blockStatus', 'error')}, ensure_ascii=False) + '`\n')
           PY
 
   deploy:
     needs: collect
-    if: always() && (github.event_name == 'push' || needs.collect.result == 'success' || needs.collect.result == 'failure')
+    if: always() && (github.event_name == 'push' || (needs.collect.outputs.run_collector == 'true' && (needs.collect.result == 'success' || needs.collect.result == 'failure')))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

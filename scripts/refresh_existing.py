@@ -364,7 +364,8 @@ def main(argv):
         return 2
     original_prices = {str(d["productId"]): d.get("productPrice") for d in deals}
     run = {"startedAt": core.kst_str(now), "mode": "recovery_probe" if probe_mode else "retry_unconfirmed" if retry_mode else "full_sweep" if full_sweep else "daily",
-           "githubRunId": os.environ.get("GITHUB_RUN_ID"), "requests": 0}
+           "githubRunId": os.environ.get("GITHUB_RUN_ID"),
+           "githubRunAttempt": os.environ.get("GITHUB_RUN_ATTEMPT", "1"), "requests": 0}
     if retry_mode:
         run["targetIds"] = sorted(cohort)
     def blocked_report(reason):
