@@ -29,6 +29,22 @@ DAY_CAP = 3000  # local guard, NOT an official quota; 4 x 600 plus delay/manual 
 RUN_CAP = 600
 
 
+class ApiResponseError(ValueError):
+    def __init__(self, message, code=None):
+        super().__init__(message)
+        self.code = code
+
+
+def safe_error_text(value, access, secret):
+    text = str(value or '')
+    for credential in (access, secret):
+        if credential:
+            text = text.replace(credential, '[redacted]')
+    text = re.sub(r'https?://\S+', '[url omitted]', text)
+    text = re.sub(r'(?i)(authorization|signature|access[_-]?key|secret[_-]?key|token)\s*[:=]\s*[^\s,;]+', r'\1=[redacted]', text)
+    return text[:400]
+
+
 def retained_usage(usage, now):
     # Keep future timestamps too: clock skew must not erase reservations.
     return [stamp for stamp in usage if now - stamp < timedelta(hours=24)]
@@ -304,6 +320,9 @@ def main(argv):
     # modes available, but every schedule always revisits the whole catalog.
     full_sweep = "--full-sweep" in argv or os.environ.get("GITHUB_EVENT_NAME") == "schedule"
     retry_mode = "--retry-unconfirmed" in argv
+    probe_mode = "--probe-paused" in argv
+    if probe_mode and (os.environ.get('GITHUB_EVENT_NAME') != 'workflow_dispatch' or retry_mode):
+        raise ValueError('Recovery probe is only available through a manual workflow dispatch')
     if full_sweep and retry_mode:
         raise ValueError("Choose either full sweep or targeted retry")
     cohort = {}
@@ -314,6 +333,8 @@ def main(argv):
         confirmed_today = metrics.observed_ids(deals, metrics.day_key(now))
         cohort = {pid: entry for pid, entry in cohort.items() if pid not in confirmed_today}
     limit = max(0, min(RUN_CAP, int(core._opt(argv, "--max-requests") or 600)))
+    if probe_mode:
+        limit = min(limit, 1)
     assume_used = max(0, int(core._opt(argv, "--assume-used") or 0))
     if "--dry-run" in argv:
         simulated, used = copy.deepcopy(state), set()
@@ -340,13 +361,26 @@ def main(argv):
     if not access or not secret:
         print("[error] COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY 가 없습니다.", file=sys.stderr)
         return 2
+    original_prices = {str(d["productId"]): d.get("productPrice") for d in deals}
+    run = {"startedAt": core.kst_str(now), "mode": "recovery_probe" if probe_mode else "retry_unconfirmed" if retry_mode else "full_sweep" if full_sweep else "daily",
+           "githubRunId": os.environ.get("GITHUB_RUN_ID"), "requests": 0}
+    if retry_mode:
+        run["targetIds"] = sorted(cohort)
+    def blocked_report(reason):
+        run['blockStatus'] = {k:state.get(k) for k in ('apiPaused','pauseReason','blockedUntil','lastError')}
+        save_run_report(deals, run, {}, set(), original_prices, True, reason)
     blocked_until = parse_at(state.get("blockedUntil"))
-    if state.get("apiPaused"):
+    if state.get("apiPaused") and not probe_mode:
         print("[skip] API restriction recorded; review required before resuming")
+        blocked_report('api_paused')
         return 1
     if core.cooldown_active(now) or (blocked_until and now < blocked_until):
         print("[skip] API 쿨다운 중")
+        blocked_report('cooldown')
         return 0
+    if probe_mode and not blocked_until and state.get('apiPaused'):
+        blocked_report('missing_cooldown_evidence')
+        return 1
     usage = core.load_usage()
     hist = core.load_history()
     core.reconcile_from_previous(hist, previous)
@@ -355,11 +389,6 @@ def main(argv):
     observed_run = set()
     targeted_run, outcomes_run = set(), {}
     retry_counts = {}
-    original_prices = {str(d["productId"]): d.get("productPrice") for d in deals}
-    run = {"startedAt": core.kst_str(now), "mode": "retry_unconfirmed" if retry_mode else "full_sweep" if full_sweep else "daily",
-           "githubRunId": os.environ.get("GITHUB_RUN_ID"), "requests": 0}
-    if retry_mode:
-        run["targetIds"] = sorted(cohort)
     stop_reason = "request_limit"
     had_error = False
     started = time.monotonic()
@@ -372,6 +401,18 @@ def main(argv):
         choice = (retry_queries.choose(deals, state, cohort, retry_counts, observed_run, used_queries, metrics.day_key(now))
                   if retry_mode else choose_search(deals, state, now, used_queries, slot % 2 == 0, full_sweep,
                                targeted_run | observed_run if full_sweep else None))
+        if probe_mode:
+            failed = next((event for event in reversed(state.get('metrics',{}).get('requests',[]))
+                           if event.get('status') == 'api_error'), None)
+            failed_target = next((d for d in deals if failed and str(d['productId']) == failed.get('targetId')), None)
+            proven = [d for d in deals if saved_queries(d, state)]
+            if failed_target and failed.get('query'):
+                choice = (failed_target, failed['query'], 'recovery_probe')
+            elif proven:
+                target = max(proven, key=lambda d:last_checked(d) or '')
+                choice = (target, saved_queries(target, state)[0], 'recovery_probe')
+            else:
+                choice = choose_search(deals, state, now, set(), False, True, set())
         if not choice:
             stop_reason = "queue_complete"
             break
@@ -408,15 +449,20 @@ def main(argv):
         params = {"keyword": query, "limit": core.LIMIT}
         if os.environ.get("COUPANG_SUB_ID"):
             params["subId"] = os.environ["COUPANG_SUB_ID"]
+        phase = 'request'
         try:
             payload = core.api_get(core.API_PATH, params, access, secret)
+            phase = 'response_validation'
+            if not isinstance(payload, dict):
+                raise ApiResponseError('Response is not an object')
             if payload.get("rCode") not in (0, "0"):
-                raise ValueError("API returned an error response")
+                raise ApiResponseError(payload.get('rMessage') or payload.get('message') or 'API returned an error response', payload.get('rCode', payload.get('code')))
             data = payload.get("data")
-            items = data.get("productData", []) if isinstance(data, dict) else data
-            if not isinstance(items, list):
-                raise ValueError("Invalid productData")
+            items = data.get("productData") if isinstance(data, dict) else data
+            if not isinstance(items, list) or any(not isinstance(item, dict) for item in items):
+                raise ApiResponseError("Invalid productData")
             event.update(apiStatus="ok", returnedCount=len(items))
+            phase = 'price_processing'
             event["sameProductOffers"] = [{"productId": str(x.get("productId")),
                 "vendorItemId": core.vendor_item_id(x), "productName": x.get("productName"),
                 "productUrl": x.get("productUrl"), "price": x.get("productPrice"),
@@ -437,16 +483,39 @@ def main(argv):
         except Exception as exc:
             result = "api_error"
             had_error = True
-            event["apiStatus"] = "error"
-            print(f"[error] {type(exc).__name__}; preserving last observed price")
+            if phase != 'price_processing':
+                event["apiStatus"] = "error"
+            detail = {'at':at, 'phase':phase, 'exceptionType':type(exc).__name__,
+                      'message':safe_error_text(str(exc),access,secret)}
+            if isinstance(exc, ApiResponseError):
+                detail['apiCode'] = safe_error_text(exc.code,access,secret)
+            if isinstance(exc, urllib.error.HTTPError):
+                detail['httpStatus'] = exc.code
+                try:
+                    error_body = json.loads(exc.read(8192).decode('utf-8'))
+                    detail['apiCode'] = safe_error_text(error_body.get('rCode', error_body.get('code')),access,secret)
+                    detail['message'] = safe_error_text(error_body.get('rMessage',error_body.get('message')),access,secret)
+                except Exception:
+                    pass
+            event['error'] = detail
+            state['lastError'] = detail
+            run['error'] = detail
+            print('[error] ' + json.dumps(detail,ensure_ascii=False))
             # Never repeatedly probe a restricted account on the next schedule.
             state["blockedUntil"] = core.kst_str(datetime.now(timezone.utc) + timedelta(hours=24, minutes=1))
             if isinstance(exc, urllib.error.HTTPError):
                 event["httpStatus"] = exc.code
                 if exc.code in (401, 403, 429):
                     state.update(apiPaused=True, pauseReason=f"HTTP {exc.code}")
-            elif isinstance(exc, ValueError):
+            elif isinstance(exc, ValueError) and phase != 'price_processing':
                 state.update(apiPaused=True, pauseReason="Invalid or error API response")
+        if probe_mode and not had_error:
+            state.setdefault('recoveryHistory',[]).append({'at':at,'previousReason':state.get('pauseReason'),
+                'previousBlockedUntil':state.get('blockedUntil'),'githubRunId':os.environ.get('GITHUB_RUN_ID')})
+            for key in ('apiPaused','pauseReason','blockedUntil'):
+                state.pop(key,None)
+            run['recoverySucceeded'] = True
+            stop_reason = 'recovery_probe_complete'
         target["refreshStatus"] = result
         record.update(status=result, consecutiveMisses=0 if result == "ok" else record.get("consecutiveMisses", 0) + 1)
         if result == "ok":

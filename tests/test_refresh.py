@@ -137,11 +137,13 @@ class RefreshTests(unittest.TestCase):
         c = dict(b, refreshStatus="not_found")
         self.assertEqual(refresh.freshness_stats([a, b, c], now)["within24Hours"], 1)
 
-    def run_collector(self, response=None, error=None, usage=None, deals=None, limit=1, extra_args=None, cohort=None, event_name="workflow_dispatch"):
+    def run_collector(self, response=None, error=None, usage=None, deals=None, limit=1, extra_args=None, cohort=None, event_name="workflow_dispatch", initial_state=None):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name)
         (root / "data").mkdir()
+        if initial_state is not None:
+            (root/'data/refresh_state.json').write_text(json.dumps(initial_state),encoding='utf-8')
         if cohort is not None:
             (root / "data/retry_targets.json").write_text(json.dumps({"products":cohort}), encoding="utf-8")
         previous = {"status": "ok", "updatedAt": "2026-11-21 20:04 KST", "deals": deals or [offer()], "count": len(deals or [offer()])}
@@ -292,6 +294,77 @@ class RefreshTests(unittest.TestCase):
         with patch.object(core, "api_get") as api:
             self.assertEqual(refresh.main(["--max-requests", "600"]), 1)
             api.assert_not_called()
+
+    def test_error_response_records_code_and_redacts_credentials(self):
+        code,data,state,api=self.run_collector(response={'rCode':'E_LIMIT','rMessage':'access-key=test token=private-value'})
+        self.assertEqual(code,1)
+        self.assertTrue(state['apiPaused'])
+        self.assertEqual(state['lastError']['apiCode'],'E_LIMIT')
+        self.assertEqual(state['lastError']['phase'],'response_validation')
+        self.assertNotIn('test',state['lastError']['message'])
+        self.assertNotIn('private-value',state['lastError']['message'])
+
+    def test_reviewed_probe_waits_for_cooldown_and_does_not_clear_pause(self):
+        state={'products':{},'apiPaused':True,'pauseReason':'HTTP 429',
+               'blockedUntil':core.kst_str(datetime.now(timezone.utc)+timedelta(hours=1))}
+        _,_,saved,api=self.run_collector(extra_args=['--probe-paused'],initial_state=state)
+        api.assert_not_called()
+        self.assertTrue(saved['apiPaused'])
+        report=json.loads((core.ROOT/'data/latest_refresh_run.json').read_text(encoding='utf-8'))
+        self.assertEqual(report['stopReason'],'cooldown')
+        self.assertEqual(report['requests'],0)
+
+    def test_reviewed_probe_is_one_call_and_resumes_only_on_valid_response(self):
+        state={'products':{},'apiPaused':True,'pauseReason':'Invalid or error API response',
+               'blockedUntil':core.kst_str(datetime.now(timezone.utc)-timedelta(minutes=1))}
+        deal=dict(offer(),lastCheckedAt=core.kst_str(datetime.now(timezone.utc)))
+        _,_,saved,api=self.run_collector(response={'rCode':'0','data':{'productData':[offer()]}},
+            deals=[deal],limit=600,extra_args=['--probe-paused'],initial_state=state)
+        self.assertEqual(api.call_count,1)
+        self.assertNotIn('apiPaused',saved)
+        self.assertNotIn('blockedUntil',saved)
+        self.assertEqual(len(saved['recoveryHistory']),1)
+        self.assertEqual(len(core.load_usage()),1)
+        report=json.loads((core.ROOT/'data/latest_refresh_run.json').read_text(encoding='utf-8'))
+        self.assertTrue(report['recoverySucceeded'])
+        self.assertEqual(report['stopReason'],'recovery_probe_complete')
+
+    def test_failed_probe_preserves_pause_and_stops_after_one_request(self):
+        state={'products':{},'apiPaused':True,'blockedUntil':core.kst_str(datetime.now(timezone.utc)-timedelta(hours=1))}
+        code,_,saved,api=self.run_collector(response={'rCode':'429','rMessage':'limit'},
+            limit=600,extra_args=['--probe-paused'],initial_state=state)
+        self.assertEqual((code,api.call_count),(1,1))
+        self.assertTrue(saved['apiPaused'])
+        self.assertGreater(refresh.parse_at(saved['blockedUntil']),datetime.now(timezone.utc))
+        self.assertNotIn('recoveryHistory',saved)
+
+    def test_probe_replays_failed_query_and_cannot_run_from_schedule(self):
+        now=datetime.now(timezone.utc)
+        state={'products':{},'apiPaused':True,'blockedUntil':core.kst_str(now-timedelta(hours=1))}
+        metrics.record_request(state,now-timedelta(hours=25),'failed exact query','individual','2','api_error',set(),set())
+        _,_,_,api=self.run_collector(response={'rCode':'0','data':{'productData':[]}},
+            deals=[offer(),offer('2','22')],extra_args=['--probe-paused'],initial_state=state)
+        self.assertEqual(api.call_args.args[1]['keyword'],'failed exact query')
+        with patch.dict('os.environ',{'GITHUB_EVENT_NAME':'schedule'}):
+            with self.assertRaises(ValueError):
+                refresh.main(['--probe-paused'])
+
+    def test_processing_value_error_is_not_mislabeled_as_api_restriction(self):
+        with patch.object(refresh,'apply_result',side_effect=ValueError('bad unit conversion')):
+            code,_,state,api=self.run_collector(response={'rCode':'0','data':{'productData':[offer()]}})
+        self.assertEqual(code,1)
+        self.assertNotIn('apiPaused',state)
+        self.assertEqual(state['lastError']['phase'],'price_processing')
+        self.assertEqual(state['metrics']['requests'][-1]['apiStatus'],'ok')
+
+    def test_paused_schedule_writes_current_report_without_calling_api(self):
+        state={'products':{},'apiPaused':True,'pauseReason':'HTTP 403'}
+        _,_,_,api=self.run_collector(initial_state=state,event_name='schedule')
+        api.assert_not_called()
+        report=json.loads((core.ROOT/'data/latest_refresh_run.json').read_text(encoding='utf-8'))
+        self.assertEqual(report['stopReason'],'api_paused')
+        self.assertEqual(report['blockStatus']['pauseReason'],'HTTP 403')
+        self.assertEqual(report['notAttempted'],1)
 
     def test_learned_query_uses_all_hits_and_replaces_stale_evidence(self):
         now = datetime(2026, 11, 26, 3, tzinfo=timezone.utc)

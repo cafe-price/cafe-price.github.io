@@ -36,7 +36,13 @@ python scripts/fetch_cafe_deals.py --refresh-existing --full-sweep --max-request
 - `freshnessStats`와 `refreshRun`으로 최근 24시간 확인 수, 재확인 필요 수, 실제 관측 수를 확인합니다. 웹 화면의 신선도는 브라우저 시각 기준으로 다시 계산합니다.
 - `automation/update-deals.yml`은 활성 워크플로의 참고 사본입니다. 피클 예약 작업과 동시에 수집하지 않습니다. 수집 결과 커밋 후 같은 워크플로에서 GitHub Pages를 직접 배포하며, 화면 코드 push도 배포합니다. GitHub Pages Source는 GitHub Actions를 사용합니다.
 
-### 미확인 상품의 정확한 옵션 재조회
+### 오류 정지와 복구
+
+API 제한·비정상 응답으로 정지하면 다음 예약은 추가 호출하지 않고 `latest_refresh_run.json`에 현재 실행의 중단 사유를 남깁니다. 오류 코드·HTTP 상태·발생 단계는 `refresh_state.json.lastError`와 요청 기록에 보존하며 키와 서명은 제거합니다. 내부 가격 처리 오류를 API 제한과 구분합니다.
+
+운영자가 오류와 사용량을 검토한 뒤 수동 실행의 `probe_paused=true`를 선택하면 대기 시간이 지난 경우에만 이전 실패 검색을 **1회** 진단합니다. 24시간 대기·호출 간격·사용량 상한은 유지하며, 정상 처리됐을 때만 정지를 해제합니다. 다시 오류면 정지 상태와 새 대기 시간을 유지합니다. 정기 예약은 이 복구 진단을 자동 반복하지 않습니다.
+
+### 미확인 상품의 정확한 옵션 재조회 기록
 
 15:13 KST 최종 보완: 2차에서 2개를 더 확인해 **이번 보완 82개 추가 확인**. 전체 실측과 보완의 관측 집합은 477개이며, 오늘 02:23에 이미 확인된 토스키 피치 시럽 1개를 포함한 **오늘 확인 기록은 478/525개, 오늘 미확인 47개**다. 2차는 이미 확인된 상품을 제외한 49개 대상으로 54회 정상 응답, 최소 간격 8.004초. 두 보완 실행 합계 241회 모두 정상이다. [2차 고정 결과](https://github.com/cafe-price/cafe-price.github.io/blob/43129e5/data/latest_refresh_run.json), [실행 기록](https://github.com/cafe-price/cafe-price.github.io/actions/runs/45765845893). 같은 옵션의 일반배송을 포함하며, 나머지 47개는 기존 가격과 확인 시간을 보존한다. 이 결과가 앞으로 525개 매일 확인을 보장하지는 않는다.
 

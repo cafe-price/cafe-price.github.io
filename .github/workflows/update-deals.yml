@@ -20,6 +20,10 @@ on:
         description: '미확인 상품만 새 검색어로 재조회 (안전 제한 유지)'
         type: boolean
         default: false
+      probe_paused:
+        description: '원인 검토 후 복구 진단 1회 (24시간 대기와 호출 한도 유지)'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -58,11 +62,13 @@ jobs:
           MAX_REQUESTS: ${{ inputs.max_requests || '600' }}
           FULL_SWEEP: ${{ inputs.full_sweep || 'false' }}
           RETRY_UNCONFIRMED: ${{ inputs.retry_unconfirmed || 'false' }}
+          PROBE_PAUSED: ${{ inputs.probe_paused || 'false' }}
           PYTHONUNBUFFERED: '1'
         run: |
           args=(--refresh-existing --max-requests "$MAX_REQUESTS")
           if [ "$FULL_SWEEP" = 'true' ]; then args+=(--full-sweep); fi
           if [ "$RETRY_UNCONFIRMED" = 'true' ]; then args+=(--retry-unconfirmed); fi
+          if [ "$PROBE_PAUSED" = 'true' ]; then args+=(--probe-paused); fi
           python scripts/fetch_cafe_deals.py "${args[@]}"
       - name: 일일 확인률과 누락 상품 분석
         if: always()
