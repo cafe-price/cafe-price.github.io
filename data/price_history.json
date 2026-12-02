@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 07:48 KST",
+  "updatedAt": "2026-12-02 20:35 KST",
   "source": "git snapshots",
   "products": {
     "8436480488": {
@@ -254,7 +254,7 @@
       "uniqueDays": 1
     },
     "5542110692": {
-      "productName": "벌크포장 커피스틱 블랙 15cm, 1000개입, 1개",
+      "productName": "네이처컨테이너 벌크포장 커피스틱 블랙 15cm, 1000개입, 1개",
       "category": "빨대·홀더",
       "observations": [
         {
@@ -346,14 +346,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 10000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 9970,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
-      "avgPrice": 9805,
+      "priceCount": 19,
+      "avgPrice": 9814,
       "minPrice": 6970,
       "maxPrice": 10000,
-      "lastPrice": 10000,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastPrice": 9970,
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -437,11 +442,11 @@
         ],
         [
           "2026-12-02",
+          9970,
           10000,
-          10000,
-          10000,
-          10000,
-          1
+          9985,
+          9970,
+          2
         ]
       ],
       "uniqueDays": 11,
@@ -491,7 +496,7 @@
       "uniqueDays": 1
     },
     "2273239739": {
-      "productName": "네이처컨테이너 일회용 벤티빨대 개별포장 25cm 블랙 스트로우",
+      "productName": "네이처컨테이너 일회용 벤티빨대 개별포장 25cm 블랙 스트로우, 1개, 500개입",
       "category": "빨대·홀더",
       "observations": [
         {
@@ -683,14 +688,24 @@
           "at": "2026-12-02 07:20 KST",
           "price": 8920,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 12570,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 12570,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 38,
-      "avgPrice": 12474,
+      "priceCount": 40,
+      "avgPrice": 12479,
       "minPrice": 8920,
       "maxPrice": 12570,
-      "lastPrice": 8920,
-      "lastAt": "2026-12-02 07:20 KST",
+      "lastPrice": 12570,
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -775,10 +790,10 @@
         [
           "2026-12-02",
           8920,
-          8920,
-          8920,
-          8920,
-          1
+          12570,
+          11353,
+          12570,
+          3
         ]
       ],
       "uniqueDays": 11,
@@ -1383,14 +1398,19 @@
           "at": "2026-12-02 07:14 KST",
           "price": 49900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 49900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 36,
+      "priceCount": 37,
       "avgPrice": 49900,
       "minPrice": 49900,
       "maxPrice": 49900,
       "lastPrice": 49900,
-      "lastAt": "2026-12-02 07:14 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -1462,7 +1482,7 @@
           49900,
           49900,
           49900,
-          3
+          4
         ]
       ],
       "uniqueDays": 9,
@@ -1566,14 +1586,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 6800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 6800,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
+      "priceCount": 20,
       "avgPrice": 6800,
       "minPrice": 6800,
       "maxPrice": 6800,
       "lastPrice": 6800,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -1645,7 +1670,7 @@
           6800,
           6800,
           6800,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -2017,14 +2042,19 @@
           "at": "2026-12-02 07:13 KST",
           "price": 30000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 30000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
+      "priceCount": 18,
       "avgPrice": 30000,
       "minPrice": 30000,
       "maxPrice": 30000,
       "lastPrice": 30000,
-      "lastAt": "2026-12-02 07:13 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -2096,7 +2126,7 @@
           30000,
           30000,
           30000,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -2234,14 +2264,19 @@
           "at": "2026-12-02 07:13 KST",
           "price": 26400,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 26400,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
-      "avgPrice": 30825,
+      "priceCount": 17,
+      "avgPrice": 30565,
       "minPrice": 26400,
       "maxPrice": 44100,
       "lastPrice": 26400,
-      "lastAt": "2026-12-02 07:13 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -2305,7 +2340,7 @@
           26400,
           26400,
           26400,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -3261,14 +3296,24 @@
           "at": "2026-12-02 07:42 KST",
           "price": 21710,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 21710,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 21710,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
-      "avgPrice": 20666,
+      "priceCount": 18,
+      "avgPrice": 20782,
       "minPrice": 17300,
       "maxPrice": 21710,
       "lastPrice": 21710,
-      "lastAt": "2026-12-02 07:42 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -3300,7 +3345,7 @@
           21710,
           21710,
           21710,
-          5
+          7
         ]
       ],
       "uniqueDays": 4,
@@ -3479,7 +3524,7 @@
       "uniqueDays": 1
     },
     "9267059189": {
-      "productName": "래빗커피 고소고소 블렌드 브라질, 콜롬비아, 인도 원두커피 원두콩, 가성비, 갓볶은 원두",
+      "productName": "래빗커피 고소고소 블렌드 브라질, 콜롬비아, 인도 원두커피 원두콩, 가성비, 갓볶은 원두, 1개, 1kg, 홀빈(분쇄안함)",
       "category": "원두",
       "observations": [
         {
@@ -3571,14 +3616,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 25860,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 26860,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
-      "avgPrice": 26527,
+      "priceCount": 19,
+      "avgPrice": 26544,
       "minPrice": 25860,
       "maxPrice": 26860,
-      "lastPrice": 25860,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastPrice": 26860,
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -3655,10 +3705,10 @@
         [
           "2026-12-02",
           25860,
-          25860,
-          25860,
-          25860,
-          1
+          26860,
+          26360,
+          26860,
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -4266,14 +4316,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 15000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 15000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
-      "avgPrice": 14722,
+      "priceCount": 19,
+      "avgPrice": 14737,
       "minPrice": 14000,
       "maxPrice": 15000,
       "lastPrice": 15000,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -4345,7 +4400,7 @@
           15000,
           15000,
           15000,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -5206,14 +5261,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 60750,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 60750,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
+      "priceCount": 15,
       "avgPrice": 60750,
       "minPrice": 60750,
       "maxPrice": 60750,
       "lastPrice": 60750,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -5277,7 +5337,7 @@
           60750,
           60750,
           60750,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -5619,14 +5679,19 @@
           "at": "2026-12-02 07:43 KST",
           "price": 19900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 19900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
+      "priceCount": 18,
       "avgPrice": 19900,
       "minPrice": 19900,
       "maxPrice": 19900,
       "lastPrice": 19900,
-      "lastAt": "2026-12-02 07:43 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -5690,7 +5755,7 @@
           19900,
           19900,
           19900,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -6617,14 +6682,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 29900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 29900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 29900,
       "minPrice": 29900,
       "maxPrice": 29900,
       "lastPrice": 29900,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -6688,7 +6758,7 @@
           29900,
           29900,
           29900,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -6919,7 +6989,7 @@
       "vendorItemId": "85948566932"
     },
     "9699325439": {
-      "productName": "믹소 다크초코 파우더, 1kg, 1개, 1개입",
+      "productName": "믹소 다크초코 파우더",
       "category": "파우더",
       "observations": [
         {
@@ -6996,14 +7066,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 11650,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 11650,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 11650,
       "minPrice": 11650,
       "maxPrice": 11650,
       "lastPrice": 11650,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -7067,7 +7142,7 @@
           11650,
           11650,
           11650,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -7982,14 +8057,24 @@
           "at": "2026-12-02 07:05 KST",
           "price": 13000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 13000,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 13000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
+      "priceCount": 16,
       "avgPrice": 13000,
       "minPrice": 13000,
       "maxPrice": 13000,
       "lastPrice": 13000,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -8061,7 +8146,7 @@
           13000,
           13000,
           13000,
-          1
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -9117,14 +9202,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 28800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 28800,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
-      "avgPrice": 27911,
+      "priceCount": 19,
+      "avgPrice": 27958,
       "minPrice": 26200,
       "maxPrice": 28800,
       "lastPrice": 28800,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -9196,7 +9286,7 @@
           28800,
           28800,
           28800,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -9310,14 +9400,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 29700,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 29700,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 21,
+      "priceCount": 22,
       "avgPrice": 29700,
       "minPrice": 29700,
       "maxPrice": 29700,
       "lastPrice": 29700,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -9397,7 +9492,7 @@
           29700,
           29700,
           29700,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -9565,14 +9660,19 @@
           "at": "2026-12-02 07:05 KST",
           "price": 15890,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 15890,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 15890,
       "minPrice": 15890,
       "maxPrice": 15890,
       "lastPrice": 15890,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -9636,7 +9736,7 @@
           15890,
           15890,
           15890,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -10062,14 +10162,19 @@
           "at": "2026-12-02 07:13 KST",
           "price": 7800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 7480,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 25,
-      "avgPrice": 8016,
-      "minPrice": 7800,
+      "priceCount": 26,
+      "avgPrice": 7995,
+      "minPrice": 7480,
       "maxPrice": 8800,
-      "lastPrice": 7800,
-      "lastAt": "2026-12-02 07:13 KST",
+      "lastPrice": 7480,
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -10153,11 +10258,11 @@
         ],
         [
           "2026-12-02",
+          7480,
           7800,
-          7800,
-          7800,
-          7800,
-          2
+          7693,
+          7480,
+          3
         ]
       ],
       "uniqueDays": 11,
@@ -10429,14 +10534,19 @@
           "at": "2026-12-02 07:31 KST",
           "price": 26800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 26800,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
+      "priceCount": 20,
       "avgPrice": 26800,
       "minPrice": 26800,
       "maxPrice": 26800,
       "lastPrice": 26800,
-      "lastAt": "2026-12-02 07:31 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -10508,7 +10618,7 @@
           26800,
           26800,
           26800,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -10709,14 +10819,19 @@
           "at": "2026-12-02 07:10 KST",
           "price": 50380,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 50380,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 50380,
       "minPrice": 50380,
       "maxPrice": 50380,
       "lastPrice": 50380,
-      "lastAt": "2026-12-02 07:10 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -10796,7 +10911,7 @@
           50380,
           50380,
           50380,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -10850,14 +10965,24 @@
           "at": "2026-12-01 12:49 KST",
           "price": 27400,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 27400,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 27400,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 9,
+      "priceCount": 11,
       "avgPrice": 27400,
       "minPrice": 27400,
       "maxPrice": 27400,
       "lastPrice": 27400,
-      "lastAt": "2026-12-01 12:49 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -10898,9 +11023,17 @@
           27400,
           27400,
           2
+        ],
+        [
+          "2026-12-02",
+          27400,
+          27400,
+          27400,
+          27400,
+          2
         ]
       ],
-      "uniqueDays": 5,
+      "uniqueDays": 6,
       "vendorItemId": "92656434229"
     },
     "8493592299": {
@@ -11238,7 +11371,7 @@
       "uniqueDays": 1
     },
     "7398457869": {
-      "productName": "엔칸토 청포도 베이스, 1.8kg, 1개",
+      "productName": "엔칸토 청포도 베이스",
       "category": "과일·베이스",
       "observations": [
         {
@@ -11375,14 +11508,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 18900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 16500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 27,
-      "avgPrice": 18811,
+      "priceCount": 28,
+      "avgPrice": 18729,
       "minPrice": 16500,
       "maxPrice": 18900,
-      "lastPrice": 18900,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastPrice": 16500,
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -11466,11 +11604,11 @@
         ],
         [
           "2026-12-02",
+          16500,
           18900,
-          18900,
-          18900,
-          18900,
-          1
+          17700,
+          16500,
+          2
         ]
       ],
       "uniqueDays": 11,
@@ -11567,14 +11705,19 @@
           "at": "2026-12-01 19:22 KST",
           "price": 23000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 23000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
-      "avgPrice": 23327,
+      "priceCount": 13,
+      "avgPrice": 23302,
       "minPrice": 23000,
       "maxPrice": 25020,
       "lastPrice": 23000,
-      "lastAt": "2026-12-01 19:22 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -11639,9 +11782,17 @@
           23000,
           23000,
           2
+        ],
+        [
+          "2026-12-02",
+          23000,
+          23000,
+          23000,
+          23000,
+          1
         ]
       ],
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "vendorItemId": "95665034868"
     },
     "8054602080": {
@@ -11672,14 +11823,19 @@
           "at": "2026-11-29 11:54 KST",
           "price": 26850,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 26850,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 5,
-      "avgPrice": 26700,
+      "priceCount": 6,
+      "avgPrice": 26725,
       "minPrice": 26340,
       "maxPrice": 26850,
       "lastPrice": 26850,
-      "lastAt": "2026-11-29 11:54 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -11720,9 +11876,17 @@
           26850,
           26850,
           1
+        ],
+        [
+          "2026-12-02",
+          26850,
+          26850,
+          26850,
+          26850,
+          1
         ]
       ],
-      "uniqueDays": 5,
+      "uniqueDays": 6,
       "vendorItemId": "89732354095"
     },
     "8485035226": {
@@ -11948,14 +12112,19 @@
           "at": "2026-12-02 07:20 KST",
           "price": 102630,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 102630,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 102630,
       "minPrice": 102630,
       "maxPrice": 102630,
       "lastPrice": 102630,
-      "lastAt": "2026-12-02 07:20 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -12027,7 +12196,7 @@
           102630,
           102630,
           102630,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -12756,14 +12925,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 32900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 32900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 32900,
       "minPrice": 32900,
       "maxPrice": 32900,
       "lastPrice": 32900,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -12851,7 +13025,7 @@
           32900,
           32900,
           32900,
-          1
+          2
         ]
       ],
       "uniqueDays": 11,
@@ -12950,14 +13124,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 7500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 7500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
+      "priceCount": 19,
       "avgPrice": 7500,
       "minPrice": 7500,
       "maxPrice": 7500,
       "lastPrice": 7500,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -13045,7 +13224,7 @@
           7500,
           7500,
           7500,
-          1
+          2
         ]
       ],
       "uniqueDays": 11,
@@ -13104,14 +13283,19 @@
           "at": "2026-12-01 12:49 KST",
           "price": 20650,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 20650,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 10,
-      "avgPrice": 21110,
+      "priceCount": 11,
+      "avgPrice": 21068,
       "minPrice": 20650,
       "maxPrice": 21800,
       "lastPrice": 20650,
-      "lastAt": "2026-12-01 12:49 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -13168,9 +13352,17 @@
           20995,
           20650,
           2
+        ],
+        [
+          "2026-12-02",
+          20650,
+          20650,
+          20650,
+          20650,
+          1
         ]
       ],
-      "uniqueDays": 7,
+      "uniqueDays": 8,
       "vendorItemId": "94569631866"
     },
     "8676888174": {
@@ -13449,14 +13641,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 4900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 4900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 4985,
+      "priceCount": 18,
+      "avgPrice": 4980,
       "minPrice": 4900,
       "maxPrice": 5060,
       "lastPrice": 4900,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -13528,7 +13725,7 @@
           4900,
           4900,
           4900,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -13607,14 +13804,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 16000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 16000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
+      "priceCount": 15,
       "avgPrice": 16000,
       "minPrice": 16000,
       "maxPrice": 16000,
       "lastPrice": 16000,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -13678,14 +13880,14 @@
           16000,
           16000,
           16000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
       "vendorItemId": "70599790721"
     },
     "6523554795": {
-      "productName": "토스키 블루 큐라소향 시럽, 1L, 1개",
+      "productName": "토스키 블루 큐라소향 시럽",
       "category": "시럽·소스",
       "observations": [
         {
@@ -13747,14 +13949,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 16000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 16000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 16000,
       "minPrice": 16000,
       "maxPrice": 16000,
       "lastPrice": 16000,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -13802,7 +14009,7 @@
           16000,
           16000,
           16000,
-          1
+          2
         ]
       ],
       "uniqueDays": 6,
@@ -13876,14 +14083,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 15000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 15000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
-      "avgPrice": 15077,
+      "priceCount": 14,
+      "avgPrice": 15071,
       "minPrice": 15000,
       "maxPrice": 16000,
       "lastPrice": 15000,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -13955,7 +14167,7 @@
           15000,
           15000,
           15000,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -14982,7 +15194,7 @@
       "vendorItemId": "95095041343"
     },
     "6346850048": {
-      "productName": "우리차 누룽지 둥굴레차",
+      "productName": "우리차 누룽지 둥굴레차, 1.5g, 100개입, 1개",
       "category": "티·탄산수",
       "observations": [
         {
@@ -15144,14 +15356,19 @@
           "at": "2026-12-02 07:44 KST",
           "price": 7760,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 7540,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 32,
-      "avgPrice": 7579,
+      "priceCount": 33,
+      "avgPrice": 7578,
       "minPrice": 7460,
       "maxPrice": 7760,
-      "lastPrice": 7760,
-      "lastAt": "2026-12-02 07:44 KST",
+      "lastPrice": 7540,
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -15221,9 +15438,9 @@
           "2026-12-02",
           7540,
           7760,
-          7613,
-          7760,
-          3
+          7595,
+          7540,
+          4
         ]
       ],
       "uniqueDays": 9,
@@ -15307,14 +15524,19 @@
           "at": "2026-12-02 07:33 KST",
           "price": 8050,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 8050,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 8050,
       "minPrice": 8050,
       "maxPrice": 8050,
       "lastPrice": 8050,
-      "lastAt": "2026-12-02 07:33 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -15394,7 +15616,7 @@
           8050,
           8050,
           8050,
-          2
+          3
         ]
       ],
       "uniqueDays": 10,
@@ -15559,7 +15781,7 @@
       "vendorItemId": "94416295725"
     },
     "8457111396": {
-      "productName": "국산 100% 미담식품 깊고 구수한 돼지감자차 티백",
+      "productName": "국산 100% 미담식품 깊고 구수한 돼지감자차 티백, 1g, 1개, 100개입",
       "category": "티·탄산수",
       "observations": [
         {
@@ -15636,14 +15858,19 @@
           "at": "2026-12-02 07:33 KST",
           "price": 15900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 24900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
-      "avgPrice": 21900,
+      "priceCount": 16,
+      "avgPrice": 22088,
       "minPrice": 15900,
       "maxPrice": 24900,
-      "lastPrice": 15900,
-      "lastAt": "2026-12-02 07:33 KST",
+      "lastPrice": 24900,
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -15712,10 +15939,10 @@
         [
           "2026-12-02",
           15900,
-          15900,
-          15900,
-          15900,
-          1
+          24900,
+          20400,
+          24900,
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -15957,14 +16184,19 @@
           "at": "2026-12-02 07:06 KST",
           "price": 12730,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 12730,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 12730,
       "minPrice": 12730,
       "maxPrice": 12730,
       "lastPrice": 12730,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -16036,7 +16268,7 @@
           12730,
           12730,
           12730,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -16105,14 +16337,19 @@
           "at": "2026-12-02 07:06 KST",
           "price": 12730,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 12730,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
-      "avgPrice": 12568,
+      "priceCount": 13,
+      "avgPrice": 12580,
       "minPrice": 12080,
       "maxPrice": 12730,
       "lastPrice": 12730,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -16168,7 +16405,7 @@
           12730,
           12730,
           12730,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -16232,14 +16469,19 @@
           "at": "2026-12-02 07:13 KST",
           "price": 8400,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 8400,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
-      "avgPrice": 8445,
+      "priceCount": 12,
+      "avgPrice": 8442,
       "minPrice": 8400,
       "maxPrice": 8900,
       "lastPrice": 8400,
-      "lastAt": "2026-12-02 07:13 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -16287,7 +16529,7 @@
           8400,
           8400,
           8400,
-          2
+          3
         ]
       ],
       "uniqueDays": 6,
@@ -16351,14 +16593,19 @@
           "at": "2026-12-01 19:26 KST",
           "price": 9980,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 9980,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
+      "priceCount": 12,
       "avgPrice": 9980,
       "minPrice": 9980,
       "maxPrice": 9980,
       "lastPrice": 9980,
-      "lastAt": "2026-12-01 19:26 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -16407,9 +16654,17 @@
           9980,
           9980,
           3
+        ],
+        [
+          "2026-12-02",
+          9980,
+          9980,
+          9980,
+          9980,
+          1
         ]
       ],
-      "uniqueDays": 6,
+      "uniqueDays": 7,
       "vendorItemId": "95204464339"
     },
     "9192487825": {
@@ -16832,14 +17087,19 @@
           "at": "2026-12-02 07:30 KST",
           "price": 15890,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 15890,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 36,
+      "priceCount": 37,
       "avgPrice": 15890,
       "minPrice": 15890,
       "maxPrice": 15890,
       "lastPrice": 15890,
-      "lastAt": "2026-12-02 07:30 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -16927,14 +17187,14 @@
           15890,
           15890,
           15890,
-          2
+          3
         ]
       ],
       "uniqueDays": 11,
       "vendorItemId": "94780941238"
     },
     "9411208937": {
-      "productName": "딥 플러스 바닐라 시럽 마다가스카르산 씨드 함유",
+      "productName": "딥 플러스 바닐라 시럽 마다가스카르산 씨드 함유, 1개, 1L",
       "category": "시럽·소스",
       "observations": [
         {
@@ -17001,14 +17261,19 @@
           "at": "2026-12-02 07:05 KST",
           "price": 8490,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 9310,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
-      "avgPrice": 8932,
+      "priceCount": 14,
+      "avgPrice": 8959,
       "minPrice": 8490,
       "maxPrice": 9310,
-      "lastPrice": 8490,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastPrice": 9310,
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -17077,10 +17342,10 @@
         [
           "2026-12-02",
           8490,
-          8490,
-          8490,
-          8490,
-          1
+          9310,
+          8900,
+          9310,
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -17224,14 +17489,19 @@
           "at": "2026-12-02 07:16 KST",
           "price": 9030,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 9030,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 27,
-      "avgPrice": 8940,
+      "priceCount": 28,
+      "avgPrice": 8943,
       "minPrice": 8220,
       "maxPrice": 9030,
       "lastPrice": 9030,
-      "lastAt": "2026-12-02 07:16 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -17311,7 +17581,7 @@
           9030,
           9030,
           9030,
-          2
+          3
         ]
       ],
       "uniqueDays": 10,
@@ -18288,14 +18558,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 12980,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 12980,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
+      "priceCount": 19,
       "avgPrice": 12980,
       "minPrice": 12980,
       "maxPrice": 12980,
       "lastPrice": 12980,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -18367,7 +18642,7 @@
           12980,
           12980,
           12980,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -18401,14 +18676,24 @@
           "at": "2026-11-26 14:40 KST",
           "price": 29410,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 29410,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 29410,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 5,
+      "priceCount": 7,
       "avgPrice": 29410,
       "minPrice": 29410,
       "maxPrice": 29410,
       "lastPrice": 29410,
-      "lastAt": "2026-11-26 14:40 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -18425,9 +18710,17 @@
           29410,
           29410,
           4
+        ],
+        [
+          "2026-12-02",
+          29410,
+          29410,
+          29410,
+          29410,
+          2
         ]
       ],
-      "uniqueDays": 2,
+      "uniqueDays": 3,
       "vendorItemId": "93710062659"
     },
     "7660088660": {
@@ -18548,14 +18841,19 @@
           "at": "2026-12-02 07:19 KST",
           "price": 11980,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 11980,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 23,
-      "avgPrice": 12111,
+      "priceCount": 24,
+      "avgPrice": 12105,
       "minPrice": 11980,
       "maxPrice": 12240,
       "lastPrice": 11980,
-      "lastAt": "2026-12-02 07:19 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -18611,7 +18909,7 @@
           11980,
           11980,
           11980,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -18883,14 +19181,24 @@
           "at": "2026-12-02 07:18 KST",
           "price": 19760,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 19760,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 19760,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 22,
-      "avgPrice": 19775,
+      "priceCount": 24,
+      "avgPrice": 19774,
       "minPrice": 19760,
       "maxPrice": 20100,
       "lastPrice": 19760,
-      "lastAt": "2026-12-02 07:18 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -18946,7 +19254,7 @@
           19760,
           19760,
           19760,
-          1
+          3
         ]
       ],
       "uniqueDays": 7,
@@ -19211,14 +19519,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 9090,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 9090,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 8966,
+      "priceCount": 18,
+      "avgPrice": 8973,
       "minPrice": 6990,
       "maxPrice": 9090,
       "lastPrice": 9090,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -19282,14 +19595,14 @@
           9090,
           9090,
           9090,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
       "vendorItemId": "95838290288"
     },
     "7572829529": {
-      "productName": "모나리자 스마트 다용도 키친타올 250매, 250매, 12개",
+      "productName": "모나리자 스마트 다용도 키친타올 250매",
       "category": "매장소모품",
       "observations": [
         {
@@ -19441,14 +19754,29 @@
           "at": "2026-12-02 07:08 KST",
           "price": 12730,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 12730,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 12730,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 11230,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 30,
-      "avgPrice": 12680,
+      "priceCount": 33,
+      "avgPrice": 12639,
       "minPrice": 11230,
       "maxPrice": 12730,
-      "lastPrice": 12730,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastPrice": 11230,
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -19516,11 +19844,11 @@
         ],
         [
           "2026-12-02",
+          11230,
           12730,
-          12730,
-          12730,
-          12730,
-          3
+          12480,
+          11230,
+          6
         ]
       ],
       "uniqueDays": 9,
@@ -19629,14 +19957,24 @@
           "at": "2026-12-02 07:03 KST",
           "price": 7130,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 7130,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 7130,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 20,
+      "priceCount": 22,
       "avgPrice": 7130,
       "minPrice": 7130,
       "maxPrice": 7130,
       "lastPrice": 7130,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -19708,7 +20046,7 @@
           7130,
           7130,
           7130,
-          1
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -19802,14 +20140,29 @@
           "at": "2026-12-02 07:08 KST",
           "price": 13260,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 13260,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 13260,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 13260,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 13196,
+      "priceCount": 20,
+      "avgPrice": 13206,
       "minPrice": 12990,
       "maxPrice": 13260,
       "lastPrice": 13260,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -19881,7 +20234,7 @@
           13260,
           13260,
           13260,
-          1
+          4
         ]
       ],
       "uniqueDays": 9,
@@ -19955,14 +20308,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 10990,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 10990,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 10990,
       "minPrice": 10990,
       "maxPrice": 10990,
       "lastPrice": 10990,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -20026,7 +20384,7 @@
           10990,
           10990,
           10990,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -20124,14 +20482,19 @@
           "at": "2026-12-02 07:09 KST",
           "price": 91380,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 79380,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
-      "avgPrice": 89898,
-      "minPrice": 80180,
+      "priceCount": 13,
+      "avgPrice": 89089,
+      "minPrice": 79380,
       "maxPrice": 96000,
-      "lastPrice": 91380,
-      "lastAt": "2026-12-02 07:09 KST",
+      "lastPrice": 79380,
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -20191,11 +20554,11 @@
         ],
         [
           "2026-12-02",
+          79380,
           91380,
-          91380,
-          91380,
-          91380,
-          1
+          85380,
+          79380,
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -20352,7 +20715,7 @@
       "vendorItemId": "95969021427"
     },
     "7460888891": {
-      "productName": "포담팩 카페테이크아웃 종이컵홀더 92파이 98파이 멀티홀더 옐로우 햇살",
+      "productName": "포담팩 카페테이크아웃 종이컵홀더 92파이 98파이 멀티홀더 옐로우 햇살, 1개, 1000개",
       "category": "빨대·홀더",
       "observations": [
         {
@@ -20414,14 +20777,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 25800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 25800,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
-      "avgPrice": 25786,
+      "priceCount": 13,
+      "avgPrice": 25787,
       "minPrice": 25630,
       "maxPrice": 25800,
       "lastPrice": 25800,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -20485,7 +20853,7 @@
           25800,
           25800,
           25800,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -20839,7 +21207,7 @@
       "vendorItemId": "95618774797"
     },
     "7123864170": {
-      "productName": "네이쳐티 넘치는 딸기 베이스, 1kg, 1개",
+      "productName": "네이쳐티 넘치는 딸기 베이스",
       "category": "과일·베이스",
       "observations": [
         {
@@ -21001,14 +21369,19 @@
           "at": "2026-12-02 07:25 KST",
           "price": 12000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 12000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 32,
+      "priceCount": 33,
       "avgPrice": 12000,
       "minPrice": 12000,
       "maxPrice": 12000,
       "lastPrice": 12000,
-      "lastAt": "2026-12-02 07:25 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -21088,7 +21461,7 @@
           12000,
           12000,
           12000,
-          3
+          4
         ]
       ],
       "uniqueDays": 10,
@@ -21192,14 +21565,29 @@
           "at": "2026-12-02 07:03 KST",
           "price": 12500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 12500,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 12500,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 12500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
+      "priceCount": 22,
       "avgPrice": 12500,
       "minPrice": 12500,
       "maxPrice": 12500,
       "lastPrice": 12500,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -21271,14 +21659,14 @@
           12500,
           12500,
           12500,
-          1
+          4
         ]
       ],
       "uniqueDays": 9,
       "vendorItemId": "95469698186"
     },
     "9699325436": {
-      "productName": "믹소 보성말차 파우더, 1kg, 1개, 1개입",
+      "productName": "믹소 보성말차 파우더",
       "category": "파우더",
       "observations": [
         {
@@ -21360,14 +21748,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 15850,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 15850,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 15850,
       "minPrice": 15850,
       "maxPrice": 15850,
       "lastPrice": 15850,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -21439,7 +21832,7 @@
           15850,
           15850,
           15850,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -21508,14 +21901,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 17100,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 17100,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 17100,
       "minPrice": 17100,
       "maxPrice": 17100,
       "lastPrice": 17100,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -21587,14 +21985,14 @@
           17100,
           17100,
           17100,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
       "vendorItemId": "95126253226"
     },
     "9539597830": {
-      "productName": "가루박사 보성 말차 파우더",
+      "productName": "가루박사 보성 말차 파우더, 500g, 1개, 1개입",
       "category": "파우더",
       "observations": [
         {
@@ -21656,14 +22054,19 @@
           "at": "2026-12-02 07:36 KST",
           "price": 9190,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 9190,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 9190,
       "minPrice": 9190,
       "maxPrice": 9190,
       "lastPrice": 9190,
-      "lastAt": "2026-12-02 07:36 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -21735,7 +22138,7 @@
           9190,
           9190,
           9190,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -22099,14 +22502,19 @@
           "at": "2026-12-02 07:48 KST",
           "price": 28300,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 28300,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 29,
+      "priceCount": 30,
       "avgPrice": 28300,
       "minPrice": 28300,
       "maxPrice": 28300,
       "lastPrice": 28300,
-      "lastAt": "2026-12-02 07:48 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -22170,7 +22578,7 @@
           28300,
           28300,
           28300,
-          4
+          5
         ]
       ],
       "uniqueDays": 8,
@@ -22284,14 +22692,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 17900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 17900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 21,
+      "priceCount": 22,
       "avgPrice": 17900,
       "minPrice": 17900,
       "maxPrice": 17900,
       "lastPrice": 17900,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -22379,7 +22792,7 @@
           17900,
           17900,
           17900,
-          2
+          3
         ]
       ],
       "uniqueDays": 11,
@@ -22478,14 +22891,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 17900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 17900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
-      "avgPrice": 18011,
+      "priceCount": 19,
+      "avgPrice": 18005,
       "minPrice": 17900,
       "maxPrice": 19900,
       "lastPrice": 17900,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -22573,7 +22991,7 @@
           17900,
           17900,
           17900,
-          1
+          2
         ]
       ],
       "uniqueDays": 11,
@@ -22652,14 +23070,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 10650,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 10650,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
-      "avgPrice": 10589,
+      "priceCount": 15,
+      "avgPrice": 10593,
       "minPrice": 9800,
       "maxPrice": 10650,
       "lastPrice": 10650,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -22739,7 +23162,7 @@
           10650,
           10650,
           10650,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -22970,14 +23393,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 26950,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 26950,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 22,
+      "priceCount": 23,
       "avgPrice": 26950,
       "minPrice": 26950,
       "maxPrice": 26950,
       "lastPrice": 26950,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -23049,7 +23477,7 @@
           26950,
           26950,
           26950,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -23268,14 +23696,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 5030,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 5030,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
-      "avgPrice": 5064,
+      "priceCount": 15,
+      "avgPrice": 5062,
       "minPrice": 5030,
       "maxPrice": 5190,
       "lastPrice": 5030,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -23347,7 +23780,7 @@
           5030,
           5030,
           5030,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -23490,14 +23923,19 @@
           "at": "2026-12-02 07:34 KST",
           "price": 5620,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 5620,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 21,
+      "priceCount": 22,
       "avgPrice": 5620,
       "minPrice": 5620,
       "maxPrice": 5620,
       "lastPrice": 5620,
-      "lastAt": "2026-12-02 07:34 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -23569,7 +24007,7 @@
           5620,
           5620,
           5620,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -23648,14 +24086,19 @@
           "at": "2026-12-02 07:16 KST",
           "price": 19670,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 19670,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
-      "avgPrice": 19631,
+      "priceCount": 15,
+      "avgPrice": 19634,
       "minPrice": 19460,
       "maxPrice": 19710,
       "lastPrice": 19670,
-      "lastAt": "2026-12-02 07:16 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -23719,7 +24162,7 @@
           19670,
           19670,
           19670,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -24314,14 +24757,19 @@
           "at": "2026-12-02 07:30 KST",
           "price": 14460,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 14460,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 29,
+      "priceCount": 30,
       "avgPrice": 14460,
       "minPrice": 14460,
       "maxPrice": 14460,
       "lastPrice": 14460,
-      "lastAt": "2026-12-02 07:30 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-16",
@@ -24417,7 +24865,7 @@
           14460,
           14460,
           14460,
-          4
+          5
         ]
       ],
       "uniqueDays": 12,
@@ -25265,14 +25713,19 @@
           "at": "2026-12-02 07:06 KST",
           "price": 13300,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 13300,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 13300,
       "minPrice": 13300,
       "maxPrice": 13300,
       "lastPrice": 13300,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -25352,7 +25805,7 @@
           13300,
           13300,
           13300,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -26255,14 +26708,19 @@
           "at": "2026-12-02 07:05 KST",
           "price": 160000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 160000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 9,
+      "priceCount": 10,
       "avgPrice": 160000,
       "minPrice": 160000,
       "maxPrice": 160000,
       "lastPrice": 160000,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -26310,7 +26768,7 @@
           160000,
           160000,
           160000,
-          1
+          2
         ]
       ],
       "uniqueDays": 6,
@@ -26501,7 +26959,7 @@
       "vendorItemId": "92286579122"
     },
     "8243951010": {
-      "productName": "산내들농원 사양벌꿀",
+      "productName": "산내들농원 사양벌꿀, 1kg, 1개",
       "category": "당류·토핑",
       "observations": [
         {
@@ -26578,14 +27036,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 10000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 10000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 10000,
       "minPrice": 10000,
       "maxPrice": 10000,
       "lastPrice": 10000,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -26649,7 +27112,7 @@
           10000,
           10000,
           10000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -26723,14 +27186,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 9990,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 9990,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
-      "avgPrice": 9491,
+      "priceCount": 14,
+      "avgPrice": 9526,
       "minPrice": 8360,
       "maxPrice": 9990,
       "lastPrice": 9990,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -26794,7 +27262,7 @@
           9990,
           9990,
           9990,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -26868,14 +27336,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 8970,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 8970,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
-      "avgPrice": 9035,
+      "priceCount": 14,
+      "avgPrice": 9030,
       "minPrice": 8970,
       "maxPrice": 9250,
       "lastPrice": 8970,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -26939,7 +27412,7 @@
           8970,
           8970,
           8970,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -27028,14 +27501,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 15990,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 15990,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 15990,
       "minPrice": 15990,
       "maxPrice": 15990,
       "lastPrice": 15990,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -27107,7 +27585,7 @@
           15990,
           15990,
           15990,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -27598,14 +28076,19 @@
           "at": "2026-12-01 19:19 KST",
           "price": 6480,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 6480,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 10,
+      "priceCount": 11,
       "avgPrice": 6480,
       "minPrice": 6480,
       "maxPrice": 6480,
       "lastPrice": 6480,
-      "lastAt": "2026-12-01 19:19 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -27670,9 +28153,17 @@
           6480,
           6480,
           2
+        ],
+        [
+          "2026-12-02",
+          6480,
+          6480,
+          6480,
+          6480,
+          1
         ]
       ],
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "vendorItemId": "91656067084"
     },
     "8900660404": {
@@ -28289,7 +28780,7 @@
       "vendorItemId": "5348415946"
     },
     "9493852898": {
-      "productName": "토스키 카라멜 시럽 750ml, 1개, 750ml",
+      "productName": "토스키 카라멜 시럽 750ml",
       "category": "시럽·소스",
       "observations": [
         {
@@ -28386,14 +28877,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 9500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 9500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
+      "priceCount": 20,
       "avgPrice": 9500,
       "minPrice": 9500,
       "maxPrice": 9500,
       "lastPrice": 9500,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -28457,7 +28953,7 @@
           9500,
           9500,
           9500,
-          2
+          3
         ]
       ],
       "uniqueDays": 8,
@@ -29674,14 +30170,19 @@
           "at": "2026-12-02 07:46 KST",
           "price": 6000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 6000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 25,
-      "avgPrice": 6132,
+      "priceCount": 26,
+      "avgPrice": 6127,
       "minPrice": 6000,
       "maxPrice": 6180,
       "lastPrice": 6000,
-      "lastAt": "2026-12-02 07:46 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -29743,9 +30244,9 @@
           "2026-12-02",
           6000,
           6180,
-          6090,
+          6060,
           6000,
-          2
+          3
         ]
       ],
       "uniqueDays": 8,
@@ -30162,7 +30663,7 @@
       "vendorItemId": "93496242369"
     },
     "7398450358": {
-      "productName": "엔칸토 한라봉 베이스, 1.8kg, 1개",
+      "productName": "엔칸토 한라봉 베이스",
       "category": "과일·베이스",
       "observations": [
         {
@@ -30244,14 +30745,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 20500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 20500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 20500,
       "minPrice": 20500,
       "maxPrice": 20500,
       "lastPrice": 20500,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -30323,7 +30829,7 @@
           20500,
           20500,
           20500,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -30382,14 +30888,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 11900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 11900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 10,
-      "avgPrice": 11700,
+      "priceCount": 11,
+      "avgPrice": 11718,
       "minPrice": 10900,
       "maxPrice": 11900,
       "lastPrice": 11900,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -30461,7 +30972,7 @@
           11900,
           11900,
           11900,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -30530,14 +31041,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 15340,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 15340,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 15340,
       "minPrice": 15340,
       "maxPrice": 15340,
       "lastPrice": 15340,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -30601,7 +31117,7 @@
           15340,
           15340,
           15340,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -30670,14 +31186,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 9960,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 9960,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
-      "avgPrice": 9885,
+      "priceCount": 13,
+      "avgPrice": 9891,
       "minPrice": 9660,
       "maxPrice": 9960,
       "lastPrice": 9960,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -30741,7 +31262,7 @@
           9960,
           9960,
           9960,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -31015,14 +31536,19 @@
           "at": "2026-12-02 07:42 KST",
           "price": 26060,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 26060,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 25,
-      "avgPrice": 25656,
+      "priceCount": 26,
+      "avgPrice": 25671,
       "minPrice": 15950,
       "maxPrice": 26060,
       "lastPrice": 26060,
-      "lastAt": "2026-12-02 07:42 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -31094,7 +31620,7 @@
           26060,
           26060,
           26060,
-          3
+          4
         ]
       ],
       "uniqueDays": 9,
@@ -31158,14 +31684,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 8990,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 8990,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
+      "priceCount": 12,
       "avgPrice": 8990,
       "minPrice": 8990,
       "maxPrice": 8990,
       "lastPrice": 8990,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -31229,7 +31760,7 @@
           8990,
           8990,
           8990,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -31555,14 +32086,19 @@
           "at": "2026-12-02 07:31 KST",
           "price": 14490,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 14490,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 37,
+      "priceCount": 38,
       "avgPrice": 14490,
       "minPrice": 14490,
       "maxPrice": 14490,
       "lastPrice": 14490,
-      "lastAt": "2026-12-02 07:31 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -31634,7 +32170,7 @@
           14490,
           14490,
           14490,
-          5
+          6
         ]
       ],
       "uniqueDays": 9,
@@ -33037,14 +33573,19 @@
           "at": "2026-12-02 07:10 KST",
           "price": 62500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 62500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
+      "priceCount": 12,
       "avgPrice": 62500,
       "minPrice": 62500,
       "maxPrice": 62500,
       "lastPrice": 62500,
-      "lastAt": "2026-12-02 07:10 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -33100,7 +33641,7 @@
           62500,
           62500,
           62500,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -33484,14 +34025,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 38500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 38500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 21,
+      "priceCount": 22,
       "avgPrice": 38500,
       "minPrice": 38500,
       "maxPrice": 38500,
       "lastPrice": 38500,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -33555,7 +34101,7 @@
           38500,
           38500,
           38500,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -33933,14 +34479,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 112220,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 112220,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
-      "avgPrice": 112864,
+      "priceCount": 12,
+      "avgPrice": 112810,
       "minPrice": 112220,
       "maxPrice": 113400,
       "lastPrice": 112220,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -33996,7 +34547,7 @@
           112220,
           112220,
           112220,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -34085,14 +34636,19 @@
           "at": "2026-12-02 07:10 KST",
           "price": 79900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 79900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 79900,
       "minPrice": 79900,
       "maxPrice": 79900,
       "lastPrice": 79900,
-      "lastAt": "2026-12-02 07:10 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -34156,14 +34712,14 @@
           79900,
           79900,
           79900,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
       "vendorItemId": "96085987737"
     },
     "8799309080": {
-      "productName": "파이토메이드 NFC착즙 100% 유기농 레몬즙",
+      "productName": "파이토메이드 NFC착즙 100% 유기농 레몬즙, 1개, 500ml",
       "category": "시럽·소스",
       "observations": [
         {
@@ -34245,14 +34801,19 @@
           "at": "2026-12-02 07:10 KST",
           "price": 5000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 5200,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
-      "avgPrice": 5162,
+      "priceCount": 17,
+      "avgPrice": 5165,
       "minPrice": 5000,
       "maxPrice": 5200,
-      "lastPrice": 5000,
-      "lastAt": "2026-12-02 07:10 KST",
+      "lastPrice": 5200,
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -34337,17 +34898,17 @@
         [
           "2026-12-02",
           5000,
-          5000,
-          5000,
-          5000,
-          1
+          5200,
+          5100,
+          5200,
+          2
         ]
       ],
       "uniqueDays": 11,
       "vendorItemId": "92654330350"
     },
     "9077140166": {
-      "productName": "후버 100% NFC 착즙 레몬즙, 2개, 1L",
+      "productName": "후버 100% NFC 착즙 레몬즙",
       "category": "시럽·소스",
       "observations": [
         {
@@ -34409,14 +34970,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 12900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 11880,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
-      "avgPrice": 12730,
+      "priceCount": 13,
+      "avgPrice": 12665,
       "minPrice": 11880,
       "maxPrice": 12900,
-      "lastPrice": 12900,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastPrice": 11880,
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -34476,11 +35042,11 @@
         ],
         [
           "2026-12-02",
+          11880,
           12900,
-          12900,
-          12900,
-          12900,
-          1
+          12390,
+          11880,
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -35253,14 +35819,19 @@
           "at": "2026-12-02 07:05 KST",
           "price": 18700,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 18700,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
+      "priceCount": 12,
       "avgPrice": 18700,
       "minPrice": 18700,
       "maxPrice": 18700,
       "lastPrice": 18700,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -35324,7 +35895,7 @@
           18700,
           18700,
           18700,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -35408,14 +35979,19 @@
           "at": "2026-12-02 07:46 KST",
           "price": 8900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 8900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 8900,
       "minPrice": 8900,
       "maxPrice": 8900,
       "lastPrice": 8900,
-      "lastAt": "2026-12-02 07:46 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -35463,7 +36039,7 @@
           8900,
           8900,
           8900,
-          3
+          4
         ]
       ],
       "uniqueDays": 6,
@@ -35910,14 +36486,24 @@
           "at": "2026-12-01 19:59 KST",
           "price": 26320,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 26320,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 26320,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 21,
-      "avgPrice": 26070,
+      "priceCount": 23,
+      "avgPrice": 26092,
       "minPrice": 25850,
       "maxPrice": 26320,
       "lastPrice": 26320,
-      "lastAt": "2026-12-01 19:59 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -35974,9 +36560,17 @@
           26242,
           26320,
           6
+        ],
+        [
+          "2026-12-02",
+          26320,
+          26320,
+          26320,
+          26320,
+          2
         ]
       ],
-      "uniqueDays": 7,
+      "uniqueDays": 8,
       "vendorItemId": "92466550064"
     },
     "8288390173": {
@@ -36077,14 +36671,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 29610,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 29610,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
-      "avgPrice": 29586,
+      "priceCount": 20,
+      "avgPrice": 29587,
       "minPrice": 29150,
       "maxPrice": 29610,
       "lastPrice": 29610,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -36148,7 +36747,7 @@
           29610,
           29610,
           29610,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -36776,7 +37375,7 @@
       "vendorItemId": "95618826521"
     },
     "7398448558": {
-      "productName": "엔칸토 골드키위 음료베이스, 1개, 1.8kg",
+      "productName": "엔칸토 골드키위 음료베이스",
       "category": "과일·베이스",
       "observations": [
         {
@@ -36838,14 +37437,19 @@
           "at": "2026-12-02 07:01 KST",
           "price": 20000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 20000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 20000,
       "minPrice": 20000,
       "maxPrice": 20000,
       "lastPrice": 20000,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -36901,7 +37505,7 @@
           20000,
           20000,
           20000,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -38671,14 +39275,19 @@
           "at": "2026-12-02 07:25 KST",
           "price": 46000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 46000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 46000,
       "minPrice": 46000,
       "maxPrice": 46000,
       "lastPrice": 46000,
-      "lastAt": "2026-12-02 07:25 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -38742,7 +39351,7 @@
           46000,
           46000,
           46000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -38816,14 +39425,19 @@
           "at": "2026-12-02 07:25 KST",
           "price": 51700,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 51700,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 51700,
       "minPrice": 51700,
       "maxPrice": 51700,
       "lastPrice": 51700,
-      "lastAt": "2026-12-02 07:25 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -38887,7 +39501,7 @@
           51700,
           51700,
           51700,
-          2
+          3
         ]
       ],
       "uniqueDays": 8,
@@ -38980,14 +39594,19 @@
           "at": "2026-12-02 07:09 KST",
           "price": 7900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 7900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
-      "avgPrice": 8809,
+      "priceCount": 12,
+      "avgPrice": 8733,
       "minPrice": 7900,
       "maxPrice": 9900,
       "lastPrice": 7900,
-      "lastAt": "2026-12-02 07:09 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -39043,14 +39662,14 @@
           7900,
           7900,
           7900,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
       "vendorItemId": "93135130626"
     },
     "8308532704": {
-      "productName": "줄줄이 일회용 숟가락 개별포장 투명 1박스 1500개, 1개, 1500개입",
+      "productName": "줄줄이 일회용 숟가락 개별포장 투명 1박스 1500개",
       "category": "매장소모품",
       "observations": [
         {
@@ -39097,14 +39716,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 32500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 30000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 9,
-      "avgPrice": 32500,
-      "minPrice": 32500,
+      "priceCount": 10,
+      "avgPrice": 32250,
+      "minPrice": 30000,
       "maxPrice": 32500,
-      "lastPrice": 32500,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastPrice": 30000,
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -39148,11 +39772,11 @@
         ],
         [
           "2026-12-02",
+          30000,
           32500,
-          32500,
-          32500,
-          32500,
-          1
+          31250,
+          30000,
+          2
         ]
       ],
       "uniqueDays": 6,
@@ -39684,14 +40308,19 @@
           "at": "2026-12-02 07:48 KST",
           "price": 28300,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 28300,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 28127,
+      "priceCount": 18,
+      "avgPrice": 28137,
       "minPrice": 25360,
       "maxPrice": 28300,
       "lastPrice": 28300,
-      "lastAt": "2026-12-02 07:48 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -39755,7 +40384,7 @@
           28300,
           28300,
           28300,
-          2
+          3
         ]
       ],
       "uniqueDays": 8,
@@ -41046,14 +41675,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 7350,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 7350,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
+      "priceCount": 15,
       "avgPrice": 7350,
       "minPrice": 7350,
       "maxPrice": 7350,
       "lastPrice": 7350,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -41125,7 +41759,7 @@
           7350,
           7350,
           7350,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -41773,14 +42407,19 @@
           "at": "2026-12-01 19:16 KST",
           "price": 16000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 16000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 9,
+      "priceCount": 10,
       "avgPrice": 16000,
       "minPrice": 16000,
       "maxPrice": 16000,
       "lastPrice": 16000,
-      "lastAt": "2026-12-01 19:16 KST",
+      "lastAt": "2026-12-02 20:25 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -41829,9 +42468,17 @@
           16000,
           16000,
           3
+        ],
+        [
+          "2026-12-02",
+          16000,
+          16000,
+          16000,
+          16000,
+          1
         ]
       ],
-      "uniqueDays": 6,
+      "uniqueDays": 7,
       "vendorItemId": "70599790996"
     },
     "9731779785": {
@@ -42571,14 +43218,19 @@
           "at": "2026-12-01 19:45 KST",
           "price": 5910,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 5910,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 10,
+      "priceCount": 11,
       "avgPrice": 5910,
       "minPrice": 5910,
       "maxPrice": 5910,
       "lastPrice": 5910,
-      "lastAt": "2026-12-01 19:45 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -42627,9 +43279,17 @@
           5910,
           5910,
           3
+        ],
+        [
+          "2026-12-02",
+          5910,
+          5910,
+          5910,
+          5910,
+          1
         ]
       ],
-      "uniqueDays": 6,
+      "uniqueDays": 7,
       "vendorItemId": "93626798435"
     },
     "6702295080": {
@@ -43113,7 +43773,7 @@
       "vendorItemId": "94276661317"
     },
     "7398453752": {
-      "productName": "엔칸토 망고 베이스, 1.8kg, 2개",
+      "productName": "엔칸토 망고 베이스",
       "category": "과일·베이스",
       "observations": [
         {
@@ -43195,14 +43855,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 35000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 35000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 35000,
       "minPrice": 35000,
       "maxPrice": 35000,
       "lastPrice": 35000,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -43282,7 +43947,7 @@
           35000,
           35000,
           35000,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -43754,14 +44419,19 @@
           "at": "2026-12-02 07:25 KST",
           "price": 23000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 23000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 22459,
+      "priceCount": 18,
+      "avgPrice": 22489,
       "minPrice": 18400,
       "maxPrice": 23000,
       "lastPrice": 23000,
-      "lastAt": "2026-12-02 07:25 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -43825,14 +44495,14 @@
           23000,
           23000,
           23000,
-          2
+          3
         ]
       ],
       "uniqueDays": 8,
       "vendorItemId": "95093451491"
     },
     "8444060567": {
-      "productName": "이노라이즈 이노미 요거트 파우더, 1kg, 2개, 1개입",
+      "productName": "이노라이즈 이노미 요거트 파우더",
       "category": "파우더",
       "observations": [
         {
@@ -43914,14 +44584,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 19190,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 19190,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 16,
+      "priceCount": 17,
       "avgPrice": 19190,
       "minPrice": 19190,
       "maxPrice": 19190,
       "lastPrice": 19190,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -43993,7 +44668,7 @@
           19190,
           19190,
           19190,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -44092,14 +44767,19 @@
           "at": "2026-12-02 07:06 KST",
           "price": 7950,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 7950,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
+      "priceCount": 19,
       "avgPrice": 7950,
       "minPrice": 7950,
       "maxPrice": 7950,
       "lastPrice": 7950,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -44179,7 +44859,7 @@
           7950,
           7950,
           7950,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -44553,14 +45233,19 @@
           "at": "2026-12-02 07:32 KST",
           "price": 51000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 51000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 21,
-      "avgPrice": 50810,
+      "priceCount": 22,
+      "avgPrice": 50818,
       "minPrice": 47000,
       "maxPrice": 51000,
       "lastPrice": 51000,
-      "lastAt": "2026-12-02 07:32 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -44624,7 +45309,7 @@
           51000,
           51000,
           51000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -45658,14 +46343,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 14900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 14900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 14900,
       "minPrice": 14900,
       "maxPrice": 14900,
       "lastPrice": 14900,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -45737,7 +46427,7 @@
           14900,
           14900,
           14900,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -45856,14 +46546,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 12930,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 12930,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 22,
+      "priceCount": 23,
       "avgPrice": 12930,
       "minPrice": 12930,
       "maxPrice": 12930,
       "lastPrice": 12930,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -45935,7 +46630,7 @@
           12930,
           12930,
           12930,
-          1
+          2
         ]
       ],
       "uniqueDays": 9,
@@ -46009,14 +46704,19 @@
           "at": "2026-12-01 19:21 KST",
           "price": 13600,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 13600,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 13600,
       "minPrice": 13600,
       "maxPrice": 13600,
       "lastPrice": 13600,
-      "lastAt": "2026-12-01 19:21 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -46081,9 +46781,17 @@
           13600,
           13600,
           2
+        ],
+        [
+          "2026-12-02",
+          13600,
+          13600,
+          13600,
+          13600,
+          1
         ]
       ],
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "vendorItemId": "85055102480"
     },
     "7170216199": {
@@ -47279,14 +47987,19 @@
           "at": "2026-12-02 07:48 KST",
           "price": 25890,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 25890,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 15,
-      "avgPrice": 25557,
+      "priceCount": 16,
+      "avgPrice": 25578,
       "minPrice": 20890,
       "maxPrice": 25890,
       "lastPrice": 25890,
-      "lastAt": "2026-12-02 07:48 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -47350,7 +48063,7 @@
           25890,
           25890,
           25890,
-          3
+          4
         ]
       ],
       "uniqueDays": 8,
@@ -48297,14 +49010,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 6070,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 6070,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
-      "avgPrice": 6035,
+      "priceCount": 12,
+      "avgPrice": 6038,
       "minPrice": 5880,
       "maxPrice": 6070,
       "lastPrice": 6070,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -48368,7 +49086,7 @@
           6070,
           6070,
           6070,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -48974,14 +49692,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 21500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 21500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 14,
+      "priceCount": 15,
       "avgPrice": 21500,
       "minPrice": 21500,
       "maxPrice": 21500,
       "lastPrice": 21500,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -49061,7 +49784,7 @@
           21500,
           21500,
           21500,
-          1
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -49902,14 +50625,19 @@
           "at": "2026-12-02 07:42 KST",
           "price": 57000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 57000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 22,
-      "avgPrice": 57264,
+      "priceCount": 23,
+      "avgPrice": 57252,
       "minPrice": 57000,
       "maxPrice": 59900,
       "lastPrice": 57000,
-      "lastAt": "2026-12-02 07:42 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -49973,7 +50701,7 @@
           57000,
           57000,
           57000,
-          3
+          4
         ]
       ],
       "uniqueDays": 8,
@@ -50259,14 +50987,19 @@
           "at": "2026-12-02 07:02 KST",
           "price": 10500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 10500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
+      "priceCount": 18,
       "avgPrice": 10500,
       "minPrice": 10500,
       "maxPrice": 10500,
       "lastPrice": 10500,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -50330,7 +51063,7 @@
           10500,
           10500,
           10500,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -50849,14 +51582,19 @@
           "at": "2026-12-02 07:42 KST",
           "price": 10900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 10900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
-      "avgPrice": 10438,
+      "priceCount": 14,
+      "avgPrice": 10471,
       "minPrice": 8900,
       "maxPrice": 10900,
       "lastPrice": 10900,
-      "lastAt": "2026-12-02 07:42 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -50920,7 +51658,7 @@
           10900,
           10900,
           10900,
-          2
+          3
         ]
       ],
       "uniqueDays": 8,
@@ -51496,14 +52234,19 @@
           "at": "2026-12-02 07:04 KST",
           "price": 22160,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 22160,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 18,
-      "avgPrice": 22769,
+      "priceCount": 19,
+      "avgPrice": 22737,
       "minPrice": 22160,
       "maxPrice": 24900,
       "lastPrice": 22160,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -51567,7 +52310,7 @@
           22160,
           22160,
           22160,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -51971,14 +52714,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 26420,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 26420,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 26420,
       "minPrice": 26420,
       "maxPrice": 26420,
       "lastPrice": 26420,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -52042,7 +52790,7 @@
           26420,
           26420,
           26420,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -52091,14 +52839,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 9900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 9900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 8,
+      "priceCount": 9,
       "avgPrice": 9900,
       "minPrice": 9900,
       "maxPrice": 9900,
       "lastPrice": 9900,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -52154,7 +52907,7 @@
           9900,
           9900,
           9900,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -52396,14 +53149,19 @@
           "at": "2026-12-02 07:11 KST",
           "price": 10200,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 10200,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 10200,
       "minPrice": 10200,
       "maxPrice": 10200,
       "lastPrice": 10200,
-      "lastAt": "2026-12-02 07:11 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -52467,7 +53225,7 @@
           10200,
           10200,
           10200,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -52706,14 +53464,19 @@
           "at": "2026-12-02 07:31 KST",
           "price": 19490,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 19490,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
+      "priceCount": 20,
       "avgPrice": 19490,
       "minPrice": 19490,
       "maxPrice": 19490,
       "lastPrice": 19490,
-      "lastAt": "2026-12-02 07:31 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -52785,7 +53548,7 @@
           19490,
           19490,
           19490,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -53883,7 +54646,7 @@
       "vendorItemId": "96127078487"
     },
     "9699363290": {
-      "productName": "국산 볶은 결명자차 HACCP 인증 생분해 삼각티백",
+      "productName": "국산 볶은 결명자차 HACCP 인증 생분해 삼각티백, 1g, 2개, 30개입",
       "category": "티·탄산수",
       "observations": [
         {
@@ -53970,14 +54733,19 @@
           "at": "2026-12-02 07:05 KST",
           "price": 19900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 19900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
+      "priceCount": 18,
       "avgPrice": 19900,
       "minPrice": 19900,
       "maxPrice": 19900,
       "lastPrice": 19900,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -54041,7 +54809,7 @@
           19900,
           19900,
           19900,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -54110,14 +54878,19 @@
           "at": "2026-12-02 07:13 KST",
           "price": 179400,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 179400,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 179400,
       "minPrice": 179400,
       "maxPrice": 179400,
       "lastPrice": 179400,
-      "lastAt": "2026-12-02 07:13 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -54181,7 +54954,7 @@
           179400,
           179400,
           179400,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -54245,14 +55018,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 29400,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 29400,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 11,
-      "avgPrice": 29855,
+      "priceCount": 12,
+      "avgPrice": 29817,
       "minPrice": 29400,
       "maxPrice": 29900,
       "lastPrice": 29400,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -54308,7 +55086,7 @@
           29400,
           29400,
           29400,
-          1
+          2
         ]
       ],
       "uniqueDays": 7,
@@ -54608,7 +55386,7 @@
       "vendorItemId": "95834953922"
     },
     "9060991879": {
-      "productName": "와치아테 멸균우유 1.5%, 1L, 4개",
+      "productName": "와치아테 멸균우유 1.5%",
       "category": "우유·대체유",
       "observations": [
         {
@@ -54695,14 +55473,19 @@
           "at": "2026-12-02 07:07 KST",
           "price": 7800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 7480,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 8000,
-      "minPrice": 7800,
+      "priceCount": 18,
+      "avgPrice": 7971,
+      "minPrice": 7480,
       "maxPrice": 8800,
-      "lastPrice": 7800,
-      "lastAt": "2026-12-02 07:07 KST",
+      "lastPrice": 7480,
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -54778,11 +55561,11 @@
         ],
         [
           "2026-12-02",
+          7480,
           7800,
-          7800,
-          7800,
-          7800,
-          1
+          7640,
+          7480,
+          2
         ]
       ],
       "uniqueDays": 10,
@@ -55254,7 +56037,7 @@
       "vendorItemId": "95581641023"
     },
     "26292041": {
-      "productName": "녹차원 루이보스 허브차, 1.2g, 100개입, 1개",
+      "productName": "녹차원 루이보스 허브차",
       "category": "티·탄산수",
       "observations": [
         {
@@ -55371,14 +56154,19 @@
           "at": "2026-12-02 07:42 KST",
           "price": 12510,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 11880,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 23,
-      "avgPrice": 12263,
+      "priceCount": 24,
+      "avgPrice": 12248,
       "minPrice": 11880,
       "maxPrice": 12510,
-      "lastPrice": 12510,
-      "lastAt": "2026-12-02 07:42 KST",
+      "lastPrice": 11880,
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -55438,11 +56226,11 @@
         ],
         [
           "2026-12-02",
+          11880,
           12510,
-          12510,
-          12510,
-          12510,
-          3
+          12352,
+          11880,
+          4
         ]
       ],
       "uniqueDays": 8,
@@ -55792,14 +56580,19 @@
           "at": "2026-12-01 19:21 KST",
           "price": 39190,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 39190,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 9,
-      "avgPrice": 39311,
+      "priceCount": 10,
+      "avgPrice": 39299,
       "minPrice": 39190,
       "maxPrice": 40200,
       "lastPrice": 39190,
-      "lastAt": "2026-12-01 19:21 KST",
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -55848,9 +56641,17 @@
           39190,
           39190,
           3
+        ],
+        [
+          "2026-12-02",
+          39190,
+          39190,
+          39190,
+          39190,
+          1
         ]
       ],
-      "uniqueDays": 6,
+      "uniqueDays": 7,
       "vendorItemId": "91935977351"
     },
     "9701908391": {
@@ -56857,7 +57658,7 @@
       "uniqueDays": 1
     },
     "7897377342": {
-      "productName": "엔칸토 라임모히또 음료베이스, 1.8kg, 1개",
+      "productName": "엔칸토 라임모히또 음료베이스",
       "category": "과일·베이스",
       "observations": [
         {
@@ -56974,14 +57775,19 @@
           "at": "2026-12-02 07:03 KST",
           "price": 13500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 13500,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 23,
+      "priceCount": 24,
       "avgPrice": 13500,
       "minPrice": 13500,
       "maxPrice": 13500,
       "lastPrice": 13500,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -57061,7 +57867,7 @@
           13500,
           13500,
           13500,
-          2
+          3
         ]
       ],
       "uniqueDays": 10,
@@ -57573,7 +58379,7 @@
       "vendorItemId": "78970436202"
     },
     "8502189512": {
-      "productName": "엔칸토 바나나라떼 파우더, 1개, 1개입, 1kg",
+      "productName": "엔칸토 바나나라떼 파우더",
       "category": "파우더",
       "observations": [
         {
@@ -57635,14 +58441,19 @@
           "at": "2026-12-02 07:08 KST",
           "price": 13000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 13000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 13000,
       "minPrice": 13000,
       "maxPrice": 13000,
       "lastPrice": 13000,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -57706,7 +58517,7 @@
           13000,
           13000,
           13000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -58187,7 +58998,7 @@
       "vendorItemId": "95708372902"
     },
     "6807232458": {
-      "productName": "브리지톡 풀무원 스파클링 플레인, 500ml, 20개",
+      "productName": "브리지톡 풀무원 스파클링 플레인",
       "category": "티·탄산수",
       "observations": [
         {
@@ -58284,14 +59095,19 @@
           "at": "2026-12-02 07:06 KST",
           "price": 7630,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 9900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 19,
-      "avgPrice": 7964,
+      "priceCount": 20,
+      "avgPrice": 8061,
       "minPrice": 7630,
-      "maxPrice": 8900,
-      "lastPrice": 7630,
-      "lastAt": "2026-12-02 07:06 KST",
+      "maxPrice": 9900,
+      "lastPrice": 9900,
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -58352,10 +59168,10 @@
         [
           "2026-12-02",
           7630,
-          7630,
-          7630,
-          7630,
-          1
+          9900,
+          8765,
+          9900,
+          2
         ]
       ],
       "uniqueDays": 8,
@@ -58636,7 +59452,7 @@
       "vendorItemId": "95887664481"
     },
     "6807232464": {
-      "productName": "풀무원샘물 브리지톡 탄산음료 라임, 500ml, 20개",
+      "productName": "풀무원샘물 브리지톡 탄산음료 라임",
       "category": "티·탄산수",
       "observations": [
         {
@@ -58723,14 +59539,19 @@
           "at": "2026-12-02 07:06 KST",
           "price": 9980,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 9900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 17,
-      "avgPrice": 9966,
+      "priceCount": 18,
+      "avgPrice": 9962,
       "minPrice": 9900,
       "maxPrice": 9980,
-      "lastPrice": 9980,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastPrice": 9900,
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -58790,18 +59611,18 @@
         ],
         [
           "2026-12-02",
+          9900,
           9980,
-          9980,
-          9980,
-          9980,
-          1
+          9940,
+          9900,
+          2
         ]
       ],
       "uniqueDays": 8,
       "vendorItemId": "84980664477"
     },
     "8427523349": {
-      "productName": "TYP 비닐 컵캐리어 커피캐리어 2구 1000매",
+      "productName": "TYP 비닐 컵캐리어 커피캐리어 2구 1000매, 1세트, 1000개입",
       "category": "빨대·홀더",
       "observations": [
         {
@@ -58903,14 +59724,19 @@
           "at": "2026-12-02 07:12 KST",
           "price": 29900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 29900,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 20,
+      "priceCount": 21,
       "avgPrice": 29900,
       "minPrice": 29900,
       "maxPrice": 29900,
       "lastPrice": 29900,
-      "lastAt": "2026-12-02 07:12 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -58982,7 +59808,7 @@
           29900,
           29900,
           29900,
-          2
+          3
         ]
       ],
       "uniqueDays": 9,
@@ -59350,15 +60176,20 @@
           "at": "2026-12-02 07:08 KST",
           "price": 62880,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 62880,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "94855888585",
-      "priceCount": 12,
-      "avgPrice": 63640,
+      "priceCount": 13,
+      "avgPrice": 63582,
       "minPrice": 62880,
       "maxPrice": 72000,
       "lastPrice": 62880,
-      "lastAt": "2026-12-02 07:08 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -59430,7 +60261,7 @@
           62880,
           62880,
           62880,
-          1
+          2
         ]
       ],
       "uniqueDays": 9
@@ -59674,15 +60505,20 @@
           "at": "2026-12-02 07:32 KST",
           "price": 34360,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:33 KST",
+          "price": 40900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "93503610814",
-      "priceCount": 14,
-      "avgPrice": 39645,
+      "priceCount": 15,
+      "avgPrice": 39729,
       "minPrice": 34360,
       "maxPrice": 40900,
-      "lastPrice": 34360,
-      "lastAt": "2026-12-02 07:32 KST",
+      "lastPrice": 40900,
+      "lastAt": "2026-12-02 20:33 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -59735,10 +60571,10 @@
         [
           "2026-12-02",
           34360,
-          34360,
-          34360,
-          34360,
-          1
+          40900,
+          37630,
+          40900,
+          2
         ]
       ],
       "uniqueDays": 7
@@ -59816,15 +60652,25 @@
           "at": "2026-12-02 07:02 KST",
           "price": 26950,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 26950,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 26950,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "96001852954",
-      "priceCount": 14,
+      "priceCount": 16,
       "avgPrice": 26950,
       "minPrice": 26950,
       "maxPrice": 26950,
       "lastPrice": 26950,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -59888,7 +60734,7 @@
           26950,
           26950,
           26950,
-          1
+          3
         ]
       ],
       "uniqueDays": 8
@@ -59946,15 +60792,20 @@
           "at": "2026-12-02 07:03 KST",
           "price": 23250,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 23250,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "3693311871",
-      "priceCount": 10,
+      "priceCount": 11,
       "avgPrice": 23250,
       "minPrice": 23250,
       "maxPrice": 23250,
       "lastPrice": 23250,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-18",
@@ -60010,7 +60861,7 @@
           23250,
           23250,
           23250,
-          1
+          2
         ]
       ],
       "uniqueDays": 7
@@ -61352,15 +62203,40 @@
           "at": "2026-12-02 07:01 KST",
           "price": 25900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:25 KST",
+          "price": 25900,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 25900,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 25900,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 25900,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:35 KST",
+          "price": 25900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "93438573627",
-      "priceCount": 14,
+      "priceCount": 19,
       "avgPrice": 25900,
       "minPrice": 25900,
       "maxPrice": 25900,
       "lastPrice": 25900,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:35 KST",
       "dailyHistory": [
         [
           "2026-11-19",
@@ -61424,7 +62300,7 @@
           25900,
           25900,
           25900,
-          1
+          6
         ]
       ],
       "uniqueDays": 8
@@ -62055,15 +62931,20 @@
           "at": "2026-12-02 07:03 KST",
           "price": 11990,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 11990,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "89610481956",
-      "priceCount": 13,
-      "avgPrice": 11748,
+      "priceCount": 14,
+      "avgPrice": 11766,
       "minPrice": 10420,
       "maxPrice": 11990,
       "lastPrice": 11990,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-19",
@@ -62135,7 +63016,7 @@
           11990,
           11990,
           11990,
-          1
+          2
         ]
       ],
       "uniqueDays": 9
@@ -63747,15 +64628,20 @@
           "at": "2026-12-02 07:46 KST",
           "price": 17280,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 17280,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "91892386300",
-      "priceCount": 11,
-      "avgPrice": 17696,
+      "priceCount": 12,
+      "avgPrice": 17662,
       "minPrice": 17280,
       "maxPrice": 21860,
       "lastPrice": 17280,
-      "lastAt": "2026-12-02 07:46 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -63803,7 +64689,7 @@
           17280,
           17280,
           17280,
-          2
+          3
         ]
       ],
       "uniqueDays": 6
@@ -63866,15 +64752,20 @@
           "at": "2026-12-02 07:20 KST",
           "price": 186900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 186900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "96243079607",
-      "priceCount": 11,
+      "priceCount": 12,
       "avgPrice": 186900,
       "minPrice": 186900,
       "maxPrice": 186900,
       "lastPrice": 186900,
-      "lastAt": "2026-12-02 07:20 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -63930,7 +64821,7 @@
           186900,
           186900,
           186900,
-          1
+          2
         ]
       ],
       "uniqueDays": 7
@@ -63968,15 +64859,20 @@
           "at": "2026-12-02 07:46 KST",
           "price": 43200,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 43200,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "92672137483",
-      "priceCount": 6,
-      "avgPrice": 44533,
+      "priceCount": 7,
+      "avgPrice": 44343,
       "minPrice": 43200,
       "maxPrice": 51200,
       "lastPrice": 43200,
-      "lastAt": "2026-12-02 07:46 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -64016,7 +64912,7 @@
           43200,
           43200,
           43200,
-          1
+          2
         ]
       ],
       "uniqueDays": 5
@@ -64074,15 +64970,20 @@
           "at": "2026-12-02 07:04 KST",
           "price": 18370,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 18370,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95582067130",
-      "priceCount": 10,
+      "priceCount": 11,
       "avgPrice": 18370,
       "minPrice": 18370,
       "maxPrice": 18370,
       "lastPrice": 18370,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -64146,7 +65047,7 @@
           18370,
           18370,
           18370,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -64315,15 +65216,20 @@
           "at": "2026-12-02 07:03 KST",
           "price": 10800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 10800,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "93616659795",
-      "priceCount": 14,
+      "priceCount": 15,
       "avgPrice": 10800,
       "minPrice": 10800,
       "maxPrice": 10800,
       "lastPrice": 10800,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -64387,7 +65293,7 @@
           10800,
           10800,
           10800,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -64562,15 +65468,20 @@
           "at": "2026-12-01 20:01 KST",
           "price": 14440,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 14440,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "3038558667",
-      "priceCount": 11,
-      "avgPrice": 14365,
+      "priceCount": 12,
+      "avgPrice": 14371,
       "minPrice": 13200,
       "maxPrice": 14990,
       "lastPrice": 14440,
-      "lastAt": "2026-12-01 20:01 KST",
+      "lastAt": "2026-12-02 20:28 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -64619,9 +65530,17 @@
           14440,
           14440,
           3
+        ],
+        [
+          "2026-12-02",
+          14440,
+          14440,
+          14440,
+          14440,
+          1
         ]
       ],
-      "uniqueDays": 6
+      "uniqueDays": 7
     },
     "8152071814": {
       "productName": "소이비랩 저당두유, 190ml, 72개",
@@ -64836,15 +65755,20 @@
           "at": "2026-12-02 07:02 KST",
           "price": 16790,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 16790,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "93245387092",
-      "priceCount": 13,
+      "priceCount": 14,
       "avgPrice": 16790,
       "minPrice": 16790,
       "maxPrice": 16790,
       "lastPrice": 16790,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -64908,7 +65832,7 @@
           16790,
           16790,
           16790,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -64971,15 +65895,20 @@
           "at": "2026-12-02 07:04 KST",
           "price": 15570,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 15570,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95947530763",
-      "priceCount": 11,
-      "avgPrice": 16356,
+      "priceCount": 12,
+      "avgPrice": 16291,
       "minPrice": 15570,
       "maxPrice": 17300,
       "lastPrice": 15570,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-22",
@@ -65027,7 +65956,7 @@
           15570,
           15570,
           15570,
-          1
+          2
         ]
       ],
       "uniqueDays": 6
@@ -65110,15 +66039,20 @@
           "at": "2026-12-02 07:38 KST",
           "price": 138000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 138000,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "96116420969",
-      "priceCount": 15,
+      "priceCount": 16,
       "avgPrice": 138000,
       "minPrice": 138000,
       "maxPrice": 138000,
       "lastPrice": 138000,
-      "lastAt": "2026-12-02 07:38 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-21",
@@ -65182,7 +66116,7 @@
           138000,
           138000,
           138000,
-          2
+          3
         ]
       ],
       "uniqueDays": 8
@@ -65856,15 +66790,20 @@
           "at": "2026-12-02 07:18 KST",
           "price": 7910,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 7910,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "94157719926",
-      "priceCount": 26,
+      "priceCount": 27,
       "avgPrice": 7910,
       "minPrice": 7910,
       "maxPrice": 7910,
       "lastPrice": 7910,
-      "lastAt": "2026-12-02 07:18 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-21",
@@ -65936,7 +66875,7 @@
           7910,
           7910,
           7910,
-          3
+          4
         ]
       ],
       "uniqueDays": 9
@@ -66004,15 +66943,20 @@
           "at": "2026-12-02 07:06 KST",
           "price": 19000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 19000,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95739459621",
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 19000,
       "minPrice": 19000,
       "maxPrice": 19000,
       "lastPrice": 19000,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -66076,7 +67020,7 @@
           19000,
           19000,
           19000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -68086,15 +69030,20 @@
           "at": "2026-12-02 07:02 KST",
           "price": 11450,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:27 KST",
+          "price": 11450,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "3000186072",
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 11450,
       "minPrice": 11450,
       "maxPrice": 11450,
       "lastPrice": 11450,
-      "lastAt": "2026-12-02 07:02 KST",
+      "lastAt": "2026-12-02 20:27 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -68158,7 +69107,7 @@
           11450,
           11450,
           11450,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -68404,15 +69353,20 @@
           "at": "2026-12-02 07:42 KST",
           "price": 6000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 6000,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95274284698",
-      "priceCount": 31,
+      "priceCount": 32,
       "avgPrice": 6000,
       "minPrice": 6000,
       "maxPrice": 6000,
       "lastPrice": 6000,
-      "lastAt": "2026-12-02 07:42 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-20",
@@ -68476,7 +69430,7 @@
           6000,
           6000,
           6000,
-          4
+          5
         ]
       ],
       "uniqueDays": 8
@@ -68544,15 +69498,20 @@
           "at": "2026-12-02 07:41 KST",
           "price": 8500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 8500,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95820156374",
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 8500,
       "minPrice": 8500,
       "maxPrice": 8500,
       "lastPrice": 8500,
-      "lastAt": "2026-12-02 07:41 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -68608,7 +69567,7 @@
           8500,
           8500,
           8500,
-          1
+          2
         ]
       ],
       "uniqueDays": 7
@@ -68651,15 +69610,20 @@
           "at": "2026-12-02 07:41 KST",
           "price": 173400,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:34 KST",
+          "price": 173400,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "96236361160",
-      "priceCount": 7,
+      "priceCount": 8,
       "avgPrice": 173400,
       "minPrice": 173400,
       "maxPrice": 173400,
       "lastPrice": 173400,
-      "lastAt": "2026-12-02 07:41 KST",
+      "lastAt": "2026-12-02 20:34 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -68691,7 +69655,7 @@
           173400,
           173400,
           173400,
-          1
+          2
         ]
       ],
       "uniqueDays": 4
@@ -69377,7 +70341,7 @@
       "uniqueDays": 8
     },
     "7949439744": {
-      "productName": "출출허니 100% 국내산 순수 사양벌꿀, 4개, 2kg",
+      "productName": "출출허니 100% 국내산 순수 사양벌꿀",
       "category": "당류·토핑",
       "observations": [
         {
@@ -69434,15 +70398,20 @@
           "at": "2026-12-02 07:04 KST",
           "price": 56000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 52340,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "90714719927",
-      "priceCount": 11,
-      "avgPrice": 54336,
+      "priceCount": 12,
+      "avgPrice": 54170,
       "minPrice": 52340,
       "maxPrice": 56000,
-      "lastPrice": 56000,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastPrice": 52340,
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -69494,11 +70463,11 @@
         ],
         [
           "2026-12-02",
+          52340,
           56000,
-          56000,
-          56000,
-          56000,
-          1
+          54170,
+          52340,
+          2
         ]
       ],
       "uniqueDays": 7
@@ -69541,15 +70510,20 @@
           "at": "2026-12-01 12:50 KST",
           "price": 13500,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 13500,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "91169934288",
-      "priceCount": 7,
-      "avgPrice": 14300,
+      "priceCount": 8,
+      "avgPrice": 14200,
       "minPrice": 13500,
       "maxPrice": 16300,
       "lastPrice": 13500,
-      "lastAt": "2026-12-01 12:50 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -69590,9 +70564,17 @@
           13500,
           13500,
           1
+        ],
+        [
+          "2026-12-02",
+          13500,
+          13500,
+          13500,
+          13500,
+          1
         ]
       ],
-      "uniqueDays": 5
+      "uniqueDays": 6
     },
     "8248666571": {
       "productName": "더푸드웨이 너츠그램 건포도, 4개, 500g",
@@ -70054,15 +71036,20 @@
           "at": "2026-12-02 07:06 KST",
           "price": 27900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 27900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "88113891567",
-      "priceCount": 10,
-      "avgPrice": 23994,
+      "priceCount": 11,
+      "avgPrice": 24349,
       "minPrice": 22320,
       "maxPrice": 27900,
       "lastPrice": 27900,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -70118,7 +71105,7 @@
           27900,
           27900,
           27900,
-          1
+          2
         ]
       ],
       "uniqueDays": 7
@@ -72378,15 +73365,20 @@
           "at": "2026-12-02 07:06 KST",
           "price": 8000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:32 KST",
+          "price": 8000,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95430514042",
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 8000,
       "minPrice": 8000,
       "maxPrice": 8000,
       "lastPrice": 8000,
-      "lastAt": "2026-12-02 07:06 KST",
+      "lastAt": "2026-12-02 20:32 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -72450,7 +73442,7 @@
           8000,
           8000,
           8000,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -72929,15 +73921,20 @@
           "at": "2026-12-02 07:05 KST",
           "price": 25900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 25900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "93604671390",
-      "priceCount": 18,
-      "avgPrice": 25344,
+      "priceCount": 19,
+      "avgPrice": 25374,
       "minPrice": 15900,
       "maxPrice": 25900,
       "lastPrice": 25900,
-      "lastAt": "2026-12-02 07:05 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-21",
@@ -73001,7 +73998,7 @@
           25900,
           25900,
           25900,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -73064,15 +74061,20 @@
           "at": "2026-12-02 07:44 KST",
           "price": 35900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:31 KST",
+          "price": 35900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "96093780150",
-      "priceCount": 11,
-      "avgPrice": 35536,
+      "priceCount": 12,
+      "avgPrice": 35567,
       "minPrice": 31900,
       "maxPrice": 35900,
       "lastPrice": 35900,
-      "lastAt": "2026-12-02 07:44 KST",
+      "lastAt": "2026-12-02 20:31 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -73128,7 +74130,7 @@
           35900,
           35900,
           35900,
-          1
+          2
         ]
       ],
       "uniqueDays": 7
@@ -74085,15 +75087,20 @@
           "at": "2026-12-02 07:21 KST",
           "price": 28900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 28900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "89059632625",
-      "priceCount": 21,
+      "priceCount": 22,
       "avgPrice": 28900,
       "minPrice": 28900,
       "maxPrice": 28900,
       "lastPrice": 28900,
-      "lastAt": "2026-12-02 07:21 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -74157,7 +75164,7 @@
           28900,
           28900,
           28900,
-          2
+          3
         ]
       ],
       "uniqueDays": 8
@@ -74275,15 +75282,20 @@
           "at": "2026-12-02 07:21 KST",
           "price": 32900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:30 KST",
+          "price": 32900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "89059189948",
-      "priceCount": 22,
+      "priceCount": 23,
       "avgPrice": 32900,
       "minPrice": 32900,
       "maxPrice": 32900,
       "lastPrice": 32900,
-      "lastAt": "2026-12-02 07:21 KST",
+      "lastAt": "2026-12-02 20:30 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -74347,7 +75359,7 @@
           32900,
           32900,
           32900,
-          2
+          3
         ]
       ],
       "uniqueDays": 8
@@ -75694,15 +76706,25 @@
           "at": "2026-12-02 07:03 KST",
           "price": 19800,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:28 KST",
+          "price": 19800,
+          "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 19800,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "86201825220",
-      "priceCount": 12,
+      "priceCount": 14,
       "avgPrice": 19800,
       "minPrice": 19800,
       "maxPrice": 19800,
       "lastPrice": 19800,
-      "lastAt": "2026-12-02 07:03 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -75766,7 +76788,7 @@
           19800,
           19800,
           19800,
-          1
+          3
         ]
       ],
       "uniqueDays": 8
@@ -76170,15 +77192,20 @@
           "at": "2026-12-02 07:33 KST",
           "price": 18900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 18900,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "95816001902",
-      "priceCount": 3,
+      "priceCount": 4,
       "avgPrice": 18900,
       "minPrice": 18900,
       "maxPrice": 18900,
       "lastPrice": 18900,
-      "lastAt": "2026-12-02 07:33 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -76202,7 +77229,7 @@
           18900,
           18900,
           18900,
-          1
+          2
         ]
       ],
       "uniqueDays": 3
@@ -76506,15 +77533,20 @@
           "at": "2026-12-02 07:04 KST",
           "price": 7740,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:29 KST",
+          "price": 7740,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "91533208792",
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 7740,
       "minPrice": 7740,
       "maxPrice": 7740,
       "lastPrice": 7740,
-      "lastAt": "2026-12-02 07:04 KST",
+      "lastAt": "2026-12-02 20:29 KST",
       "dailyHistory": [
         [
           "2026-11-23",
@@ -76578,7 +77610,7 @@
           7740,
           7740,
           7740,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
@@ -76851,7 +77883,7 @@
       "uniqueDays": 7
     },
     "9208915945": {
-      "productName": "이너홈 니트릴장갑 100p",
+      "productName": "이너홈 니트릴장갑 100p, 블랙, L, 4개",
       "category": "매장소모품",
       "observations": [
         {
@@ -76923,15 +77955,20 @@
           "at": "2026-12-02 07:34 KST",
           "price": 24900,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 26400,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "86962765853",
-      "priceCount": 14,
+      "priceCount": 15,
       "avgPrice": 26389,
       "minPrice": 24900,
       "maxPrice": 27340,
-      "lastPrice": 24900,
-      "lastAt": "2026-12-02 07:34 KST",
+      "lastPrice": 26400,
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -76992,10 +78029,10 @@
         [
           "2026-12-02",
           24900,
-          24900,
-          24900,
-          24900,
-          1
+          26400,
+          25650,
+          26400,
+          2
         ]
       ],
       "uniqueDays": 8
@@ -77058,15 +78095,20 @@
           "at": "2026-12-02 07:01 KST",
           "price": 14160,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-02 20:26 KST",
+          "price": 14160,
+          "source": "기존 상품 재확인"
         }
       ],
       "vendorItemId": "85433447877",
-      "priceCount": 11,
-      "avgPrice": 14083,
+      "priceCount": 12,
+      "avgPrice": 14089,
       "minPrice": 13310,
       "maxPrice": 14160,
       "lastPrice": 14160,
-      "lastAt": "2026-12-02 07:01 KST",
+      "lastAt": "2026-12-02 20:26 KST",
       "dailyHistory": [
         [
           "2026-11-24",
@@ -77130,7 +78172,7 @@
           14160,
           14160,
           14160,
-          1
+          2
         ]
       ],
       "uniqueDays": 8
