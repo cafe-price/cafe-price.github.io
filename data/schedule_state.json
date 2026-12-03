@@ -49,6 +49,13 @@
       "transientRetry": true,
       "finishedAt": "2026-12-02T20:35:47+09:00",
       "stopReason": "api_error"
+    },
+    "2026-12-03T17:00:00+09:00": {
+      "runId": "47064963483",
+      "runAttempt": "1",
+      "status": "running",
+      "startedAt": "2026-12-03T17:16:05+09:00",
+      "retryAfter": "2026-12-04T19:07:05+09:00"
     }
   },
   "version": 1
