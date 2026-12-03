@@ -1,32 +1,27 @@
 {
-  "startedAt": "2026-12-02 20:25 KST",
-  "mode": "full_sweep",
-  "githubRunId": "46871030032",
+  "startedAt": "2026-12-03 17:14 KST",
+  "mode": "recovery_probe",
+  "githubRunId": "47064724369",
   "githubRunAttempt": "1",
-  "requests": 77,
+  "requests": 1,
+  "recoverySucceeded": true,
   "recoveryStatus": {
-    "failureCount": 1,
-    "pending": true,
+    "failureCount": 2,
+    "pending": false,
     "probeReserved": false,
     "kind": "transient",
-    "manualRequired": false
+    "manualRequired": false,
+    "lastProbeAt": "2026-12-03 17:14 KST",
+    "awaitingHealthySweep": true
   },
-  "nextProbeAt": "2026-12-03 20:37 KST",
-  "error": {
-    "at": "2026-12-02 20:35 KST",
-    "phase": "request",
-    "exceptionType": "HTTPError",
-    "message": "Request timed out, if the situation continues consider applying timeout extension.",
-    "httpStatus": 504,
-    "apiCode": "ERROR"
-  },
+  "nextProbeAt": null,
   "finished": true,
-  "finishedAt": "2026-12-02 20:35 KST",
-  "stopReason": "api_error",
+  "finishedAt": "2026-12-03 17:14 KST",
+  "stopReason": "recovery_probe_complete",
   "total": 525,
-  "confirmed": 166,
-  "priceChanged": 20,
-  "unconfirmed": 359,
+  "confirmed": 2,
+  "priceChanged": 0,
+  "unconfirmed": 523,
   "products": [
     {
       "productId": "8239844126",
@@ -43,7 +38,7 @@
       "vendorItemId": "86716580987",
       "productName": "서울우유 멸균 흰우유, 1L, 10개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=4975075206&itemId=18639195957&vendorItemId=86716580987&traceid=V0-153-7148c9fba7475e9f&clickBeacon=43470270-ee44-11f1-89c7-94fa96b13138%7E3&requestid=20261202203357850319536224&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 21710,
       "previousPrice": 21710
@@ -83,27 +78,27 @@
       "vendorItemId": "95276209255",
       "productName": "와치아테 멸균우유 3.5%",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7677418520&itemId=19468117692&vendorItemId=95276209255&traceid=V0-153-95e4c7c03652b8d2&requestid=20261202203357850319536224&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 7480,
-      "previousPrice": 7800
+      "previousPrice": 7480
     },
     {
       "productId": "9060991879",
       "vendorItemId": "95281797290",
       "productName": "와치아테 멸균우유 1.5%",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9060991879&itemId=28329380574&vendorItemId=95281797290&traceid=V0-153-d32094fc5b74c586&requestid=20261202203357850319536224&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 7480,
-      "previousPrice": 7800
+      "previousPrice": 7480
     },
     {
       "productId": "7193817761",
       "vendorItemId": "84882074697",
       "productName": "데이리스타 밀쉬 저지방 멸균우유, 1L, 12개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7193817761&itemId=18168919800&vendorItemId=84882074697&traceid=V0-153-926f1044c8961dc2&clickBeacon=6b722be0-ee43-11f1-ad2f-4bd9c7146c92%7E3&requestid=20261202202755747200209742&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 26400,
       "previousPrice": 26400
@@ -113,7 +108,7 @@
       "vendorItemId": "93616376159",
       "productName": "파이토메이드 고칼슘 & 비타민D 두유 검은콩, 24개, 190ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9063854435&itemId=26613728874&vendorItemId=93616376159&traceid=V0-153-07b92bfae2238b26&clickBeacon=3b6880c0-ee43-11f1-bb0c-25e81dd66c98%7E3&requestid=20261202202635184284567652&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 10650,
       "previousPrice": 10650
@@ -123,7 +118,7 @@
       "vendorItemId": "93616659795",
       "productName": "파이토메이드 고칼슘&비타민D 21곡 미숫가루 두유, 24개, 190ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9063881763&itemId=26613868853&vendorItemId=93616659795&traceid=V0-153-c50bbf2a99cc198c&clickBeacon=3b68a7d0-ee43-11f1-91b8-77935b6ac208%7E3&requestid=20261202202635184284567652&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 10800,
       "previousPrice": 10800
@@ -133,7 +128,7 @@
       "vendorItemId": "5543861625",
       "productName": "데이리스타 밀쉬 멸균우유, 1L, 12개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=332850485&itemId=1063194254&vendorItemId=5543861625&traceid=V0-153-7fc65a7606dcf810&clickBeacon=6b722be0-ee43-11f1-b7df-0286ffeb20bb%7E3&requestid=20261202202755747200209742&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 30000,
       "previousPrice": 30000
@@ -173,7 +168,7 @@
       "vendorItemId": "3038558667",
       "productName": "매일두유 99.9 플레인",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7757115239&itemId=20909737628&vendorItemId=3038558667&traceid=V0-153-3e137677fc87ec8c&requestid=20261202202835976319532883&token=31850C%7CGM&pt=0&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 14440,
       "previousPrice": 14440
@@ -243,7 +238,7 @@
       "vendorItemId": "84268689317",
       "productName": "바디랩 서리태 순수 두유 99.9, 190ml, 24개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=5638504159&itemId=16651938532&vendorItemId=84268689317&traceid=V0-153-ef2ca3f1d7d3646c&clickBeacon=fbb56440-edd2-11f1-abb7-6be3a63f260c%7E3&requestid=20261202070304686326328186&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:03 KST",
       "price": 20900,
       "previousPrice": 20900
@@ -263,7 +258,7 @@
       "vendorItemId": "96113560990",
       "productName": "에이투밀크 멸균우유, 1L, 10개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7685466256&itemId=29192788394&vendorItemId=96113560990&traceid=V0-153-34eba6702acc1a87&clickBeacon=43470270-ee44-11f1-b9cb-2f2527e99060%7E3&requestid=20261202203357850319536224&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 51000,
       "previousPrice": 51000
@@ -273,7 +268,7 @@
       "vendorItemId": "3693311871",
       "productName": "약콩두유 오리지널, 190ml, 24개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=293207724&itemId=282799373&vendorItemId=3693311871&traceid=V0-153-458b1cca076277f1&clickBeacon=3b6880c0-ee43-11f1-abc5-aa5c46a1fcfc%7E3&requestid=20261202202635184284567652&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 23250,
       "previousPrice": 23250
@@ -293,7 +288,7 @@
       "vendorItemId": "94424088525",
       "productName": "코코온 코코넛밀크 (요리용), 4개, 400ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9289484756&itemId=27510798820&vendorItemId=94424088525&traceid=V0-153-e9d4fff949897063&clickBeacon=22055e40-ee44-11f1-a7f8-c6e76f25ed3f%7E3&requestid=20261202203302050167809301&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 8900,
       "previousPrice": 8900
@@ -353,20 +348,20 @@
       "vendorItemId": "94140379212",
       "productName": "[NO.1 코코넛브랜드] 코코씸 코코넛밀크 드링크 (무설탕)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9200473378&itemId=27172741909&vendorItemId=94140379212&traceid=V0-153-e79f8965ab906816&requestid=20261202203302050167809301&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 79380,
-      "previousPrice": 91380
+      "previousPrice": 79380
     },
     {
       "productId": "8636312518",
       "vendorItemId": "93503610814",
       "productName": "에이투밀크 멸균우유, 200ml, 24개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8636312518&itemId=26529442405&vendorItemId=93503610814&traceid=V0-153-4d97ba316ebf9a21&clickBeacon=43470270-ee44-11f1-b7d5-a9b2821116f0%7E3&requestid=20261202203357850319536224&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 40900,
-      "previousPrice": 34360
+      "previousPrice": 40900
     },
     {
       "productId": "9523129899",
@@ -413,7 +408,7 @@
       "vendorItemId": "94780941238",
       "productName": "위크위크 고소한 베트남 로부스타 G1 원두 커피 홀빈",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9136027887&itemId=26957283832&vendorItemId=94780941238&traceid=V0-153-b9f45964ab2b00f2&requestid=20261202203405941167804240&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 15890,
       "previousPrice": 15890
@@ -433,7 +428,7 @@
       "vendorItemId": "93245387092",
       "productName": "인도네시아 프리미엄 로브스타 저렴하고 맛있고 고소한 커피 - 브로일링 직화커피, 1개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8974062474&itemId=26267170130&vendorItemId=93245387092&traceid=V0-153-c4e9a98c779d3408&clickBeacon=49e044d0-ee43-11f1-bdec-daae21db4a6c%7E3&requestid=20261202202659393129563619&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 16790,
       "previousPrice": 16790
@@ -443,7 +438,7 @@
       "vendorItemId": "95947530763",
       "productName": "베트남 로부스타 싱글오리진 홀빈 원두커피",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9050227380&itemId=26561617124&vendorItemId=95947530763&traceid=V0-153-1f7c7d7894b98004&requestid=20261202202707391199707103&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 15570,
       "previousPrice": 15570
@@ -463,7 +458,7 @@
       "vendorItemId": "95661297747",
       "productName": "브로일링커피 화로 블렌드 Brazier 홀빈 에스프레소 원두 직화로스팅 당일로스팅 다크로스트 라떼 카푸치노 카페 원두, 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9618453633&itemId=28720812025&vendorItemId=95661297747&traceid=V0-153-ec343f438dcb0ac4&clickBeacon=636c2d70-ed70-11f1-a8fe-cd3e519faf07%7E3&requestid=20261201191718447048172093&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "option_mismatch",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-01 19:17 KST",
       "price": 19000,
       "previousPrice": 19000
@@ -503,7 +498,7 @@
       "vendorItemId": "96116420969",
       "productName": "위크위크 에스프레소 카페 원두 산미없는 고소한 다크골드 블렌드 1Kg 홀빈, 6개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9750439608&itemId=29195779737&vendorItemId=96116420969&traceid=V0-153-3bab26747922003c&clickBeacon=482a8910-ee44-11f1-bf4b-f741cfc82630%7E3&requestid=20261202203405941167804240&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 138000,
       "previousPrice": 138000
@@ -523,7 +518,7 @@
       "vendorItemId": "95144727583",
       "productName": "노블빈 산미없는 다크 블렌드 원두 커피, 6개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9447509045&itemId=28190246682&vendorItemId=95144727583&traceid=V0-153-726df8ced77c8edb&clickBeacon=e861bab0-edd2-11f1-b0fa-95007c25e8c8%7E3&requestid=20261202070232192123292056&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:02 KST",
       "price": 148500,
       "previousPrice": 148500
@@ -533,7 +528,7 @@
       "vendorItemId": "92836167396",
       "productName": "제뉴인 에티오피아 예가체프 G4 원두커피",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=5504227265&itemId=8559986976&vendorItemId=92836167396&traceid=V0-153-42ed06a55442f8c4&requestid=20261202202707391199707103&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 22160,
       "previousPrice": 22160
@@ -563,7 +558,7 @@
       "vendorItemId": "95291997125",
       "productName": "[초특가 할인] 로스터랩 고소다크 산미없는 블렌드 커피원두, 1개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9510137076&itemId=28339612997&vendorItemId=95291997125&traceid=V0-153-ad754936b923b4dd&clickBeacon=31d3f530-ee43-11f1-afb6-b76ba2ff4aca%7E3&requestid=20261202202619047187205229&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 25890,
       "previousPrice": 25890
@@ -573,7 +568,7 @@
       "vendorItemId": "91179185467",
       "productName": "[베렉스커피] 초코나잇 산미없는 고소한 초코 블렌드 원두커피, 1개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8360433211&itemId=24160594371&vendorItemId=91179185467&traceid=V0-153-fac61372da0a0df5&clickBeacon=49e06be0-ee43-11f1-a376-f8fbea357c12%7E3&requestid=20261202202659393129563619&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 26800,
       "previousPrice": 26800
@@ -583,10 +578,10 @@
       "vendorItemId": "94283388692",
       "productName": "래빗커피 고소고소 블렌드 브라질, 콜롬비아, 인도 원두커피 원두콩, 가성비, 갓볶은 원두, 1개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9267059189&itemId=21729048746&vendorItemId=94283388692&traceid=V0-153-17e16173e8eeccc0&clickBeacon=18274690-ee44-11f1-9148-b73f31235a89%7E3&requestid=20261202203245458287015801&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 26860,
-      "previousPrice": 25860
+      "previousPrice": 26860
     },
     {
       "productId": "8288488994",
@@ -603,7 +598,7 @@
       "vendorItemId": "94149964153",
       "productName": "초콜렛 블렌드 브라질 콜롬비아 원두커피 커피콩 맛있는 신선한 그라도스커피, 1개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9294379607&itemId=26850288581&vendorItemId=94149964153&traceid=V0-153-e1f614f155b608d7&clickBeacon=18274690-ee44-11f1-82a6-8be71d6c2e5e%7E3&requestid=20261202203245458287015801&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 28300,
       "previousPrice": 28300
@@ -613,7 +608,7 @@
       "vendorItemId": "94120243755",
       "productName": "고소한 블렌드 브라질 콜롬비아 인도 원두커피 커피콩 맛있는 신선한 그라도스커피, 1개, 1kg, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9212679642&itemId=26850543606&vendorItemId=94120243755&traceid=V0-153-44694438392efca3&clickBeacon=18271f80-ee44-11f1-ae59-75ad289fb6c4%7E3&requestid=20261202203245458287015801&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 28300,
       "previousPrice": 28300
@@ -623,7 +618,7 @@
       "vendorItemId": "95657941940",
       "productName": "위크위크 콜롬비아 디카페인 슈가케인 원두 커피, 홀빈(분쇄안함)",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9609327067&itemId=28688557684&vendorItemId=95657941940&traceid=V0-153-378703d7f3abb0cf&requestid=20261202202707391199707103&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 29900,
       "previousPrice": 29900
@@ -833,17 +828,17 @@
       "vendorItemId": "93198021861",
       "productName": "후버 100% NFC 착즙 레몬즙",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9077140166&itemId=26677312379&vendorItemId=93198021861&traceid=V0-153-eaf78468bef8c63d&requestid=20261202203430006102628935&token=31850C%7CMIXED&pt=0&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 11880,
-      "previousPrice": 12900
+      "previousPrice": 11880
     },
     {
       "productId": "9430143847",
       "vendorItemId": "94157719926",
       "productName": "딥 플러스 카라멜 시럽, 1개, 1L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9430143847&itemId=28036984602&vendorItemId=94157719926&traceid=V0-153-62277178dbefa6a8&clickBeacon=5876b470-ee43-11f1-b9df-dc346b098f11%7E3&requestid=20261202202723858140095651&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 7910,
       "previousPrice": 7910
@@ -863,7 +858,7 @@
       "vendorItemId": "94556536125",
       "productName": "더와이 카라멜시럽 (리필용), 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9311863170&itemId=27593022992&vendorItemId=94556536125&traceid=V0-153-aca2fbc65a8a7cd2&clickBeacon=135e25c0-ee44-11f1-a0d6-fbbf16b9f070%7E3&requestid=20261202203237476145044433&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 7950,
       "previousPrice": 7950
@@ -893,7 +888,7 @@
       "vendorItemId": "94921783384",
       "productName": "딥플러스 헤이즐넛 시럽, 1개, 1L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9411195559&itemId=27963760960&vendorItemId=94921783384&traceid=V0-153-c99cdbf7c1785770&clickBeacon=5876b470-ee43-11f1-8688-9d4ea0b6fa34%7E3&requestid=20261202202723858140095651&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 9030,
       "previousPrice": 9030
@@ -903,10 +898,10 @@
       "vendorItemId": "94921838197",
       "productName": "딥 플러스 바닐라 시럽 마다가스카르산 씨드 함유, 1개, 1L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9411208937&itemId=27963816376&vendorItemId=94921838197&traceid=V0-153-b32aa76c7f1fdb4b&clickBeacon=5876b470-ee43-11f1-8f5a-655072e3fcce%7E3&requestid=20261202202723858140095651&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 9310,
-      "previousPrice": 8490
+      "previousPrice": 9310
     },
     {
       "productId": "6408586603",
@@ -963,17 +958,17 @@
       "vendorItemId": "92654330350",
       "productName": "파이토메이드 NFC착즙 100% 유기농 레몬즙, 1개, 500ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8799309080&itemId=25619965327&vendorItemId=92654330350&traceid=V0-153-713797507cb6839f&clickBeacon=61e408f0-ee43-11f1-9296-1efe0b5fba91%7E3&requestid=20261202202739671000157768&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 5200,
-      "previousPrice": 5000
+      "previousPrice": 5200
     },
     {
       "productId": "7801790104",
       "vendorItemId": "95739459621",
       "productName": "커필드 카라멜 소스, 1개, 1.8kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7801790104&itemId=21131521843&vendorItemId=95739459621&traceid=V0-153-92950fae94801946&clickBeacon=135e25c0-ee44-11f1-89bc-189a9f186470%7E3&requestid=20261202203237476145044433&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 19000,
       "previousPrice": 19000
@@ -1033,7 +1028,7 @@
       "vendorItemId": "95588082320",
       "productName": "토스키 카라멜 시럽 750ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9493852898&itemId=28277842398&vendorItemId=95588082320&traceid=V0-153-ff5aa6012a478914&requestid=20261202202554945129568188&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 9500,
       "previousPrice": 9500
@@ -1083,7 +1078,7 @@
       "vendorItemId": "96085987737",
       "productName": "사노셀 유기농 NFC 레몬즙 100% 1,000ml, 6개, 1L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9743124573&itemId=29164010598&vendorItemId=96085987737&traceid=V0-153-5d7d9a6d2a22313d&clickBeacon=61e408f0-ee43-11f1-9ab7-387fda12f8dd%7E3&requestid=20261202202739671000157768&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 79900,
       "previousPrice": 79900
@@ -1213,7 +1208,7 @@
       "vendorItemId": "70599790864",
       "productName": "토스키 아마레나 체리 시럽, 1L, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7637205700&itemId=20282646422&vendorItemId=70599790864&traceid=V0-153-f247f6268265cb9d&clickBeacon=237696f0-ee43-11f1-9faa-bd44b4c2e45f%7E3&requestid=20261202202554945129568188&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 15000,
       "previousPrice": 15000
@@ -1233,7 +1228,7 @@
       "vendorItemId": "70599790721",
       "productName": "토스키 피치 시럽, 1L, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7278937307&itemId=15528531409&vendorItemId=70599790721&traceid=V0-153-e6661c9c6670aa38&clickBeacon=237696f0-ee43-11f1-bdca-f21835dd23ff%7E3&requestid=20261202202554945129568188&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 16000,
       "previousPrice": 16000
@@ -1243,7 +1238,7 @@
       "vendorItemId": "70599790815",
       "productName": "토스키 블루 큐라소향 시럽",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6523554795&itemId=15528660525&vendorItemId=70599790815&traceid=V0-153-9466635a42fd3df8&requestid=20261202202554945129568188&token=31850C%7CMIXED&pt=0&slot=10",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 16000,
       "previousPrice": 16000
@@ -1263,7 +1258,7 @@
       "vendorItemId": "70599790996",
       "productName": "토스키 핑크 자몽 시럽, 1L, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6175779044&itemId=15528790356&vendorItemId=70599790996&traceid=V0-153-836c644e14fd65cc&clickBeacon=237696f0-ee43-11f1-b245-cb5efec8d2b1%7E3&requestid=20261202202554945129568188&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 16000,
       "previousPrice": 16000
@@ -1353,7 +1348,7 @@
       "vendorItemId": "93069907553",
       "productName": "이노라이즈 이노미 요거트 파우더",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8444060567&itemId=19133046119&vendorItemId=93069907553&traceid=V0-153-530a5734bae496a8&requestid=20261202203213321153265320&token=31850C%7CMIXED&pt=0&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 19190,
       "previousPrice": 19190
@@ -1393,7 +1388,7 @@
       "vendorItemId": "95941971579",
       "productName": "믹소 다크초코 파우더",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9699325439&itemId=29013941930&vendorItemId=95941971579&traceid=V0-153-9c1d3ccf71499ab5&requestid=20261202202731560014344687&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 11650,
       "previousPrice": 11650
@@ -1433,7 +1428,7 @@
       "vendorItemId": "95469698186",
       "productName": "엔칸토 제주녹차 파우더, 1개, 1개입, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9546241780&itemId=28522387209&vendorItemId=95469698186&traceid=V0-153-e9e008a3c2e3aaf4&clickBeacon=6e6dc330-ee44-11f1-bd49-723f76986aaf%7E3&requestid=20261202203510242199709635&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 12500,
       "previousPrice": 12500
@@ -1453,7 +1448,7 @@
       "vendorItemId": "88885581346",
       "productName": "이노라이즈 이노미 고구마 파우더 1kg, 1개, 옵션없음, 1개입, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7380505327&itemId=19059408461&vendorItemId=88885581346&traceid=V0-153-f4ed38128c449ae2&clickBeacon=c09af860-edd3-11f1-830a-f4a9ea10787e%7E3&requestid=20261202070834948270589567&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:08 KST",
       "price": 13000,
       "previousPrice": 13000
@@ -1463,7 +1458,7 @@
       "vendorItemId": "95423411157",
       "productName": "엔칸토 바나나라떼 파우더",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8502189512&itemId=28473155802&vendorItemId=95423411157&traceid=V0-153-c8a865fedff72d22&requestid=20261202203510242199709635&token=31850C%7CMIXED&pt=0&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 13000,
       "previousPrice": 13000
@@ -1503,7 +1498,7 @@
       "vendorItemId": "3016961653",
       "productName": "카일스 망고 파우더, 1개입, 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=2446668&itemId=11258895&vendorItemId=3016961653&traceid=V0-153-ddb410fb0d89ddb7&clickBeacon=537daa00-ee43-11f1-93b9-e9fa072c7c89%7E3&requestid=20261202202715503255265788&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 14460,
       "previousPrice": 14460
@@ -1513,7 +1508,7 @@
       "vendorItemId": "3000186070",
       "productName": "카일스 바닐라 파우더, 1kg, 1개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8243792497&itemId=11120435867&vendorItemId=3000186070&traceid=V0-153-79e9b71c3793e1b5&clickBeacon=537daa00-ee43-11f1-b4cb-3e225844658f%7E3&requestid=20261202202715503255265788&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 14490,
       "previousPrice": 14490
@@ -1583,7 +1578,7 @@
       "vendorItemId": "95941971577",
       "productName": "믹소 보성말차 파우더",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9699325436&itemId=29013941917&vendorItemId=95941971577&traceid=V0-153-e62e6c4f9ae4ddf3&requestid=20261202202819858208739061&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 15850,
       "previousPrice": 15850
@@ -1603,7 +1598,7 @@
       "vendorItemId": "95126253226",
       "productName": "이노라이즈 이노미 그린티 파우더 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8243734142&itemId=23750088437&vendorItemId=95126253226&traceid=V0-153-290efb4f23973dd7&requestid=20261202202819858208739061&token=31850C%7CMIXED&pt=0&slot=9",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 17100,
       "previousPrice": 17100
@@ -1613,7 +1608,7 @@
       "vendorItemId": "95733343018",
       "productName": "네이쳐티 넘치는 라떼 파우더, 750g, 1개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9638644644&itemId=28797873626&vendorItemId=95733343018&traceid=V0-153-9102f9fa094a95e7&clickBeacon=e01700c0-ed70-11f1-9197-18ab684546ab%7E3&requestid=20261201192047597285374405&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-01 19:20 KST",
       "price": 13200,
       "previousPrice": 13200
@@ -1653,7 +1648,7 @@
       "vendorItemId": "95372044347",
       "productName": "가루박사 보성 말차 파우더, 500g, 1개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9539597830&itemId=28454985386&vendorItemId=95372044347&traceid=V0-153-7206f25771b64c0d&clickBeacon=79dc3450-ee43-11f1-bb86-12043f51399c%7E3&requestid=20261202202819858208739061&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 9190,
       "previousPrice": 9190
@@ -1673,7 +1668,7 @@
       "vendorItemId": "3789427842",
       "productName": "카일스 코코넛크림 파우더, 1kg, 1개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=288605903&itemId=322398037&vendorItemId=3789427842&traceid=V0-153-eea6ad8a424e4aa5&clickBeacon=537daa00-ee43-11f1-bc65-3b42b92234a9%7E3&requestid=20261202202715503255265788&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 19490,
       "previousPrice": 19490
@@ -1683,7 +1678,7 @@
       "vendorItemId": "94942044040",
       "productName": "대한다업 데일리 말차라떼, 500g, 2개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9414756963&itemId=27984332256&vendorItemId=94942044040&traceid=V0-153-d7cadfd5178e5dbc&clickBeacon=68adde60-edd8-11f1-8589-11b2b1abdfe1%7E3&requestid=20261202074154947135678052&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "option_mismatch",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:41 KST",
       "price": 20400,
       "previousPrice": 20400
@@ -1693,7 +1688,7 @@
       "vendorItemId": "94261482155",
       "productName": "네이쳐티 zero 초코 파우더, 500g, 1개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8085483047&itemId=22815651110&vendorItemId=94261482155&traceid=V0-153-8c11258dffd2d292&clickBeacon=5d08e6c0-ee43-11f1-a9cf-a8c1886a6a14%7E3&requestid=20261202202731560014344687&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 10500,
       "previousPrice": 10500
@@ -1723,7 +1718,7 @@
       "vendorItemId": "3000186072",
       "productName": "카일스 빅고구마 라떼 파우더, 500g, 1개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=136774&itemId=246679&vendorItemId=3000186072&traceid=V0-153-d52e5c9d1889d03b&clickBeacon=537daa00-ee43-11f1-b16d-d17688e08b29%7E3&requestid=20261202202715503255265788&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 11450,
       "previousPrice": 11450
@@ -1743,7 +1738,7 @@
       "vendorItemId": "95274284698",
       "productName": "네이처모아 클래식 코코아파우더, 150g, 1개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9505348012&itemId=28321725270&vendorItemId=95274284698&traceid=V0-153-07fd58d1452f7d0d&clickBeacon=1cf856a0-ee44-11f1-9576-28e0ea011472%7E3&requestid=20261202203253493267982193&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 6000,
       "previousPrice": 6000
@@ -1753,7 +1748,7 @@
       "vendorItemId": "95820156374",
       "productName": "대한다업 데일리 말차 바닐라 라떼, 20g, 1개, 10개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9662716813&itemId=28887455965&vendorItemId=95820156374&traceid=V0-153-86c4e1f5d6cfdbc4&clickBeacon=5b3f7bf0-ee44-11f1-a1e4-8046fce60d85%7E3&requestid=20261202203438048053353522&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 8500,
       "previousPrice": 8500
@@ -1773,7 +1768,7 @@
       "vendorItemId": "96236361160",
       "productName": "대한다업 데일리 우베크림라떼, 20g, 20개, 10개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9662728616&itemId=29321825934&vendorItemId=96236361160&traceid=V0-153-1c814209caac6bc0&clickBeacon=5b3f7bf0-ee44-11f1-aedf-f44bd1235806%7E3&requestid=20261202203438048053353522&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 173400,
       "previousPrice": 173400
@@ -1793,7 +1788,7 @@
       "vendorItemId": "95076766178",
       "productName": "엔칸토 라임모히또 음료베이스",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7897377342&itemId=28120940480&vendorItemId=95076766178&traceid=V0-153-dd8dad6845ea30b6&requestid=20261202202610973206502065&token=31850C%7CMIXED&pt=0&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 13500,
       "previousPrice": 13500
@@ -1803,7 +1798,7 @@
       "vendorItemId": "95076699409",
       "productName": "엔칸토 허니자몽블랙티 음료베이스, 1개, 1.8kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398445406&itemId=28120872395&vendorItemId=95076699409&traceid=V0-153-1c20ea6799188ed8&clickBeacon=be825a90-ed70-11f1-9a95-1a808470ee5c%7E3&requestid=20261201191951291212431935&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-01 19:19 KST",
       "price": 14000,
       "previousPrice": 14000
@@ -1853,7 +1848,7 @@
       "vendorItemId": "93571711007",
       "productName": "엔칸토 망고 베이스",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398453752&itemId=18892836903&vendorItemId=93571711007&traceid=V0-153-d46d73048ad85213&requestid=20261202202627151267983019&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 35000,
       "previousPrice": 35000
@@ -1873,7 +1868,7 @@
       "vendorItemId": "94285143559",
       "productName": "네이쳐티 넘치는복숭아 베이스, 2개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6942277510&itemId=17266366813&vendorItemId=94285143559&traceid=V0-153-9d63ddc79f142618&clickBeacon=002b2390-ee44-11f1-83db-242c09d10cd0%7E3&requestid=20261202203205224135675571&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 19670,
       "previousPrice": 19670
@@ -1893,7 +1888,7 @@
       "vendorItemId": "93496242369",
       "productName": "엔아이에프 엔칸토 제주감귤베이스, 1.8kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398481358&itemId=19144087057&vendorItemId=93496242369&traceid=V0-153-5e1d3c38672707b9&clickBeacon=cb867de0-edd2-11f1-af0c-01c382f36799%7E3&requestid=20261202070143805272946214&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:01 KST",
       "price": 18000,
       "previousPrice": 18000
@@ -1903,17 +1898,17 @@
       "vendorItemId": "80898763351",
       "productName": "엔칸토 청포도 베이스",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398457869&itemId=19143971931&vendorItemId=80898763351&traceid=V0-153-39b33618552de254&requestid=20261202203518227255267960&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 16500,
-      "previousPrice": 18900
+      "previousPrice": 16500
     },
     {
       "productId": "7398456407",
       "vendorItemId": "86556439800",
       "productName": "엔칸토 자몽 음료베이스, 2개, 1.8kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398456407&itemId=19445528459&vendorItemId=86556439800&traceid=V0-153-217bfdf38da5c591&clickBeacon=0a0491b0-edd3-11f1-a94e-d7287039771b%7E3&requestid=20261202070328641012732825&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:03 KST",
       "price": 38000,
       "previousPrice": 38000
@@ -1923,7 +1918,7 @@
       "vendorItemId": "93505204581",
       "productName": "엔칸토 고흥 유자 음료베이스, 1.8kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8533796062&itemId=24702890171&vendorItemId=93505204581&traceid=V0-153-63932322fa25f2b9&clickBeacon=0a0491b0-edd3-11f1-b84f-8662bcc4247c%7E3&requestid=20261202070328641012732825&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:03 KST",
       "price": 19000,
       "previousPrice": 19000
@@ -1933,7 +1928,7 @@
       "vendorItemId": "92418268184",
       "productName": "서울팩토리 청포도 에이드",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6400586680&itemId=25425169426&vendorItemId=92418268184&traceid=V0-153-b63cc3ed0b8dbb78&requestid=20261202203157188206503250&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 60750,
       "previousPrice": 60750
@@ -1943,7 +1938,7 @@
       "vendorItemId": "95587707727",
       "productName": "카페57 상온 자몽 베이스, 1.2kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6514157775&itemId=28645100475&vendorItemId=95587707727&traceid=V0-153-13e45db9871e039c&clickBeacon=fb5b9a20-ee43-11f1-b896-83d48a06bc87%7E3&requestid=20261202203157188206503250&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 13000,
       "previousPrice": 13000
@@ -1963,7 +1958,7 @@
       "vendorItemId": "80265910722",
       "productName": "소다미 매실원액, 1L, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6297288729&itemId=13002691351&vendorItemId=80265910722&traceid=V0-153-2ebebc42008cbf08&clickBeacon=34e4e940-ee44-11f1-9ab7-65c4bb79110b%7E3&requestid=20261202203333719117777478&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 11900,
       "previousPrice": 11900
@@ -1973,7 +1968,7 @@
       "vendorItemId": "95076630035",
       "productName": "엔칸토 골드키위 음료베이스",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398448558&itemId=19143927185&vendorItemId=95076630035&traceid=V0-153-81f1b53de0092f0b&requestid=20261202202546811277593447&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 20000,
       "previousPrice": 20000
@@ -1993,7 +1988,7 @@
       "vendorItemId": "80898764173",
       "productName": "엔칸토 한라봉 베이스",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7398450358&itemId=19143935052&vendorItemId=80898764173&traceid=V0-153-0c84cbf577e9a35f&requestid=20261202203518227255267960&token=31850C%7CMIXED&pt=0&slot=10",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 20500,
       "previousPrice": 20500
@@ -2013,7 +2008,7 @@
       "vendorItemId": "95093451491",
       "productName": "[로켓프레시] 카페 57 딸기청 (냉동), 1kg, 2개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9454703444&itemId=28137916789&vendorItemId=95093451491&traceid=V0-153-1a8d0ea391bdbe92&clickBeacon=c1e13f20-ee43-11f1-b4a7-eb76d54b9e06%7E3&requestid=20261202203020752263157713&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 23000,
       "previousPrice": 23000
@@ -2023,7 +2018,7 @@
       "vendorItemId": "94073255508",
       "productName": "자연한입 매실청, 1개, 860ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7912881648&itemId=21717641985&vendorItemId=94073255508&traceid=V0-153-3a79466c5cf34c6c&clickBeacon=34e4e940-ee44-11f1-a922-dc058289dc55%7E3&requestid=20261202203333719117777478&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 9960,
       "previousPrice": 9960
@@ -2033,7 +2028,7 @@
       "vendorItemId": "94324138887",
       "productName": "네이쳐티 넘치는 딸기 베이스",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7123864170&itemId=17843599953&vendorItemId=94324138887&traceid=V0-153-143bd030f7100790&requestid=20261202203205224135675571&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 12000,
       "previousPrice": 12000
@@ -2043,7 +2038,7 @@
       "vendorItemId": "89116887074",
       "productName": "테일러 웰메이드 청포도 농축액, 1.8kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7969070214&itemId=22065551710&vendorItemId=89116887074&traceid=V0-153-2ab9b84d33bb2b8c&clickBeacon=b2268fb0-edd3-11f1-a6b6-2f233ec7b452%7E3&requestid=20261202070810733135679760&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:08 KST",
       "price": 21900,
       "previousPrice": 21900
@@ -2063,7 +2058,7 @@
       "vendorItemId": "91935977351",
       "productName": "다하 제주 청귤청",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7802188371&itemId=24929804138&vendorItemId=91935977351&traceid=V0-153-1991ce4e3acfe7b8&requestid=20261202203309587114809525&token=31850C%7CMIXED&pt=0&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 39190,
       "previousPrice": 39190
@@ -2073,7 +2068,7 @@
       "vendorItemId": "94269013784",
       "productName": "네이쳐티 넘치는 블루베리 베이스, 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6942277630&itemId=27302481522&vendorItemId=94269013784&traceid=V0-153-85ecd52bb74d4139&clickBeacon=002b2390-ee44-11f1-af6b-5c50388fbb1f%7E3&requestid=20261202203205224135675571&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 13300,
       "previousPrice": 13300
@@ -2103,7 +2098,7 @@
       "vendorItemId": "96252734841",
       "productName": "물 한방울 안 넣은 하동 황제 황매실청 특허 유산균 함유, 1개, 1L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9798263291&itemId=29339221556&vendorItemId=96252734841&traceid=V0-153-17a95ac7d13a5bea&clickBeacon=34e4e940-ee44-11f1-88ce-59feaa30c1a7%7E3&requestid=20261202203333719117777478&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 15340,
       "previousPrice": 15340
@@ -2163,7 +2158,7 @@
       "vendorItemId": "93438573627",
       "productName": "엔칸토 헛개수 진액, 1kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8247823731&itemId=23740910671&vendorItemId=93438573627&traceid=V0-153-0f8dc4c4b6c8931d&clickBeacon=73305450-ee44-11f1-8ac0-78a1dcbede29%7E3&requestid=20261202203518227255267960&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 25900,
       "previousPrice": 25900
@@ -2183,7 +2178,7 @@
       "vendorItemId": "96154949768",
       "productName": "비정제 사탕수수 원당 지퍼백, 3kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9392190751&itemId=29236177604&vendorItemId=96154949768&traceid=V0-153-784d4e1034cacea7&clickBeacon=f1c33e00-ee43-11f1-9bd4-d8caa0ed229b%7E3&requestid=20261202203141084254698044&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 7500,
       "previousPrice": 7500
@@ -2193,7 +2188,7 @@
       "vendorItemId": "85874172166",
       "productName": "피비에스투 깨끗한 비정제원당",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7809581724&itemId=21179265530&vendorItemId=85874172166&traceid=V0-153-0a66a4c6451e2b86&requestid=20261202203141084254698044&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 21500,
       "previousPrice": 21500
@@ -2203,7 +2198,7 @@
       "vendorItemId": "91427252127",
       "productName": "자연정미 유기농 비정제 원당 설탕, 1개, 5kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8438651907&itemId=24407881949&vendorItemId=91427252127&traceid=V0-153-fe606927a3cab688&clickBeacon=f1c33e00-ee43-11f1-89e9-4aeaf8d1a1e3%7E3&requestid=20261202203141084254698044&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 32900,
       "previousPrice": 32900
@@ -2213,17 +2208,17 @@
       "vendorItemId": "90714719927",
       "productName": "출출허니 100% 국내산 순수 사양벌꿀",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7949439744&itemId=21950387754&vendorItemId=90714719927&traceid=V0-153-692eab55255bf62a&requestid=20261202202957198000151219&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 52340,
-      "previousPrice": 56000
+      "previousPrice": 52340
     },
     {
       "productId": "9728306212",
       "vendorItemId": "94445468332",
       "productName": "국내산 100% 순수 사양벌꿀, 2kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9728306212&itemId=29111985782&vendorItemId=94445468332&traceid=V0-153-f2c948b31832fedd&clickBeacon=b3d7f450-ee43-11f1-be46-5c43c351b18e%7E3&requestid=20261202202957198000151219&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 15990,
       "previousPrice": 15990
@@ -2233,7 +2228,7 @@
       "vendorItemId": "91169934288",
       "productName": "고려인삼 사양벌꿀, 750g, 2개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7136952609&itemId=24151214866&vendorItemId=91169934288&traceid=V0-153-80364f84351a8093&clickBeacon=b3d7f450-ee43-11f1-85b5-e6bb3e8fc676%7E3&requestid=20261202202957198000151219&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 13500,
       "previousPrice": 13500
@@ -2243,7 +2238,7 @@
       "vendorItemId": "93846028154",
       "productName": "온리비푸드 순수 사양벌꿀",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8535145458&itemId=27525882145&vendorItemId=93846028154&traceid=V0-153-d39b6ef25f841fb7&requestid=20261202202844087077912051&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 8970,
       "previousPrice": 8970
@@ -2263,7 +2258,7 @@
       "vendorItemId": "91526404700",
       "productName": "달콤달콤 꿀 사양벌꿀, 1kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8538114918&itemId=25818648286&vendorItemId=91526404700&traceid=V0-153-f04d4306e2e1ae5e&clickBeacon=88483890-ee43-11f1-bfbd-652da9ebc81c%7E3&requestid=20261202202844087077912051&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 9990,
       "previousPrice": 9990
@@ -2273,7 +2268,7 @@
       "vendorItemId": "4176842060",
       "productName": "산내들농원 사양벌꿀, 1kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8243951010&itemId=470927997&vendorItemId=4176842060&traceid=V0-153-dfa5f53d88bd6b53&clickBeacon=88483890-ee43-11f1-8cdc-790c9c1e1679%7E3&requestid=20261202202844087077912051&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 10000,
       "previousPrice": 10000
@@ -2323,7 +2318,7 @@
       "vendorItemId": "92430836591",
       "productName": "파베글라스 루미에르 컴파운드 코인 코팅 다크초콜릿",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7660088660&itemId=20405443961&vendorItemId=92430836591&traceid=V0-153-0b335c324214db98&requestid=20261202202900215155209237&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 11980,
       "previousPrice": 11980
@@ -2353,7 +2348,7 @@
       "vendorItemId": "92458107292",
       "productName": "파베글라스 루미에르 다크초코칩, 1kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9061110194&itemId=24153135767&vendorItemId=92458107292&traceid=V0-153-94b9b2a86ce25018&clickBeacon=4cd94410-ee44-11f1-9a99-5f5abdd19beb%7E3&requestid=20261202203413916169433397&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 12980,
       "previousPrice": 12980
@@ -2453,7 +2448,7 @@
       "vendorItemId": "88113891567",
       "productName": "[로켓프레시] 버블펄스 타피오카 핑크 펄 (냉동), 60g, 25개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7785556339&itemId=21051371345&vendorItemId=88113891567&traceid=V0-153-c9edf764dbbb3ae0&clickBeacon=09c0c090-ee44-11f1-a5d5-f0c8b9c3022d%7E3&requestid=20261202203221307175324889&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 27900,
       "previousPrice": 27900
@@ -2473,7 +2468,7 @@
       "vendorItemId": "93626798435",
       "productName": "소울백서 타피오카 버플티펄 카페 업소용, 100g, 3개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9072084606&itemId=26654318687&vendorItemId=93626798435&traceid=V0-153-b82a9953aea5d6dc&clickBeacon=09c0c090-ee44-11f1-9e10-51db970a178e%7E3&requestid=20261202203221307175324889&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 5910,
       "previousPrice": 5910
@@ -2493,7 +2488,7 @@
       "vendorItemId": "93774371628",
       "productName": "파베글라스 설탕무첨가 다크 루미에르 초코칩, 1kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9210126689&itemId=26736865471&vendorItemId=93774371628&traceid=V0-153-820d51eccedb642a&clickBeacon=4cd94410-ee44-11f1-ae7b-f67ae829401a%7E3&requestid=20261202203413916169433397&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 19760,
       "previousPrice": 19760
@@ -2543,7 +2538,7 @@
       "vendorItemId": "92500494235",
       "productName": "원스쿱 아몬드버터 100% Smooth 스무스타입 대용량 넌패럴 스프레드 잼 버터 페이스트, 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8732972722&itemId=25376264273&vendorItemId=92500494235&traceid=V0-153-95fdef6fcef77c62&clickBeacon=3e855bb0-ee44-11f1-b993-9132a667149e%7E3&requestid=20261202203349860319534472&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 26420,
       "previousPrice": 26420
@@ -2573,7 +2568,7 @@
       "vendorItemId": "93710062659",
       "productName": "[영국산]칼리바우트 다크 청크 초콜릿, 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9103262508&itemId=26738773674&vendorItemId=93710062659&traceid=V0-153-820c6df45cec0faf&clickBeacon=4cd94410-ee44-11f1-a388-3fecbebf026a%7E3&requestid=20261202203413916169433397&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 29410,
       "previousPrice": 29410
@@ -2603,7 +2598,7 @@
       "vendorItemId": "91612083900",
       "productName": "자연습관 100프로 넛 버터 아몬드 스무스, 1개, 220g",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8498860035&itemId=24600571591&vendorItemId=91612083900&traceid=V0-153-c85e80a220092070&clickBeacon=3e855bb0-ee44-11f1-b577-c0d8059f9843%7E3&requestid=20261202203349860319534472&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 9900,
       "previousPrice": 9900
@@ -2633,7 +2628,7 @@
       "vendorItemId": "92379070897",
       "productName": "원스쿱 아몬드버터 100% Smooth 스무스타입 넌패럴 스프레드 잼 버터 페이스트, 1개, 200g",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9691201783&itemId=28972327127&vendorItemId=92379070897&traceid=V0-153-15e00f0e3f035afe&clickBeacon=3e855bb0-ee44-11f1-b789-74b59dfb05dd%7E3&requestid=20261202203349860319534472&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 10200,
       "previousPrice": 10200
@@ -2723,7 +2718,7 @@
       "vendorItemId": "94855888585",
       "productName": "코코씸 코코넛크림 요리용",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9211497051&itemId=27211545473&vendorItemId=94855888585&traceid=V0-153-efbeeb7a2b101f75&requestid=20261202203229406200201751&token=31850C%7CMIXED&pt=0&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 62880,
       "previousPrice": 62880
@@ -2733,7 +2728,7 @@
       "vendorItemId": "94569631866",
       "productName": "사조동아원 맥선 박력다목적용 밀가루",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=5508832151&itemId=8580926637&vendorItemId=94569631866&traceid=V0-153-f27080a2f8218f70&requestid=20261202202538754009763424&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 20650,
       "previousPrice": 20650
@@ -2753,7 +2748,7 @@
       "vendorItemId": "85895333434",
       "productName": "성진 쌀가루, 1kg, 6개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=1356357254&itemId=18763524725&vendorItemId=85895333434&traceid=V0-153-f97400d0e2f247b6&clickBeacon=4e869370-edd7-11f1-a9a9-4a4cbb80026c%7E3&requestid=20261202073401565058567929&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:34 KST",
       "price": 28640,
       "previousPrice": 28640
@@ -2763,7 +2758,7 @@
       "vendorItemId": "79093668953",
       "productName": "그란본따 버터 10개입, 125g, 2개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6145198364&itemId=11820185399&vendorItemId=79093668953&traceid=V0-153-3421d47d9ba035c2&clickBeacon=de97dcf0-ee43-11f1-9204-8784f68ac9cf%7E3&requestid=20261202203108918000157052&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 12730,
       "previousPrice": 12730
@@ -2793,7 +2788,7 @@
       "vendorItemId": "92182805223",
       "productName": "쌀가루 (강력분) 국산 양평 가루미 제빵 글루텐프리",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9334584566&itemId=25189981749&vendorItemId=92182805223&traceid=V0-153-ec5bf2f3515ebae6&requestid=20261202203421962203332201&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 5620,
       "previousPrice": 5620
@@ -2823,7 +2818,7 @@
       "vendorItemId": "92098363680",
       "productName": "[로켓프레시] 파오리 락토스프리 버터 10개입, 125g, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8646184725&itemId=25094710289&vendorItemId=92098363680&traceid=V0-153-48d0e3f6b8ede6fe&clickBeacon=de97dcf0-ee43-11f1-847c-a5bf6f1788fe%7E3&requestid=20261202203108918000157052&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 8400,
       "previousPrice": 8400
@@ -2833,7 +2828,7 @@
       "vendorItemId": "95962135372",
       "productName": "26년산 햇밀 속이 편한 양평 우리밀 통밀가루 박력분, 5개, 500g",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8527254203&itemId=26581895067&vendorItemId=95962135372&traceid=V0-153-476de431bcff92fb&clickBeacon=d52b8430-edd2-11f1-8304-a00c3c7b3804%7E3&requestid=20261202070159951272941825&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:01 KST",
       "price": 21110,
       "previousPrice": 21110
@@ -2843,7 +2838,7 @@
       "vendorItemId": "89609506978",
       "productName": "26년산 국산 토종 앉은뱅이 통밀가루(중력분) 앉은키 밀가루, 1개, 700g",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7202013533&itemId=18206801563&vendorItemId=89609506978&traceid=V0-153-5682da2ecd1c2500&clickBeacon=403ac950-ee43-11f1-aa7c-372a727c0942%7E3&requestid=20261202202643212268170276&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 6070,
       "previousPrice": 6070
@@ -2853,7 +2848,7 @@
       "vendorItemId": "91700163454",
       "productName": "26년산 햇밀 속이 편한 양평 우리밀 통밀가루 중력분",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8904493551&itemId=25167975303&vendorItemId=91700163454&traceid=V0-153-557de6a1a812f2a1&requestid=20261202202643212268170276&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 4900,
       "previousPrice": 4900
@@ -2863,7 +2858,7 @@
       "vendorItemId": "92104383698",
       "productName": "26년산 햇밀 가정용 속이 편한 양평 우리밀 통밀가루 강력분",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9723407913&itemId=29097965125&vendorItemId=92104383698&traceid=V0-153-91cd6184b3c0c847&requestid=20261202202643212268170276&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 5030,
       "previousPrice": 5030
@@ -2963,7 +2958,7 @@
       "vendorItemId": "95946440881",
       "productName": "카페57 프리미엄 코코아 파우더, 1kg, 1개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7214066444&itemId=25149213942&vendorItemId=95946440881&traceid=V0-153-e5d074d7f29673cd&clickBeacon=5d08e6c0-ee43-11f1-bc9f-b9c20a8f70d8%7E3&requestid=20261202202731560014344687&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 15000,
       "previousPrice": 15000
@@ -3043,7 +3038,7 @@
       "vendorItemId": "92466550064",
       "productName": "파베글라스 벨벳 다크 58% 커버춰 리얼 초콜릿, 1개, 1kg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7595762670&itemId=20081464881&vendorItemId=92466550064&traceid=V0-153-a01ab436d0675e5b&clickBeacon=c69cf270-ee43-11f1-8645-a5fe0132cb66%7E3&requestid=20261202203028662053356676&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 26320,
       "previousPrice": 26320
@@ -3063,7 +3058,7 @@
       "vendorItemId": "92458384826",
       "productName": "파베글라스 벨벳 다크 65% 커버춰 리얼 초콜릿, 1kg, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8288390173&itemId=20392604546&vendorItemId=92458384826&traceid=V0-153-69b38010634e4b74&clickBeacon=91df3520-ee43-11f1-af50-34deb4ccdf91%7E3&requestid=20261202202900215155209237&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 29610,
       "previousPrice": 29610
@@ -3083,7 +3078,7 @@
       "vendorItemId": "96120280934",
       "productName": "넛츠피아 피칸 반태, 1kg, 6개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9702217225&itemId=29199835129&vendorItemId=96120280934&traceid=V0-153-f1d5d6bdf06a1653&clickBeacon=301a41d0-ee44-11f1-bb11-a814d2a3deda%7E3&requestid=20261202203325668135673709&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 179400,
       "previousPrice": 179400
@@ -3093,7 +3088,7 @@
       "vendorItemId": "95950730023",
       "productName": "넛츠피아 피칸 분태",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6484304556&itemId=14208071578&vendorItemId=95950730023&traceid=V0-153-28afdb2d3e3239d3&requestid=20261202203325668135673709&token=31850C%7CMIXED&pt=0&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 29400,
       "previousPrice": 29400
@@ -3173,7 +3168,7 @@
       "vendorItemId": "95430514042",
       "productName": "네이처모아 코코아 다크 컴파운드 초코칩",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9546397462&itemId=28480359008&vendorItemId=95430514042&traceid=V0-153-b23df1945005ecb5&requestid=20261202203253493267982193&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:32 KST",
       "price": 8000,
       "previousPrice": 8000
@@ -3223,7 +3218,7 @@
       "vendorItemId": "95204464339",
       "productName": "[로켓프레시] 파오리 기버터 바, 200g, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9486958624&itemId=28251070512&vendorItemId=95204464339&traceid=V0-153-75043253cf0d6bbb&clickBeacon=de97dcf0-ee43-11f1-b110-613aca1d0589%7E3&requestid=20261202203108918000157052&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 9980,
       "previousPrice": 9980
@@ -3243,7 +3238,7 @@
       "vendorItemId": "79031749650",
       "productName": "파오리 가염버터 10p, 125g, 2개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6138625780&itemId=11757915617&vendorItemId=79031749650&traceid=V0-153-3ba9b0e1886e64c5&clickBeacon=de97dcf0-ee43-11f1-93e6-60e8466fed80%7E3&requestid=20261202203108918000157052&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 12730,
       "previousPrice": 12730
@@ -3273,7 +3268,7 @@
       "vendorItemId": "96156463594",
       "productName": "파베글라스 무가당 카카오매스 다크초콜릿",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8675791119&itemId=29237805021&vendorItemId=96156463594&traceid=V0-153-766429b2ab6fc136&requestid=20261202203028662053356676&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 112220,
       "previousPrice": 112220
@@ -3293,7 +3288,7 @@
       "vendorItemId": "95882187060",
       "productName": "프리미엄 진하고 고소한 무가당 다크 카카오파우더 코코아파우더, 100g, 1개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8574895039&itemId=24847566166&vendorItemId=95882187060&traceid=V0-153-99c2e0f8fd438987&clickBeacon=5d08e6c0-ee43-11f1-b4de-6259093e316f%7E3&requestid=20261202202731560014344687&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 10900,
       "previousPrice": 10900
@@ -3313,7 +3308,7 @@
       "vendorItemId": "95780476000",
       "productName": "대한다업 유기농 보성 현미 녹차",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9651126621&itemId=28846535684&vendorItemId=95780476000&traceid=V0-153-87d65ccdfc71e5c0&requestid=20261202203454124268176087&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 6000,
       "previousPrice": 6000
@@ -3373,27 +3368,27 @@
       "vendorItemId": "83289985601",
       "productName": "브리지톡 풀무원 스파클링 플레인",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6807232458&itemId=16092332026&vendorItemId=83289985601&traceid=V0-153-faa47774ed883311&requestid=20261202203149174167803091&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 9900,
-      "previousPrice": 7630
+      "previousPrice": 9900
     },
     {
       "productId": "6346850048",
       "vendorItemId": "3001571655",
       "productName": "우리차 누룽지 둥굴레차, 1.5g, 100개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6346850048&itemId=13339104636&vendorItemId=3001571655&traceid=V0-153-f3cd41746b9dc5c4&clickBeacon=704f70f0-ee43-11f1-b661-24b8f87155cc%7E3&requestid=20261202202803886239537645&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 7540,
-      "previousPrice": 7760
+      "previousPrice": 7540
     },
     {
       "productId": "1894828334",
       "vendorItemId": "71206388744",
       "productName": "우리차 돼지감자차, 1g, 100개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=1894828334&itemId=3219107134&vendorItemId=71206388744&traceid=V0-153-46f5b99ec9242d71&clickBeacon=704f70f0-ee43-11f1-a951-64afae4fdefa%7E3&requestid=20261202202803886239537645&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 8050,
       "previousPrice": 8050
@@ -3403,7 +3398,7 @@
       "vendorItemId": "91892386300",
       "productName": "대한다업 유기농 보성녹차, 1.2g, 100개입, 2개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8582791644&itemId=29024674411&vendorItemId=91892386300&traceid=V0-153-ff4cffa5e0211119&clickBeacon=64d3b960-ee44-11f1-a218-c658ddffd9a1%7E3&requestid=20261202203454124268176087&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 17280,
       "previousPrice": 17280
@@ -3413,7 +3408,7 @@
       "vendorItemId": "92672137483",
       "productName": "대한다업 유기농 보성녹차, 1.2g, 100개입, 5개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8814751901&itemId=25682830561&vendorItemId=92672137483&traceid=V0-153-3401513666269f44&clickBeacon=64d3b960-ee44-11f1-9575-68bea03d6ab2%7E3&requestid=20261202203454124268176087&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 43200,
       "previousPrice": 43200
@@ -3453,10 +3448,10 @@
       "vendorItemId": "84980664477",
       "productName": "풀무원샘물 브리지톡 탄산음료 라임",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6807232464&itemId=16092332046&vendorItemId=84980664477&traceid=V0-153-72baf964f2847d89&requestid=20261202203149174167803091&token=31850C%7CMIXED&pt=0&slot=9",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 9900,
-      "previousPrice": 9980
+      "previousPrice": 9900
     },
     {
       "productId": "9683469532",
@@ -3523,10 +3518,10 @@
       "vendorItemId": "94231136136",
       "productName": "녹차원 루이보스 허브차",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=26292041&itemId=27264343698&vendorItemId=94231136136&traceid=V0-153-d063cc56ea0903d5&requestid=20261202202932340014343251&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 11880,
-      "previousPrice": 12510
+      "previousPrice": 11880
     },
     {
       "productId": "7679941576",
@@ -3543,7 +3538,7 @@
       "vendorItemId": "71300505760",
       "productName": "닥터루트 루이보스 삼각티백, 1.2g, 100개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7802393361&itemId=21134811491&vendorItemId=71300505760&traceid=V0-153-b1790afa8a6970ef&clickBeacon=a50761e0-ee43-11f1-b3a2-7451ad9022f9%7E3&requestid=20261202202932340014343251&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 12930,
       "previousPrice": 12930
@@ -3593,7 +3588,7 @@
       "vendorItemId": "96236036835",
       "productName": "유리아 루이보스 삼각티백, 1.2g, 100개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7103025171&itemId=17734961281&vendorItemId=96236036835&traceid=V0-153-5a00bf3999a654f4&clickBeacon=a50761e0-ee43-11f1-9c46-f3ba2c57319b%7E3&requestid=20261202202932340014343251&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 14900,
       "previousPrice": 14900
@@ -3613,7 +3608,7 @@
       "vendorItemId": "95392804730",
       "productName": "뉴트리디데이 엘비타 애플사이다비니거 스파클링 탄산음료, 24개, 500ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9513790612&itemId=28442070154&vendorItemId=95392804730&traceid=V0-153-b580cc2fb5a7144f&clickBeacon=f696e620-ee43-11f1-b35e-84be2ae6e8fc%7E3&requestid=20261202203149174167803091&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 19900,
       "previousPrice": 19900
@@ -3623,7 +3618,7 @@
       "vendorItemId": "95665034868",
       "productName": "홀베리 레몬하나 스파클링, 24개, 500ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9614570919&itemId=28707185858&vendorItemId=95665034868&traceid=V0-153-31363a448c61242e&clickBeacon=e82c6880-ee43-11f1-a558-fa0f45c8915a%7E3&requestid=20261202203124999300017672&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 23000,
       "previousPrice": 23000
@@ -3643,7 +3638,7 @@
       "vendorItemId": "89732354095",
       "productName": "클룹 애사비소다 오리지널, 500ml, 24개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8054602080&itemId=22696756889&vendorItemId=89732354095&traceid=V0-153-e43327b0cf9c56d1&clickBeacon=e82c6880-ee43-11f1-a3a5-be08adf0944f%7E3&requestid=20261202203124999300017672&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 26850,
       "previousPrice": 26850
@@ -3693,10 +3688,10 @@
       "vendorItemId": "93625706246",
       "productName": "국산 100% 미담식품 깊고 구수한 돼지감자차 티백, 1g, 1개, 100개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8457111396&itemId=26653201753&vendorItemId=93625706246&traceid=V0-153-694d951719291a86&clickBeacon=704f70f0-ee43-11f1-a0d1-f22727a6f8ca%7E3&requestid=20261202202803886239537645&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 24900,
-      "previousPrice": 15900
+      "previousPrice": 24900
     },
     {
       "productId": "9278983406",
@@ -3763,7 +3758,7 @@
       "vendorItemId": "93604671390",
       "productName": "미세플라스틱 없는 생분해필터 미담식품 결명자차 삼각티백, 1개, 100개입, 1g",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8504992601&itemId=26365154177&vendorItemId=93604671390&traceid=V0-153-be461fe81b34268e&clickBeacon=d4ffa7e0-ee43-11f1-a159-90bacc7f12c5%7E3&requestid=20261202203052828153267315&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 25900,
       "previousPrice": 25900
@@ -3793,7 +3788,7 @@
       "vendorItemId": "96093780150",
       "productName": "링티 제로 에너지 스파클링 레몬라임맛, 24개, 500ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9745095616&itemId=29172267786&vendorItemId=96093780150&traceid=V0-153-9753e7a7c626a589&clickBeacon=f696e620-ee43-11f1-83a9-6e70b6342769%7E3&requestid=20261202203149174167803091&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 35900,
       "previousPrice": 35900
@@ -3803,7 +3798,7 @@
       "vendorItemId": "96122396316",
       "productName": "티칸 아쌈홍차, 1.75g, 20개입, 25개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7136551215&itemId=29202098684&vendorItemId=96122396316&traceid=V0-153-72c00043322d26a3&clickBeacon=cb6b1c50-ee43-11f1-9330-5cc6ea004a47%7E3&requestid=20261202203036752208739512&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 160000,
       "previousPrice": 160000
@@ -3813,7 +3808,7 @@
       "vendorItemId": "95779892891",
       "productName": "국산 볶은 결명자차 HACCP 인증 생분해 삼각티백, 1g, 2개, 30개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9699363290&itemId=29014090168&vendorItemId=95779892891&traceid=V0-153-9919388cedb33fa5&clickBeacon=d4ffa7e0-ee43-11f1-8bb5-817e6233ad70%7E3&requestid=20261202203052828153267315&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 19900,
       "previousPrice": 19900
@@ -3823,7 +3818,7 @@
       "vendorItemId": "85055102480",
       "productName": "티칸 루이보스 카라멜, 1.75g, 20개입, 2개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7136525320&itemId=17907905369&vendorItemId=85055102480&traceid=V0-153-5f33db03e756d494&clickBeacon=a50761e0-ee43-11f1-89f6-be41d66b3cd0%7E3&requestid=20261202202932340014343251&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 13600,
       "previousPrice": 13600
@@ -3853,7 +3848,7 @@
       "vendorItemId": "94416295725",
       "productName": "[본사직영] 다예 건강한 하루차 티타임 4종 32티백(쟈스민차+얼그레이+캐모마일+페퍼민트차), 1개, 32개입, 21.6g",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9264781647&itemId=27415652713&vendorItemId=94416295725&traceid=V0-153-9b554ea2f0ab1a9d&clickBeacon=ed5287c0-edd2-11f1-a183-aa65ff118e7a%7E3&requestid=20261202070240495322358713&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:02 KST",
       "price": 13800,
       "previousPrice": 13800
@@ -3963,7 +3958,7 @@
       "vendorItemId": "89059632625",
       "productName": "아쌈 CTC BP 밀크티 카페용 대용량 아만프리미엄티, 1kg, 1개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8288690300&itemId=18826337343&vendorItemId=89059632625&traceid=V0-153-1b3f62184e0f7c08&clickBeacon=cb6b4360-ee43-11f1-a5ce-bf7a2bf5dae5%7E3&requestid=20261202203036752208739512&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 28900,
       "previousPrice": 28900
@@ -3973,7 +3968,7 @@
       "vendorItemId": "89059189948",
       "productName": "아쌈 CTC BOPSM 밀크티 카페용 대용량 아만프리미엄티, 1kg, 1개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7109422961&itemId=17768713800&vendorItemId=89059189948&traceid=V0-153-1d1f217d071e1a1c&clickBeacon=cb6b4360-ee43-11f1-ad1c-a1f96a3425ee%7E3&requestid=20261202203036752208739512&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 32900,
       "previousPrice": 32900
@@ -4043,7 +4038,7 @@
       "vendorItemId": "96243079607",
       "productName": "대한다업 유기농 보성말차, 100g, 1개입, 10개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8938657592&itemId=29328859765&vendorItemId=96243079607&traceid=V0-153-1b898e8dfe962307&clickBeacon=5b3f7bf0-ee44-11f1-b61f-36296f5f6109%7E3&requestid=20261202203438048053353522&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 186900,
       "previousPrice": 186900
@@ -4093,7 +4088,7 @@
       "vendorItemId": "94994309969",
       "productName": "아이팩피앤디 92파이 돔리드 PET 컵뚜껑 국산 투명, 1박스, 1000개, 돔 뚜껑",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9430223106&itemId=28037311243&vendorItemId=94994309969&traceid=V0-153-1b09191a1445d258&clickBeacon=b8745fd0-ee43-11f1-9c31-c07255736687%7E3&requestid=20261202203004944277366607&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 17900,
       "previousPrice": 17900
@@ -4103,7 +4098,7 @@
       "vendorItemId": "94994311565",
       "productName": "아이팩피앤디 92파이 평리드 PET 컵뚜껑 국산 투명, 1박스, 1000개, 평평한 뚜껑",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9430223475&itemId=28037312629&vendorItemId=94994311565&traceid=V0-153-517c0380ae13009a&clickBeacon=b87486e0-ee43-11f1-be90-881d16806c3f%7E3&requestid=20261202203004944277366607&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 17900,
       "previousPrice": 17900
@@ -4132,9 +4127,9 @@
       "productId": "7908196871",
       "vendorItemId": "88742922153",
       "productName": "250ml(9온스) 음료컵 커피컵 자판기컵 1000개입 1박스",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7908196871&itemId=21693226335&vendorItemId=88742922153&traceid=V0-153-9b947afbead672f2&requestid=20261202071035706025580541&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "not_attempted",
-      "lastCheckedAt": "2026-12-02 07:10 KST",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7908196871&itemId=21693226335&vendorItemId=88742922153&traceid=V0-153-9b947afbead672f2&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=8",
+      "status": "ok",
+      "lastCheckedAt": "2026-12-03 17:14 KST",
       "price": 25000,
       "previousPrice": 25000
     },
@@ -4142,9 +4137,9 @@
       "productId": "7444273257",
       "vendorItemId": "86478418825",
       "productName": "250ml(9온스) 음료컵  1000개입 1박스",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261202071035706025580541&token=31850C%7CMIXED&pt=0&slot=10",
-      "status": "api_error",
-      "lastCheckedAt": "2026-12-02 07:10 KST",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=10",
+      "status": "ok",
+      "lastCheckedAt": "2026-12-03 17:14 KST",
       "price": 28000,
       "previousPrice": 28000
     },
@@ -4203,7 +4198,7 @@
       "vendorItemId": "95582067130",
       "productName": "아이팩피앤디 107파이 돔리드 PET 컵뚜껑 국산 투명, 1박스, 500개입, 돔 뚜껑",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9593766978&itemId=28639275345&vendorItemId=95582067130&traceid=V0-153-52d127d36c58d7c1&clickBeacon=b8745fd0-ee43-11f1-9a74-6124aeefe86e%7E3&requestid=20261202203004944277366607&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:30 KST",
       "price": 18370,
       "previousPrice": 18370
@@ -4253,7 +4248,7 @@
       "vendorItemId": "94994308326",
       "productName": "아이팩피앤디 92파이 16온스 PET 아이스컵 국산 투명, 1박스, 1000개, 470ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9422933215&itemId=28037309616&vendorItemId=94994308326&traceid=V0-153-6b3d07e584a49dc8&clickBeacon=2b520b60-ee44-11f1-b267-c23c82975267%7E3&requestid=20261202203317642208736424&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 49900,
       "previousPrice": 49900
@@ -4263,7 +4258,7 @@
       "vendorItemId": "95582235852",
       "productName": "아이팩피앤디 98파이 16온스 PET 아이스컵 국산 투명, 1박스, 1000개입, 520ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9593823253&itemId=28639454421&vendorItemId=95582235852&traceid=V0-153-fcd77e5cf0ac970b&clickBeacon=2b520b60-ee44-11f1-8095-38179df0c849%7E3&requestid=20261202203317642208736424&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 50380,
       "previousPrice": 50380
@@ -4273,7 +4268,7 @@
       "vendorItemId": "95556072834",
       "productName": "아이팩피앤디 92파이 20온스 PET 아이스컵 국산 투명, 1박스, 1000개입, 600ml",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9585200135&itemId=28612671258&vendorItemId=95556072834&traceid=V0-153-730abf432af89632&clickBeacon=2b523270-ee44-11f1-b2fc-94fb2e2ea10d%7E3&requestid=20261202203317642208736424&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 62500,
       "previousPrice": 62500
@@ -4323,17 +4318,17 @@
       "vendorItemId": "89277859376",
       "productName": "네이처컨테이너 벌크포장 커피스틱 블랙 15cm, 1000개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=5542110692&itemId=8731764584&vendorItemId=89277859376&traceid=V0-153-9803cb8fe1517781&clickBeacon=9b785490-ee43-11f1-a5dd-046cbce15541%7E3&requestid=20261202202916253140092134&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 9970,
-      "previousPrice": 10000
+      "previousPrice": 9970
     },
     {
       "productId": "8620395047",
       "vendorItemId": "91656067084",
       "productName": "제이디팩 자바라 빨대 7*210mm 투명 개별포장 500개 3500개 10000개, 1세트, 500개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8620395047&itemId=25009362686&vendorItemId=91656067084&traceid=V0-153-2cfbae4ab7cce568&clickBeacon=9b785490-ee43-11f1-9f38-cb2002d78578%7E3&requestid=20261202202916253140092134&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 6480,
       "previousPrice": 6480
@@ -4393,7 +4388,7 @@
       "vendorItemId": "91608603860",
       "productName": "제이디팩 일자 빨대 7*210mm 검정 개별포장 500개입, 1세트, 500개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8449935131&itemId=25009362664&vendorItemId=91608603860&traceid=V0-153-ffa2809752602aa6&clickBeacon=79eccca0-ed73-11f1-b6e6-501e181922ae%7E3&requestid=20261201193924720260315268&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-01 19:39 KST",
       "price": 7600,
       "previousPrice": 7600
@@ -4453,7 +4448,7 @@
       "vendorItemId": "91458626397",
       "productName": "카페전용 개별포장7*21 에코윌 국내제조 환경부인증 친환경PLA빨대 커피주스용, 1개, 5000개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8801620464&itemId=25629514838&vendorItemId=91458626397&traceid=V0-153-3549605d546e7933&clickBeacon=75090160-ee43-11f1-9e06-e8451a485b5e%7E3&requestid=20261202202811825066466062&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 102630,
       "previousPrice": 102630
@@ -4483,17 +4478,17 @@
       "vendorItemId": "89277442013",
       "productName": "네이처컨테이너 일회용 벤티빨대 개별포장 25cm 블랙 스트로우, 1개, 500개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=2273239739&itemId=3899459659&vendorItemId=89277442013&traceid=V0-153-3757c3786aa61699&clickBeacon=60156e00-ee44-11f1-a4b4-04146622f26f%7E3&requestid=20261202203446165196750894&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:34 KST",
       "price": 12570,
-      "previousPrice": 8920
+      "previousPrice": 12570
     },
     {
       "productId": "7460888891",
       "vendorItemId": "89981805257",
       "productName": "포담팩 카페테이크아웃 종이컵홀더 92파이 98파이 멀티홀더 옐로우 햇살, 1개, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7460888891&itemId=19446300323&vendorItemId=89981805257&traceid=V0-153-8d67834dcb331057&clickBeacon=1523c000-ee43-11f1-9304-f6e3851642ea%7E3&requestid=20261202202530873107769469&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 25800,
       "previousPrice": 25800
@@ -4513,7 +4508,7 @@
       "vendorItemId": "92557650907",
       "productName": "종이컵홀더 92파이 98파이 멀티홀더 헬로윈터, 1개, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=6922591746&itemId=16722485819&vendorItemId=92557650907&traceid=V0-153-d8326051c4951bb1&clickBeacon=1523c000-ee43-11f1-a219-58c8799f2c84%7E3&requestid=20261202202530873107769469&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:25 KST",
       "price": 28800,
       "previousPrice": 28800
@@ -4523,7 +4518,7 @@
       "vendorItemId": "92656434229",
       "productName": "포담팩 종이컵홀더 아이스 92컵 98컵 멀티홀더 자주 하트, 1개, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8810869296&itemId=25666847161&vendorItemId=92656434229&traceid=V0-153-ac3bcbab3083fc71&clickBeacon=66a73650-ee43-11f1-a2fb-9abcac03a2c2%7E3&requestid=20261202202747667155201843&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 27400,
       "previousPrice": 27400
@@ -4533,7 +4528,7 @@
       "vendorItemId": "94284453296",
       "productName": "포담팩 종이컵홀더 아이스 92컵 98컵 멀티홀더 그린 클로버, 1개, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9237186355&itemId=27318041632&vendorItemId=94284453296&traceid=V0-153-6c50bdb96e1e7a9f&clickBeacon=66a70f40-ee43-11f1-b021-e69e4cc16f0c%7E3&requestid=20261202202747667155201843&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 26950,
       "previousPrice": 26950
@@ -4543,7 +4538,7 @@
       "vendorItemId": "96001852954",
       "productName": "포담팩 종이컵홀더 92 98파이 멀티홀더 레드 복주머니, 1개, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9716741207&itemId=29075836975&vendorItemId=96001852954&traceid=V0-153-0723adba1015f5a4&clickBeacon=66a73650-ee43-11f1-b597-c1a4b738dd7f%7E3&requestid=20261202202747667155201843&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 26950,
       "previousPrice": 26950
@@ -4563,7 +4558,7 @@
       "vendorItemId": "91371634507",
       "productName": "포담팩 카페테이크아웃 종이컵홀더 16 20온스 레드 쿠키, 1개, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8420892270&itemId=24356251768&vendorItemId=91371634507&traceid=V0-153-2d43907174e77825&clickBeacon=66a73650-ee43-11f1-85cf-53a18e163b88%7E3&requestid=20261202202747667155201843&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 29700,
       "previousPrice": 29700
@@ -4573,7 +4568,7 @@
       "vendorItemId": "91373319196",
       "productName": "TYP 비닐 컵캐리어 커피캐리어 2구 1000매, 1세트, 1000개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8427523349&itemId=24378429027&vendorItemId=91373319196&traceid=V0-153-887ca7a7449174ac&clickBeacon=e3691410-ee43-11f1-8048-3d778929c01d%7E3&requestid=20261202203117003277590729&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 29900,
       "previousPrice": 29900
@@ -4583,7 +4578,7 @@
       "vendorItemId": "93884588804",
       "productName": "포담팩 종이컵홀더 92파이 98파이 멀티홀더 홀리데이, 1000개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9143127473&itemId=26915231269&vendorItemId=93884588804&traceid=V0-153-b8545fa9affe5519&clickBeacon=66a73650-ee43-11f1-938d-75f768ff3626%7E3&requestid=20261202202747667155201843&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:27 KST",
       "price": 38500,
       "previousPrice": 38500
@@ -4603,7 +4598,7 @@
       "vendorItemId": "91186707450",
       "productName": "버블빨대 투명 개별포장, 100개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7539257331&itemId=24168440815&vendorItemId=91186707450&traceid=V0-153-84b3ae1af1fe37db&clickBeacon=3a16a140-edd3-11f1-8cec-30c478481433%7E3&requestid=20261202070449294303067814&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:04 KST",
       "price": 4000,
       "previousPrice": 4000
@@ -4623,7 +4618,7 @@
       "vendorItemId": "86201825220",
       "productName": "[클로에코] 6X210 개별포장 사탕수수빨대, 500개, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7384676693&itemId=19079400551&vendorItemId=86201825220&traceid=V0-153-c442075e00ba6e6e&clickBeacon=a9df4fc0-ee43-11f1-be92-8a676491eb05%7E3&requestid=20261202202940460144438287&token=31850C%7CMIXED&pt=1&slot=5",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 19800,
       "previousPrice": 19800
@@ -4633,7 +4628,7 @@
       "vendorItemId": "95631272883",
       "productName": "그린버블스 국내산 생분해 옥수수빨대 개별포장 21cm 그린, 1개, 100개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9609711847&itemId=28689671350&vendorItemId=95631272883&traceid=V0-153-84c6955f0626376e&clickBeacon=a9df28b0-ee43-11f1-b2ca-d95eca5943e2%7E3&requestid=20261202202940460144438287&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 6800,
       "previousPrice": 6800
@@ -4643,7 +4638,7 @@
       "vendorItemId": "92686772755",
       "productName": "클로에코 6mm 21cm PHA 빨대 개별포장 화이트 해양분해, 100개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8818611683&itemId=25697681517&vendorItemId=92686772755&traceid=V0-153-52730b5ab2ae8bfa&clickBeacon=7508da50-ee43-11f1-8252-8639382b378a%7E3&requestid=20261202202811825066466062&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:28 KST",
       "price": 7350,
       "previousPrice": 7350
@@ -4663,7 +4658,7 @@
       "vendorItemId": "92262026548",
       "productName": "천운패키지 버블 빨대 투명, 100개, 1개입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8700860619&itemId=25266239773&vendorItemId=92262026548&traceid=V0-153-029c56470834ad2c&clickBeacon=3a16a140-edd3-11f1-acd6-85830299c8de%7E3&requestid=20261202070449294303067814&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:04 KST",
       "price": 10750,
       "previousPrice": 10750
@@ -4673,7 +4668,7 @@
       "vendorItemId": "90463018363",
       "productName": "포담팩 발수코팅 빅사 종이 컵캐리어 2구 무지, 1개, 100개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7490493199&itemId=23436120596&vendorItemId=90463018363&traceid=V0-153-87359ac0c8df0ef4&clickBeacon=e3691410-ee43-11f1-b7e7-d30714c80277%7E3&requestid=20261202203117003277590729&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 18700,
       "previousPrice": 18700
@@ -4693,17 +4688,17 @@
       "vendorItemId": "90271557299",
       "productName": "모나리자 스마트 다용도 키친타올 250매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7572829529&itemId=29365666210&vendorItemId=90271557299&traceid=V0-153-7700177b7e1384f1&requestid=20261202203502206277364358&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 11230,
-      "previousPrice": 12730
+      "previousPrice": 11230
     },
     {
       "productId": "9318808229",
       "vendorItemId": "89468456030",
       "productName": "SOOM 100% 천연펄프 무형광 핸드타올 5000매 키친타올 페이퍼타올, 5000개입, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9318808229&itemId=20483887234&vendorItemId=89468456030&traceid=V0-153-8faec837c6df715b&clickBeacon=26dc2500-edd3-11f1-a15f-0832ebd63697%7E3&requestid=20261202070417042135678832&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "not_found",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 07:04 KST",
       "price": 21970,
       "previousPrice": 21970
@@ -4733,7 +4728,7 @@
       "vendorItemId": "90450508967",
       "productName": "브론디 플러스 천연펄프 키친타월, 150매, 8개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8188344094&itemId=23423489209&vendorItemId=90450508967&traceid=V0-153-4234e734fb08825b&clickBeacon=69b4cf00-ee44-11f1-8c09-e6d4d0022398%7E3&requestid=20261202203502206277364358&token=31850C%7CMIXED&pt=1&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 7130,
       "previousPrice": 7130
@@ -4743,7 +4738,7 @@
       "vendorItemId": "90071994592",
       "productName": "브론디 데일리 키친타월, 200매, 12개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8121622589&itemId=23038272301&vendorItemId=90071994592&traceid=V0-153-363221000dbd2aab&clickBeacon=69b4cf00-ee44-11f1-85b1-c08640a03fb8%7E3&requestid=20261202203502206277364358&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 13260,
       "previousPrice": 13260
@@ -4803,7 +4798,7 @@
       "vendorItemId": "95838290288",
       "productName": "하우스클래스 2겹 대나무 키친타올, 6개, 150매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9668226659&itemId=28906151565&vendorItemId=95838290288&traceid=V0-153-2b47559b3a2be964&clickBeacon=ae9b0310-ee43-11f1-85a2-4374125de09d%7E3&requestid=20261202202948449203330592&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 9090,
       "previousPrice": 9090
@@ -4823,7 +4818,7 @@
       "vendorItemId": "95809821127",
       "productName": "유한그린텍 매장용 개별포장 업소용 물티슈 물그린",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7597856296&itemId=20091505388&vendorItemId=95809821127&traceid=V0-153-88c7745ae78facee&requestid=20261202203133051041844246&token=31850C%7CGM&pt=0&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:31 KST",
       "price": 15890,
       "previousPrice": 15890
@@ -4833,7 +4828,7 @@
       "vendorItemId": "95816001902",
       "productName": "스카트 보풀 없는 뽑아쓰는 키친타올, 10개, 150매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9649725029&itemId=28883138056&vendorItemId=95816001902&traceid=V0-153-fd9e65ed2668cd78&clickBeacon=969e91f0-ee43-11f1-bfe1-98d232314819%7E3&requestid=20261202202908172155201058&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 18900,
       "previousPrice": 18900
@@ -4883,10 +4878,10 @@
       "vendorItemId": "91934346375",
       "productName": "줄줄이 일회용 숟가락 개별포장 투명 1박스 1500개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8308532704&itemId=23972497110&vendorItemId=91934346375&traceid=V0-153-bcc172659fdaa8ff&requestid=20261202203341760268178601&token=31850C%7CMIXED&pt=0&slot=7",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:33 KST",
       "price": 30000,
-      "previousPrice": 32500
+      "previousPrice": 30000
     },
     {
       "productId": "9608471448",
@@ -4953,7 +4948,7 @@
       "vendorItemId": "91533208792",
       "productName": "코멧 천연펄프 키친타올 2겹 200매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8274844249&itemId=24520466807&vendorItemId=91533208792&traceid=V0-153-ca1d2eadfdb415fa&requestid=20261202202948449203330592&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:29 KST",
       "price": 7740,
       "previousPrice": 7740
@@ -4973,7 +4968,7 @@
       "vendorItemId": "89610481956",
       "productName": "코멧 천연펄프 실속 키친타올 2겹 250매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8049299057&itemId=22568616421&vendorItemId=89610481956&traceid=V0-153-c39ce78979c25379&requestid=20261202202651288112939929&token=31850C%7CMIXED&pt=0&slot=8",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 11990,
       "previousPrice": 11990
@@ -4983,7 +4978,7 @@
       "vendorItemId": "95775506474",
       "productName": "TYP 배달봉투 배달비닐 정성 소 15L 1000장, 1000개, 15L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9568006265&itemId=28556186854&vendorItemId=95775506474&traceid=V0-153-cef94e65303d02b4&clickBeacon=78002be0-ee44-11f1-8d3e-26086da1e8e2%7E3&requestid=20261202203526281175328081&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 46000,
       "previousPrice": 46000
@@ -5003,7 +4998,7 @@
       "vendorItemId": "95502483715",
       "productName": "TYP 배달봉투 배달비닐 고객 중 20L 1000장, 1000개, 20L",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9568013605&itemId=28556224881&vendorItemId=95502483715&traceid=V0-153-ef7f9ce3374bca5e&clickBeacon=78002be0-ee44-11f1-9258-023b47a8894d%7E3&requestid=20261202203526281175328081&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 51700,
       "previousPrice": 51700
@@ -5033,7 +5028,7 @@
       "vendorItemId": "93545188267",
       "productName": "TYP 식품용 니트릴장갑 100개입*10개, 블랙, 중, 10세트",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8511212174&itemId=24636640429&vendorItemId=93545188267&traceid=V0-153-afdb06cf5e4e9bad&clickBeacon=28411750-ee43-11f1-a237-74589f475486%7E3&requestid=20261202202602967081866263&token=31850C%7CMIXED&pt=1&slot=4",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 57000,
       "previousPrice": 57000
@@ -5073,17 +5068,17 @@
       "vendorItemId": "86962765853",
       "productName": "이너홈 니트릴장갑 100p, 블랙, L, 4개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=9208915945&itemId=19861829247&vendorItemId=86962765853&traceid=V0-153-b32a09875197bd2a&clickBeacon=28411750-ee43-11f1-b13c-c04a7a975402%7E3&requestid=20261202202602967081866263&token=31850C%7CMIXED&pt=1&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 26400,
-      "previousPrice": 24900
+      "previousPrice": 26400
     },
     {
       "productId": "277970218",
       "vendorItemId": "75595551162",
       "productName": "코멧 깨끗한 천연펄프 키친타올 롤형 3겹160매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=277970218&itemId=8307658207&vendorItemId=75595551162&traceid=V0-153-120fbe23462a7807&requestid=20261202203502206277364358&token=31850C%7CMIXED&pt=0&slot=9",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 10990,
       "previousPrice": 10990
@@ -5103,7 +5098,7 @@
       "vendorItemId": "85433447877",
       "productName": "이너홈 무분말타입 니트릴 장갑 200p, 블랙, M, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7218654680&itemId=18287616062&vendorItemId=85433447877&traceid=V0-153-3e05920db3e3fb81&clickBeacon=28411750-ee43-11f1-a74c-54d5e7cfbf09%7E3&requestid=20261202202602967081866263&token=31850C%7CMIXED&pt=1&slot=2",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 14160,
       "previousPrice": 14160
@@ -5153,7 +5148,7 @@
       "vendorItemId": "75763314553",
       "productName": "코멧 라텍스장갑 100매입",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=5485317400&itemId=8475770241&vendorItemId=75763314553&traceid=V0-153-138794a52c1dedf7&requestid=20261202202602967081866263&token=31850C%7CMIXED&pt=0&slot=1",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 8990,
       "previousPrice": 8990
@@ -5173,7 +5168,7 @@
       "vendorItemId": "93135130626",
       "productName": "씨앤몰 [JE] 정성을담아 배달봉투 비닐봉투 대 4호 100매",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8901753615&itemId=26138169558&vendorItemId=93135130626&traceid=V0-153-dfc169b09b7c9cfc&requestid=20261202203526281175328081&token=31850C%7CMIXED&pt=0&slot=6",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:35 KST",
       "price": 7900,
       "previousPrice": 7900
@@ -5193,7 +5188,7 @@
       "vendorItemId": "92775910024",
       "productName": "리스코 식품용 니트릴장갑 라텍스 요리용 두꺼운 파우더프리 청소용 200매, 블랙, M, 1개",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=8315272207&itemId=26003988003&vendorItemId=92775910024&traceid=V0-153-0a71640f1bb9f3ed&clickBeacon=28411750-ee43-11f1-a288-71ea563cfc3f%7E3&requestid=20261202202602967081866263&token=31850C%7CMIXED&pt=1&slot=3",
-      "status": "ok",
+      "status": "not_attempted",
       "lastCheckedAt": "2026-12-02 20:26 KST",
       "price": 26060,
       "previousPrice": 26060
@@ -5279,6 +5274,6 @@
       "previousPrice": 4900
     }
   ],
-  "examined": 185,
-  "notAttempted": 340
+  "examined": 2,
+  "notAttempted": 523
 }

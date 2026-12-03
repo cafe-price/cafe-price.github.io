@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02 20:35 KST",
+  "updatedAt": "2026-12-03 17:14 KST",
   "statsAt": "2026-11-25 13:05 KST",
   "notice": "",
   "watchlist": [],
@@ -57220,8 +57220,8 @@
       "vendorItemId": "88742922153",
       "productName": "250ml(9온스) 음료컵 커피컵 자판기컵 1000개입 1박스",
       "productPrice": 25000,
-      "productImage": "https://ads-partners.coupang.com/image1/3HUDwBuAL-cgIbTW3C64nTsSbmwvL-R3X4fb2_UjfE4hI0O0cozOduTPV7wL-rG5ZyThjklI2ftj0OxWpqKqUFqnhuombatQTxeQR5r13RKTww8alHrCpWGmGGHZZuZurwuKcZ75mEiSjmCHmLGhcy4IxcXotS6WmoBWZHMbPJBuhE8c01TWJ7mzDKwZP1MScjOp9H3Y-4eFHzGOKyQg_hjxi1MkHG8XVo5Ng3Jnja_Wr6skqjcxQcJWNFZCLtbXOPZLWjAXw6ATm99IJ_1my80q8gJ0hGVlGCLe01UCPBv26udLeJU-mTzYRBZ-f02paaac2vtJm_G2JeQ1JtwbWE_m0g3Efy3PcZc-X6lC_C7Re-tq0gBn9NsbrbitiUcHIpKb-mErUjxr13RJlF77GspN2r-oeAmpqwSrEYr8_OfilqoXzonVe3lKkM9jCD33ZZ26o-hib2nrrBloNOltY5iIEyfEJDHkQ3vdLHlysEixMjzN_WlNXJnr5HoKSvWF32qAOHCRZA8P-pwawHwimgdoynOD2m1hYluXbut6OHfJe0fs",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7908196871&itemId=21693226335&vendorItemId=88742922153&traceid=V0-153-9b947afbead672f2&requestid=20261202071035706025580541&token=31850C%7CMIXED&pt=0&slot=8",
+      "productImage": "https://ads-partners.coupang.com/image1/YluZmr7opKxUpCbaYh_JJfhndM6s3rxjK-kvHtKrSyw5OYOG1pRqm67Kp3IUEZ9D7cq-bufqBfIAiyCuhJYvQiEHFCshQxHLfz_BeydvIvQEthzpysKuvwhmiQ42QFtWUgwl1Y6V4Q8JX2qodNEhsQ1ItVY-sfimxj3f8_CrMZ6_Z7AG722xOoYZ06CV2IfTAeigtIle8iviZRsLH9JTEdgS1fqPn7uV4k6qRQjm1tu6bGZWDWIE6HXxWD3JwQr-8MC4VZs0KrdybQ_uWabVBHug9ybnS5XuA0BBI73wbGww9epK_nWPw8Jn6s76qTg0Gy6fssr-bXoPCQ4nmu-plkS-O5vCCzjrD3hN6f8Qc6n5MKesN1-aNMIpDKQoSyakN6jPx4A4rf4VCTGs1zoIBtdiybZ0uH4DZLtwCMebaoNE_ARL6g4uhRfofFjlzOkApo6orr-riotDRjKRcqxS_TrXBSjV6H8U65-dzvomaD5YwBKCLootATg9ItTwrFbQsE5K-VYiaBF-_3GFt45pRr224MbYVRHVZ2ev3gyRIo7O7h83",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7908196871&itemId=21693226335&vendorItemId=88742922153&traceid=V0-153-9b947afbead672f2&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=8",
       "isRocket": true,
       "isFreeShipping": false,
       "category": "컵·뚜껑",
@@ -57232,9 +57232,9 @@
       "avgPrice": 25000,
       "minPrice": 25000,
       "maxPrice": 25000,
-      "priceCount": 12,
+      "priceCount": 13,
       "discountRate": null,
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "dailyHistory": [
         [
           "2026-11-17",
@@ -57299,6 +57299,14 @@
           25000,
           25000,
           1
+        ],
+        [
+          "2026-12-03",
+          25000,
+          25000,
+          25000,
+          25000,
+          1
         ]
       ],
       "priceHistory": [
@@ -57349,9 +57357,13 @@
         [
           "2026-12-02 07:10 KST",
           25000
+        ],
+        [
+          "2026-12-03 17:14 KST",
+          25000
         ]
       ],
-      "lastCheckedAt": "2026-12-02 07:10 KST",
+      "lastCheckedAt": "2026-12-03 17:14 KST",
       "refreshStatus": "ok",
       "unitStatus": "ok"
     },
@@ -57360,8 +57372,8 @@
       "vendorItemId": "86478418825",
       "productName": "250ml(9온스) 음료컵  1000개입 1박스",
       "productPrice": 28000,
-      "productImage": "https://ads-partners.coupang.com/image1/yPLMIY62Q9Ihz_gSyDiw7BZLTmsaG6uWU72hY1EEAsHy_pOn-_Z69Cf4guS-styLG481btxKFNijJDAgGOIOgai7Sk1DWY8FcS7z03gILtBB_fmfBSyD8S58fzT3fKw0ZeVkNQoIZeFOpPhqRxK-Ndk-aIRn7pwjHYqkhiOD70jwQDoWYxjXBgIRIv2H-WXBP6BfkNZwru1AQ3I5tUD-WuKlzMEa92_VgzUSJ3u26ThDns-CMrtUVsPEA8zt277EEB5EfgjGgWkOdN9brYOWCeX4mlhcihvsns10u1c5FuD0gA-DUU1WhoivPyHBGAh6Vv5DVSx02J9rpHsz5YbHzXfiZplxx59GsqjXI01-4hTl8fBPXzkqWjp1UVOkFjbXck0j8Xit9bU5gJROGrAe9d93GZRsvZ7yHuwZ2C8vqGQMbOl8zeooUoBY6q5yJlkQgJNQhxNFIfUi0_Q25GH4W-RDQJErxjcr6czj9hAfABXKocMgV3A-zv3qpU5AO_GGQJ7ej8vOXYGRjZ6yDgCJK83Av8uvsvvTphDiIwKnAz1WcZQ=",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261202071035706025580541&token=31850C%7CMIXED&pt=0&slot=10",
+      "productImage": "https://ads-partners.coupang.com/image1/SUhC9fJqI0f6UlOQSYllMjtqiJ1uqV3SlomagWwvuUt-O6t5e2GvQsImoi9ykOgWX8uJTfwd7-HxTxVnAyYOcbuXhflwlPZIelh-c2CrvgpgQPGaz733uT_aJdqqE1Lj2M_a_A-OGJXTJWOI40jeTEFuWBN7drtjQ6rPEXaL9B8LaI1P2gSyL9vNppDgy_4mo0-dSG_zGhJICk-1zCqK_P1hff_4Fs9LkxBo_SNwO-WnfahhWL83e1oZ9rowACUCN12OCHJNmrL6-kkFrWMqBTupUc9Ib_J1pLrIAk7mn4MDSDWpABVEc98N-IbdkWVBMyG9FJJp5Te-tLZ71y9zjhnao8pOdC85tNjel-JwgmbspIim3Q9WCUsCucR7A0a6Wu3mhRyU00Ky1C2_bUkgBmjOu7rsDtyY7asiqrs52hwWmy4slHRzu68qCTF6F2-Jmff9A4Avp9EgE7Y0GWrhG8fuWQBpvU6yiUsy-m4XigZbacLYvY5aykbS4NJvFtItznaeEIDSd-pnIFYH3qrsJ8jF0m7Tg51P9FAaDBx-Gmh1T_Q=",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=10",
       "isRocket": true,
       "isFreeShipping": false,
       "category": "컵·뚜껑",
@@ -57372,9 +57384,9 @@
       "avgPrice": 28000,
       "minPrice": 28000,
       "maxPrice": 28000,
-      "priceCount": 12,
+      "priceCount": 13,
       "discountRate": null,
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "dailyHistory": [
         [
           "2026-11-17",
@@ -57439,6 +57451,14 @@
           28000,
           28000,
           1
+        ],
+        [
+          "2026-12-03",
+          28000,
+          28000,
+          28000,
+          28000,
+          1
         ]
       ],
       "priceHistory": [
@@ -57489,11 +57509,15 @@
         [
           "2026-12-02 07:10 KST",
           28000
+        ],
+        [
+          "2026-12-03 17:14 KST",
+          28000
         ]
       ],
-      "lastCheckedAt": "2026-12-02 07:10 KST",
-      "lastAttemptAt": "2026-12-02 20:35 KST",
-      "refreshStatus": "api_error",
+      "lastCheckedAt": "2026-12-03 17:14 KST",
+      "lastAttemptAt": "2026-12-03 17:14 KST",
+      "refreshStatus": "ok",
       "unitStatus": "ok"
     },
     {
@@ -72668,31 +72692,21 @@
   "prunedAt": "2026-11-25 13:06 KST",
   "pruneNote": "2026-11-25 13시: (1) 로켓 이탈 1종 제외 — 위크위크 부드러운 콜롬비아 1kg(판매자배송 전환, 22,950원 동일) (2) 신규 8건 중 결명자 2건 단가 기준 개당→100g당 보정. 518 → 525건",
   "freshnessStats": {
-    "within24Hours": 425,
-    "needsRecheck": 100,
+    "within24Hours": 168,
+    "needsRecheck": 357,
     "total": 525
   },
-  "lastRunAt": "2026-12-02 20:35 KST",
+  "lastRunAt": "2026-12-03 17:14 KST",
   "refreshRun": {
-    "requests": 77,
-    "attempted": 77,
-    "refreshed": 166,
-    "error": true
+    "requests": 1,
+    "attempted": 1,
+    "refreshed": 2,
+    "error": false
   },
   "coverage": {
-    "generatedAt": "2026-12-02 20:35 KST",
+    "generatedAt": "2026-12-03 17:14 KST",
     "measurementStartedAt": "2026-11-25 14:51 KST",
     "daily": [
-      {
-        "date": "2026-11-30",
-        "confirmed": 423,
-        "total": 525,
-        "percent": 80.6,
-        "requests": 368,
-        "measuredUnique": 423,
-        "uniquePerRequest": 1.15,
-        "partial": false
-      },
       {
         "date": "2026-12-01",
         "confirmed": 469,
@@ -72711,9 +72725,19 @@
         "requests": 434,
         "measuredUnique": 440,
         "uniquePerRequest": 1.01,
+        "partial": false
+      },
+      {
+        "date": "2026-12-03",
+        "confirmed": 2,
+        "total": 525,
+        "percent": 0.4,
+        "requests": 1,
+        "measuredUnique": 2,
+        "uniquePerRequest": 2.0,
         "partial": true
       }
     ],
-    "missing72HoursOrRepeated": 47
+    "missing72HoursOrRepeated": 50
   }
 }

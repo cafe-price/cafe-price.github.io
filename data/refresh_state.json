@@ -4445,24 +4445,24 @@
       "query": "토스키 코코넛 시럽 1L 3개"
     },
     "7444273257": {
-      "lastAttemptAt": "2026-12-02 20:35 KST",
-      "attempts": 12,
+      "lastAttemptAt": "2026-12-03 17:14 KST",
+      "attempts": 13,
       "query": "종이컵 9온스 1000개",
-      "status": "api_error",
-      "consecutiveMisses": 1,
+      "status": "ok",
+      "consecutiveMisses": 0,
       "lookup": {
         "productId": "7444273257",
         "vendorItemId": "86478418825",
         "itemId": "19365479380",
         "productName": "250ml(9온스) 음료컵  1000개입 1박스",
-        "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261202071035706025580541&token=31850C%7CMIXED&pt=0&slot=10",
+        "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=10",
         "canonicalUrl": "https://www.coupang.com/vp/products/7444273257?itemId=19365479380&vendorItemId=86478418825",
-        "lastSuccessAt": "2026-12-02 07:10 KST",
+        "lastSuccessAt": "2026-12-03 17:14 KST",
         "queries": [
           {
             "query": "종이컵 9온스 1000개",
-            "lastSuccessAt": "2026-12-02 07:10 KST",
-            "successes": 11
+            "lastSuccessAt": "2026-12-03 17:14 KST",
+            "successes": 12
           }
         ]
       }
@@ -4473,18 +4473,18 @@
         "vendorItemId": "88742922153",
         "itemId": "21693226335",
         "productName": "250ml(9온스) 음료컵 커피컵 자판기컵 1000개입 1박스",
-        "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7908196871&itemId=21693226335&vendorItemId=88742922153&traceid=V0-153-9b947afbead672f2&requestid=20261202071035706025580541&token=31850C%7CMIXED&pt=0&slot=8",
+        "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7908196871&itemId=21693226335&vendorItemId=88742922153&traceid=V0-153-9b947afbead672f2&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=8",
         "canonicalUrl": "https://www.coupang.com/vp/products/7908196871?itemId=21693226335&vendorItemId=88742922153",
-        "lastSuccessAt": "2026-12-02 07:10 KST",
+        "lastSuccessAt": "2026-12-03 17:14 KST",
         "queries": [
           {
             "query": "종이컵 9온스 1000개",
-            "lastSuccessAt": "2026-12-02 07:10 KST",
-            "successes": 11
+            "lastSuccessAt": "2026-12-03 17:14 KST",
+            "successes": 12
           }
         ]
       },
-      "lastAttemptAt": "2026-12-02 07:10 KST",
+      "lastAttemptAt": "2026-12-03 17:14 KST",
       "consecutiveMisses": 0,
       "status": "ok"
     },
@@ -127191,6 +127191,33 @@
           "apiCode": "ERROR"
         },
         "httpStatus": 504
+      },
+      {
+        "at": "2026-12-03 17:14 KST",
+        "query": "종이컵 9온스 1000개",
+        "strategy": "recovery_probe",
+        "targetId": "7444273257",
+        "status": "ok",
+        "observedIds": [
+          "7444273257",
+          "7908196871"
+        ],
+        "newTodayIds": [
+          "7444273257",
+          "7908196871"
+        ],
+        "apiStatus": "ok",
+        "returnedCount": 10,
+        "sameProductOffers": [
+          {
+            "productId": "7444273257",
+            "vendorItemId": "86478418825",
+            "productName": "250ml(9온스) 음료컵  1000개입 1박스",
+            "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF1381574&pageKey=7444273257&itemId=19365479380&vendorItemId=86478418825&traceid=V0-153-85cce3ed5b973d22&requestid=20261203171427376308580929&token=31850C%7CMIXED&pt=0&slot=10",
+            "price": 28000,
+            "isRocket": true
+          }
+        ]
       }
     ]
   },
@@ -127200,6 +127227,13 @@
       "previousReason": "Invalid or error API response",
       "previousBlockedUntil": "2026-11-30 12:12 KST",
       "githubRunId": "46366877764"
+    },
+    {
+      "at": "2026-12-03 17:14 KST",
+      "previousReason": "transient: 504",
+      "previousBlockedUntil": "2026-12-02 20:51 KST",
+      "automatic": false,
+      "githubRunId": "47064724369"
     }
   ],
   "lastError": {
@@ -127211,13 +127245,12 @@
     "apiCode": "ERROR"
   },
   "recovery": {
-    "failureCount": 1,
-    "pending": true,
+    "failureCount": 2,
+    "pending": false,
     "probeReserved": false,
     "kind": "transient",
-    "manualRequired": false
-  },
-  "blockedUntil": "2026-12-02 20:51 KST",
-  "pauseReason": "transient: 504",
-  "apiPaused": true
+    "manualRequired": false,
+    "lastProbeAt": "2026-12-03 17:14 KST",
+    "awaitingHealthySweep": true
+  }
 }

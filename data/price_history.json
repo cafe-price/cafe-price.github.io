@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 20:35 KST",
+  "updatedAt": "2026-12-03 17:14 KST",
   "source": "git snapshots",
   "products": {
     "8436480488": {
@@ -42689,14 +42689,19 @@
           "at": "2026-12-02 07:10 KST",
           "price": 25000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-03 17:14 KST",
+          "price": 25000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 25000,
       "minPrice": 25000,
       "maxPrice": 25000,
       "lastPrice": 25000,
-      "lastAt": "2026-12-02 07:10 KST",
+      "lastAt": "2026-12-03 17:14 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -42761,9 +42766,17 @@
           25000,
           25000,
           1
+        ],
+        [
+          "2026-12-03",
+          25000,
+          25000,
+          25000,
+          25000,
+          1
         ]
       ],
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "vendorItemId": "88742922153"
     },
     "7444273257": {
@@ -42829,14 +42842,19 @@
           "at": "2026-12-02 07:10 KST",
           "price": 28000,
           "source": "기존 상품 재확인"
+        },
+        {
+          "at": "2026-12-03 17:14 KST",
+          "price": 28000,
+          "source": "기존 상품 재확인"
         }
       ],
-      "priceCount": 12,
+      "priceCount": 13,
       "avgPrice": 28000,
       "minPrice": 28000,
       "maxPrice": 28000,
       "lastPrice": 28000,
-      "lastAt": "2026-12-02 07:10 KST",
+      "lastAt": "2026-12-03 17:14 KST",
       "dailyHistory": [
         [
           "2026-11-17",
@@ -42901,9 +42919,17 @@
           28000,
           28000,
           1
+        ],
+        [
+          "2026-12-03",
+          28000,
+          28000,
+          28000,
+          28000,
+          1
         ]
       ],
-      "uniqueDays": 8,
+      "uniqueDays": 9,
       "vendorItemId": "86478418825"
     },
     "8870714034": {
