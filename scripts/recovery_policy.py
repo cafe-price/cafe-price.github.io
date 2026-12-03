@@ -31,11 +31,15 @@ def requires_manual(detail, legacy_reason=''):
     return classify_error(detail, legacy_reason) in ('authorization', 'client_error')
 
 
-def cooldown_deadline(now, failure_count, retry_after=None):
-    """24h, 48h, 96h, then 7d; a longer server deadline always wins."""
+def cooldown_deadline(now, failure_count, retry_after=None, *, kind=None):
+    """Back off confirmed transient failures in minutes. Honor longer server waits."""
     count = max(1, int(failure_count))
-    hours = min(168, 24 * (2 ** min(count - 1, 3)))
-    deadline = now + timedelta(hours=hours, minutes=1)
+    if kind == 'transient':
+        minutes = min(360, 15 * 2 ** min(count - 1, 5))
+        deadline = now + timedelta(minutes=minutes)
+    else:
+        hours = min(168, 24 * 2 ** min(count - 1, 3))
+        deadline = now + timedelta(hours=hours, minutes=1)
     if retry_after is not None:
         try:
             value = str(retry_after).strip()

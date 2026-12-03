@@ -319,10 +319,11 @@ def main(argv):
     state = load_state()
     # GitHub supplies this event name to scheduled runs. Keep manual targeted
     # modes available, but every schedule always revisits the whole catalog.
-    full_sweep = "--full-sweep" in argv or os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    event_name = os.environ.get("GITHUB_EVENT_NAME")
+    full_sweep = "--full-sweep" in argv or event_name == "schedule"
     retry_mode = "--retry-unconfirmed" in argv
     probe_mode = "--probe-paused" in argv
-    if probe_mode and (os.environ.get('GITHUB_EVENT_NAME') != 'workflow_dispatch' or retry_mode):
+    if probe_mode and (event_name != 'workflow_dispatch' or retry_mode):
         raise ValueError('Recovery probe is only available through a manual workflow dispatch')
     if full_sweep and retry_mode:
         raise ValueError("Choose either full sweep or targeted retry")
@@ -375,7 +376,8 @@ def main(argv):
     recovery = state.get('recovery') or {}
     pending_recovery = bool(state.get('apiPaused') or recovery.get('pending') or blocked_until)
     manual_required = bool(recovery.get('manualRequired') or recovery_policy.requires_manual(state.get('lastError'),state.get('pauseReason','')))
-    auto_probe = (os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and pending_recovery
+    manual_full_run = event_name == 'workflow_dispatch' and full_sweep and limit == RUN_CAP and not probe_mode
+    auto_probe = ((event_name == 'schedule' or manual_full_run) and pending_recovery
                   and not manual_required and blocked_until is not None and now >= blocked_until)
     if state.get("apiPaused") and not probe_mode and not auto_probe:
         print("[skip] API paused; waiting for recovery window or required manual correction")
@@ -529,7 +531,7 @@ def main(argv):
             rec.update(failureCount=max(1,failures), pending=True, probeReserved=False,
                        kind=kind, manualRequired=recovery_policy.requires_manual(detail))
             state['blockedUntil'] = core.kst_str(recovery_policy.cooldown_deadline(
-                datetime.now(timezone.utc), rec['failureCount'],detail.get('retryAfter')))
+                datetime.now(timezone.utc), rec['failureCount'], detail.get('retryAfter'), kind=kind))
             state['pauseReason'] = f"{kind}: {detail.get('httpStatus') or detail.get('apiCode') or detail['exceptionType']}"
             if phase != 'price_processing':
                 state['apiPaused'] = True

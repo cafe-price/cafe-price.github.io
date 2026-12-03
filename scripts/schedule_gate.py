@@ -86,6 +86,13 @@ def manual_recovery(refresh_state):
         refresh_state.get("lastError"), refresh_state.get("pauseReason", "")))
 
 
+def transient_recovery(refresh_state):
+    recovery = refresh_state.get("recovery") or {}
+    return (recovery.get("pending") is True and recovery.get("kind") == "transient"
+            and not recovery.get("manualRequired") and not recovery.get("probeReserved")
+            and recovery_policy.classify_error(refresh_state.get("lastError")) == "transient")
+
+
 def decide(now, event, schedule_state, report, refresh_state, track_full_sweep=False):
     """Pure gate. Manual probes/partial runs remain under the collector's guard."""
     slot_at = due_slot(now)
@@ -110,9 +117,8 @@ def decide(now, event, schedule_state, report, refresh_state, track_full_sweep=F
         deadline = parse_at(refresh_state.get("blockedUntil"))
         if deadline is None:
             return answer("missing_cooldown_evidence")
-        # A watchdog only catches up the current slot. Recovery waits for the
-        # first requested 07/12/17/22 slot on or after the safety deadline.
-        if now < deadline or (scheduled and slot_at < deadline):
+        # Only a diagnosed, finished transient error can recover mid-slot.
+        if now < deadline or (scheduled and slot_at < deadline and not transient_recovery(refresh_state)):
             return answer("api_cooldown")
 
     # Claims from *older* slots also matter: a killed runner may have lost its
@@ -125,7 +131,8 @@ def decide(now, event, schedule_state, report, refresh_state, track_full_sweep=F
         deadline = parse_at(claimed.get("retryAfter"))
         if deadline is None:
             return answer("invalid_claim_requires_review")
-        if now < deadline or (scheduled and slot_at < deadline):
+        transient_retry = claimed.get("status") == "incomplete" and claimed.get("transientRetry") is True
+        if now < deadline or (scheduled and slot_at < deadline and not transient_retry):
             return answer("unfinished_attempt_safety_wait")
     if untracked_manual:
         # Explicit probes still use the collector's API recovery rules, but
@@ -186,6 +193,7 @@ def finish(schedule_state, report, refresh_state, now, run_id, run_attempt="1"):
             continue
         report_matches = report_matches_claim(report, entry)
         entry["finishedAt"] = stamp(now)
+        entry.pop("transientRetry", None)
         if report_matches and complete_report(report, now):
             entry.update(status="complete", stopReason="queue_complete")
             entry.pop("retryAfter", None)
@@ -197,7 +205,12 @@ def finish(schedule_state, report, refresh_state, now, run_id, run_attempt="1"):
             # request is now, including a killed process without a final report.
             deadline = now + UNKNOWN_WAIT
             api_deadline = parse_at(refresh_state.get("blockedUntil"))
-            if api_deadline:
+            if (known_finished and entry["stopReason"] == "api_error" and api_deadline
+                    and report.get("error") == refresh_state.get("lastError")
+                    and transient_recovery(refresh_state)):
+                entry["transientRetry"] = True
+                deadline = api_deadline
+            elif api_deadline:
                 deadline = max(deadline, api_deadline)
             entry["retryAfter"] = stamp(deadline)
     return updated

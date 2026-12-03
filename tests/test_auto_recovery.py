@@ -36,6 +36,8 @@ class RecoveryPolicyTests(unittest.TestCase):
             ({'httpStatus': 429}, 'rate_limit'),
             ({'apiCode': '429'}, 'rate_limit'),
             ({'httpStatus': 503}, 'transient'),
+            ({'httpStatus': 504, 'apiCode': '429'}, 'rate_limit'),
+            ({'httpStatus': 503, 'message': 'Access denied'}, 'authorization'),
             ({'exceptionType': 'TimeoutError', 'phase': 'request'}, 'transient'),
             ({'phase': 'price_processing', 'exceptionType': 'ValueError'}, 'processing'),
             ({'httpStatus': 400}, 'client_error'),
@@ -65,6 +67,15 @@ class RecoveryPolicyTests(unittest.TestCase):
         for header in [str(20 * 86400), format_datetime(future, usegmt=True)]:
             with self.subTest(header=header):
                 self.assertGreaterEqual(policy.cooldown_deadline(now, 9, header), future)
+
+    def test_transient_backoff_and_server_deadline(self):
+        now = datetime(2026, 12, 2, 11, 35, tzinfo=timezone.utc)
+        for count, minutes in enumerate([15, 30, 60, 120, 240, 360, 360], start=1):
+            with self.subTest(count=count):
+                self.assertEqual(policy.cooldown_deadline(now, count, kind='transient'),
+                                 now + timedelta(minutes=minutes))
+        self.assertEqual(policy.cooldown_deadline(now, 1, '86400', kind='transient'),
+                         now + timedelta(days=1))
 
     def test_bad_or_expired_retry_after_never_removes_minimum_cooldown(self):
         now = datetime(2026, 11, 30, 6, 12, 59, tzinfo=timezone.utc)
@@ -145,6 +156,30 @@ class AutomaticRecoveryTests(unittest.TestCase):
         self.assertGreaterEqual(refresh.parse_at(state['blockedUntil']), started + timedelta(hours=48))
         self.assertLess(refresh.parse_at(state['blockedUntil']), started + timedelta(hours=49))
         self.assertEqual(len(core.load_usage()), 1)
+
+    def test_gateway_timeout_persists_short_wait_and_counts_request(self):
+        started = datetime.now(timezone.utc)
+        error = urllib.error.HTTPError('https://example.invalid', 504, 'Gateway timeout', {}, None)
+        code, _, state, api = self.fixture.run_collector(error=error, event_name='schedule', limit=600)
+        self.assertEqual((code, api.call_count, len(core.load_usage())), (1, 1, 1))
+        self.assertEqual(state['recovery']['kind'], 'transient')
+        deadline = refresh.parse_at(state['blockedUntil'])
+        self.assertGreaterEqual(deadline, started + timedelta(minutes=15))
+        self.assertLess(deadline, datetime.now(timezone.utc) + timedelta(minutes=16))
+
+    def test_manual_full_sweep_probes_only_after_deadline_then_continues(self):
+        offers = [fixtures.offer(), fixtures.offer('2', '22')]
+        for hours_until, expected_calls in [(1, 0), (-1, 2)]:
+            with self.subTest(hours_until=hours_until):
+                replies = iter(offers)
+                _, _, _, api = self.fixture.run_collector(
+                    response=lambda *args: {'rCode': '0', 'data': {'productData': [next(replies)]}},
+                    deals=offers, initial_state=self.paused_state(hours_until=hours_until), limit=600,
+                    extra_args=['--full-sweep'], event_name='workflow_dispatch')
+                self.assertEqual(api.call_count, expected_calls)
+                if expected_calls:
+                    self.assertEqual(api.call_args_list[0].args[1]['keyword'], 'failed exact query')
+                    self.assertEqual(self.report()['stopReason'], 'queue_complete')
 
     def test_http_retry_after_is_persisted_and_honored_by_collector(self):
         started = datetime.now(timezone.utc)

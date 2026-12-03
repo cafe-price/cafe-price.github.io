@@ -45,7 +45,8 @@
       "runAttempt": "1",
       "status": "incomplete",
       "startedAt": "2026-12-02T20:25:28+09:00",
-      "retryAfter": "2026-12-03T20:37:00+09:00",
+      "retryAfter": "2026-12-02T20:51:00+09:00",
+      "transientRetry": true,
       "finishedAt": "2026-12-02T20:35:47+09:00",
       "stopReason": "api_error"
     }

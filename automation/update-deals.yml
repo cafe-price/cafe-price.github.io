@@ -24,7 +24,7 @@ on:
         type: boolean
         default: false
       probe_paused:
-        description: '원인 검토 후 복구 진단 1회 (24시간 대기와 호출 한도 유지)'
+        description: '오류별 대기 기한이 지난 뒤 복구 진단 1회 (호출 한도 적용)'
         type: boolean
         default: false
   push:

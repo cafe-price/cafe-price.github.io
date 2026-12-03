@@ -138,6 +138,31 @@ class ScheduleGateTests(unittest.TestCase):
             self.assertEqual(self.decision(moment, refresh=refresh)["reason"], "api_cooldown")
         self.assertTrue(self.decision("2026-11-30T22:07", refresh=refresh)["run_collector"])
 
+    def test_confirmed_504_retries_on_watchdog_after_collector_deadline(self):
+        error = {"httpStatus": 504, "phase": "request", "exceptionType": "HTTPError"}
+        refresh = {"apiPaused": True, "blockedUntil": "2026-11-30 18:15 KST", "lastError": error,
+                   "recovery": {"pending": True, "kind": "transient"}}
+        failed = report(stopReason="api_error", error=error)
+        state = gate.finish(self.claimed(), failed, refresh, at("2026-11-30T18:01"), "42")
+        entry = next(iter(state["slots"].values()))
+        self.assertTrue(entry["transientRetry"])
+        self.assertEqual(entry["retryAfter"], "2026-11-30T18:15:00+09:00")
+        self.assertFalse(self.decision("2026-11-30T18:14", state, failed, refresh)["run_collector"])
+        self.assertTrue(self.decision("2026-11-30T18:15", state, failed, refresh)["run_collector"])
+
+    def test_only_matching_transient_errors_shorten_claim_hold(self):
+        error = {"httpStatus": 504, "phase": "request"}
+        refresh = {"blockedUntil": "2026-11-30 18:15 KST", "lastError": error,
+                   "recovery": {"pending": True, "kind": "transient"}}
+        for overrides in [{"error": {"httpStatus": 429}}, {"githubRunId": "41"}, {"finished": False}]:
+            with self.subTest(overrides=overrides):
+                failed = report(stopReason="api_error", error=error)
+                failed.update(overrides)
+                state = gate.finish(self.claimed(), failed, refresh, at("2026-11-30T18:01"), "42")
+                entry = next(iter(state["slots"].values()))
+                self.assertNotIn("transientRetry", entry)
+                self.assertFalse(self.decision("2026-11-30T18:22", state, failed, refresh)["run_collector"])
+
     def test_manual_required_and_missing_deadline_fail_closed(self):
         for refresh in ({"apiPaused": True},
                         {"apiPaused": True, "blockedUntil": "invalid"},
