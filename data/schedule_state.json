@@ -81,6 +81,13 @@
       "startedAt": "2026-12-05T03:59:00+09:00",
       "finishedAt": "2026-12-05T04:50:00+09:00",
       "stopReason": "queue_complete"
+    },
+    "2026-12-05T07:00:00+09:00": {
+      "runId": "47463260106",
+      "runAttempt": "1",
+      "status": "running",
+      "startedAt": "2026-12-05T10:44:30+09:00",
+      "retryAfter": "2026-12-06T12:35:30+09:00"
     }
   },
   "version": 1
