@@ -100,6 +100,16 @@
       "stopReason": "api_error"
     },
     "2026-12-06T17:00:00+09:00": {
+      "runId": "47641719617",
+      "runAttempt": "1",
+      "status": "running",
+      "startedAt": "2026-12-06T20:03:33+09:00",
+      "retryAfter": "2026-12-07T21:54:33+09:00"
+    }
+  },
+  "version": 1,
+  "history": [
+    {
       "runId": "47627236171",
       "runAttempt": "1",
       "status": "incomplete",
@@ -107,8 +117,8 @@
       "retryAfter": "2026-12-06T18:41:00+09:00",
       "finishedAt": "2026-12-06T17:40:05+09:00",
       "stopReason": "api_error",
-      "transientRetry": true
+      "transientRetry": true,
+      "slot": "2026-12-06T17:00:00+09:00"
     }
-  },
-  "version": 1
+  ]
 }
