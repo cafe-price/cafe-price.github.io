@@ -102,9 +102,12 @@
     "2026-12-06T17:00:00+09:00": {
       "runId": "47627236171",
       "runAttempt": "1",
-      "status": "running",
+      "status": "incomplete",
       "startedAt": "2026-12-06T17:19:05+09:00",
-      "retryAfter": "2026-12-07T19:10:05+09:00"
+      "retryAfter": "2026-12-06T18:41:00+09:00",
+      "finishedAt": "2026-12-06T17:40:05+09:00",
+      "stopReason": "api_error",
+      "transientRetry": true
     }
   },
   "version": 1
