@@ -1,7 +1,7 @@
 """Recheck existing offers; search absence never means sold out.
 
 State and request timestamps must travel with the repository between workers.
-Only an exact product/offer match advances the price observation timestamp.
+Exact offers have priority; vetted replacements start a separate history.
 """
 from __future__ import annotations
 
@@ -243,6 +243,67 @@ def save_run_report(deals, run, outcomes, observed, original_prices, finished=Fa
                       targetUnconfirmed=len(scope - observed))
     path = core.ROOT / "data" / "latest_refresh_run.json"
     path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+# Verified alternate offers from recent official search observations.
+# Keyed by the original option so a successful switch does not oscillate.
+OPTION_REPLACEMENTS = {
+    ("8989925820", "96035031994"): ("95384722170", "190ml×80"),
+    ("8989596765", "93308399629"): ("93353984247", "1,000ml×3"),
+    ("9750439608", "96116420969"): ("96116420966", "1,000g×10"),
+    ("7380505327", "88885581346"): ("88372649391", "1,000g"),
+    ("9414756963", "94942044040"): ("94933244983", "500g"),
+    ("7802188371", "91935977351"): ("91930272335", "1,000g"),
+    ("8244145059", "92725647410"): ("96427094059", "770g×2"),
+    ("7842466284", "96221545965"): ("3124578098", "100g"),
+    ("9637013331", "95935933059"): ("95727464677", "1,000개입"),
+}
+
+
+def apply_option_replacement(deal, items, at, hist):
+    pid = str(deal["productId"])
+    old_vid = core.vendor_item_id(deal)
+    rule = OPTION_REPLACEMENTS.get((pid, old_vid))
+    if not rule:
+        return "option_mismatch"
+    replacement_vid, expected_pack = rule
+    for item in items:
+        if str(item.get("productId")) != pid or core.vendor_item_id(item) != replacement_vid:
+            continue
+        link = item.get("productUrl") or ""
+        parsed = urllib.parse.urlsplit(link)
+        params = urllib.parse.parse_qs(parsed.query)
+        if (parsed.scheme != "https" or parsed.hostname != "link.coupang.com"
+                or params.get("pageKey") != [pid]
+                or params.get("vendorItemId") != [replacement_vid]
+                or not params.get("itemId")):
+            continue
+        name = item.get("productName") or ""
+        bases = core.BASIS_BASES.get(deal.get("unitBasis"), ["100ml", "100g", "개당"])
+        _, _, pack = core.calc_unit_price(name, 10000, bases, deal.get("category"))
+        if pack != expected_pack:
+            continue
+        trial = dict(deal, vendorItemId=replacement_vid)
+        # No old option history, discount comparisons, images, or shipping data
+        # can carry over to a new vendor option.
+        for key in ("avgPrice", "minPrice", "maxPrice", "priceCount", "discountRate",
+                    "uniqueDays", "dailyHistory", "priceHistory", "productImage",
+                    "isFreeShipping"):
+            trial.pop(key, None)
+        new_history = {"products": {}}
+        result = apply_result(trial, [item], at, new_history, source="확인된 대체 옵션")
+        if result != "ok":
+            continue
+        history = hist["products"].get(pid)
+        if history is not None:
+            hist.setdefault("archivedOptions", {}).setdefault(pid, {})[old_vid] = history
+        hist["products"][pid] = new_history["products"][pid]
+        trial["previousVendorItemId"] = old_vid
+        trial["optionChangedAt"] = at
+        deal.clear()
+        deal.update(trial)
+        return "ok"
+    return "option_mismatch"
 
 
 def exact_offer(stored, item):
@@ -490,6 +551,10 @@ def main(argv):
                 "productUrl": x.get("productUrl"), "price": x.get("productPrice"),
                 "isRocket": x.get("isRocket")} for x in items if str(x.get("productId")) == pid]
             result = apply_result(target, items, at, hist)
+            if result == "option_mismatch" and not probe_mode:
+                result = apply_option_replacement(target, items, at, hist)
+                if result == "ok":
+                    original_prices[pid] = target["productPrice"]
             # One search can refresh other EXISTING exact offers too, but never add unrelated products.
             for other in deals:
                 if other is target or not any(exact_offer(other, x) for x in items):
