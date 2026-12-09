@@ -198,9 +198,10 @@
     "2026-12-10T07:00:00+09:00": {
       "runId": "48424743740",
       "runAttempt": "1",
-      "status": "running",
+      "status": "complete",
       "startedAt": "2026-12-10T07:52:21+09:00",
-      "retryAfter": "2026-12-11T09:43:21+09:00"
+      "finishedAt": "2026-12-10T08:40:28+09:00",
+      "stopReason": "queue_complete"
     }
   },
   "version": 1,
