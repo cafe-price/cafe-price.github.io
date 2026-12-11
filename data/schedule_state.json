@@ -211,6 +211,13 @@
       "retryAfter": "2026-12-11T15:47:00+09:00",
       "finishedAt": "2026-12-10T15:45:19+09:00",
       "stopReason": "api_error"
+    },
+    "2026-12-11T17:00:00+09:00": {
+      "runId": "48771127492",
+      "runAttempt": "1",
+      "status": "running",
+      "startedAt": "2026-12-11T20:14:03+09:00",
+      "retryAfter": "2026-12-12T22:05:03+09:00"
     }
   },
   "version": 1,
