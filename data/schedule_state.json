@@ -344,9 +344,10 @@
     "2026-12-18T22:00:00+09:00": {
       "runId": "50343312188",
       "runAttempt": "1",
-      "status": "running",
+      "status": "complete",
       "startedAt": "2026-12-19T01:54:55+09:00",
-      "retryAfter": "2026-12-20T03:45:55+09:00"
+      "finishedAt": "2026-12-19T02:45:55+09:00",
+      "stopReason": "queue_complete"
     }
   },
   "version": 1,
