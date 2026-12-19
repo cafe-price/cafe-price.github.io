@@ -384,9 +384,11 @@
     "2026-12-20T07:00:00+09:00": {
       "runId": "50548713736",
       "runAttempt": "1",
-      "status": "running",
+      "status": "incomplete",
       "startedAt": "2026-12-20T07:36:23+09:00",
-      "retryAfter": "2026-12-21T09:27:23+09:00"
+      "retryAfter": "2026-12-21T07:42:00+09:00",
+      "finishedAt": "2026-12-20T07:40:39+09:00",
+      "stopReason": "api_error"
     }
   },
   "version": 1,
