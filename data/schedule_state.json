@@ -458,8 +458,8 @@
       "runId": "51295958303",
       "runAttempt": "1",
       "status": "complete",
-      "startedAt": "2026-12-23T18:17:44+09:00",
-      "finishedAt": "2026-12-23T19:10:53+09:00",
+      "startedAt": "2026-12-23T18:17:00+09:00",
+      "finishedAt": "2026-12-23T19:10:00+09:00",
       "stopReason": "queue_complete"
     }
   },
