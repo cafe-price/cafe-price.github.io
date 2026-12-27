@@ -515,7 +515,7 @@
       "runAttempt": "1",
       "status": "complete",
       "startedAt": "2026-12-28T01:36:00+09:00",
-      "finishedAt": "2026-12-28T02:27:27+09:00",
+      "finishedAt": "2026-12-28T02:27:00+09:00",
       "stopReason": "queue_complete"
     }
   },
