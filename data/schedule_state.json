@@ -501,6 +501,13 @@
       "retryAfter": "2026-12-27T11:33:00+09:00",
       "finishedAt": "2026-12-26T11:31:57+09:00",
       "stopReason": "api_error"
+    },
+    "2026-12-27T17:00:00+09:00": {
+      "runId": "52087623540",
+      "runAttempt": "1",
+      "status": "running",
+      "startedAt": "2026-12-27T18:23:49+09:00",
+      "retryAfter": "2026-12-28T20:14:49+09:00"
     }
   },
   "version": 1,
