@@ -657,9 +657,10 @@
     "2027-01-01T22:00:00+09:00": {
       "runId": "53175566716",
       "runAttempt": "1",
-      "status": "running",
+      "status": "complete",
       "startedAt": "2027-01-02T02:47:02+09:00",
-      "retryAfter": "2027-01-03T04:38:02+09:00"
+      "finishedAt": "2027-01-02T03:39:19+09:00",
+      "stopReason": "queue_complete"
     }
   },
   "version": 1,
