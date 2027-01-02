@@ -673,9 +673,11 @@
     "2027-01-02T12:00:00+09:00": {
       "runId": "53241484081",
       "runAttempt": "1",
-      "status": "running",
+      "status": "incomplete",
       "startedAt": "2027-01-02T12:22:25+09:00",
-      "retryAfter": "2027-01-03T14:13:25+09:00"
+      "retryAfter": "2027-01-03T12:51:00+09:00",
+      "finishedAt": "2027-01-02T12:49:39+09:00",
+      "stopReason": "api_error"
     }
   },
   "version": 1,

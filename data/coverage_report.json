@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 08:49 KST",
+  "generatedAt": "2027-01-02 12:49 KST",
   "measurementStartedAt": "2026-11-25 14:51 KST",
   "note": "한국시간 기준. 첫날·오늘은 부분 집계. API 횟수는 측정 시작 이후만 포함. 미발견은 품절이 아닙니다.",
   "daily": [
@@ -25,12 +25,12 @@
     },
     {
       "date": "2027-01-02",
-      "confirmed": 410,
+      "confirmed": 419,
       "total": 525,
-      "percent": 78.1,
-      "requests": 781,
-      "measuredUnique": 410,
-      "uniquePerRequest": 0.52,
+      "percent": 79.8,
+      "requests": 980,
+      "measuredUnique": 419,
+      "uniquePerRequest": 0.43,
       "partial": true
     }
   ],
@@ -39,7 +39,7 @@
       "productId": "4975075206",
       "productName": "서울우유 멸균 흰우유, 1L, 10개",
       "lastCheckedAt": "2026-12-02 20:33 KST",
-      "hoursSinceCheck": 732.3,
+      "hoursSinceCheck": 736.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -48,7 +48,7 @@
       "productId": "9057363615",
       "productName": "그레인랩 든든한 21곡 미숫가루 두유, 40개, 190ml",
       "lastCheckedAt": "2026-12-30 12:25 KST",
-      "hoursSinceCheck": 68.4,
+      "hoursSinceCheck": 72.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -57,7 +57,7 @@
       "productId": "293207724",
       "productName": "약콩두유 오리지널",
       "lastCheckedAt": "2026-12-28 10:46 KST",
-      "hoursSinceCheck": 118.1,
+      "hoursSinceCheck": 122.1,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -66,7 +66,7 @@
       "productId": "9289484756",
       "productName": "코코온 코코넛밀크 (요리용)",
       "lastCheckedAt": "2026-12-21 19:12 KST",
-      "hoursSinceCheck": 277.6,
+      "hoursSinceCheck": 281.6,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -75,7 +75,7 @@
       "productId": "7060182058",
       "productName": "서울우유 멸균 유기농 우유",
       "lastCheckedAt": "2026-12-22 08:06 KST",
-      "hoursSinceCheck": 264.7,
+      "hoursSinceCheck": 268.7,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -84,7 +84,7 @@
       "productId": "8832698072",
       "productName": "얼터너티브데어리 호주 귀리 음료 바리스타 오트, 2개, 1L",
       "lastCheckedAt": "2026-12-29 08:44 KST",
-      "hoursSinceCheck": 96.1,
+      "hoursSinceCheck": 100.1,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -93,7 +93,7 @@
       "productId": "8866895518",
       "productName": "얼터너티브데어리 호주 두유 음료 바리스타 소이",
       "lastCheckedAt": "2026-12-28 20:07 KST",
-      "hoursSinceCheck": 108.7,
+      "hoursSinceCheck": 112.7,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -102,7 +102,7 @@
       "productId": "9736307571",
       "productName": "얼터너티브데어리 호주 식물성 음료 바리스타 아몬드, 1개, 1L",
       "lastCheckedAt": "2026-12-26 01:56 KST",
-      "hoursSinceCheck": 174.9,
+      "hoursSinceCheck": 178.9,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -111,7 +111,7 @@
       "productId": "9200473378",
       "productName": "[NO.1 코코넛브랜드] 코코씸 코코넛밀크 드링크 (무설탕)",
       "lastCheckedAt": "2026-12-19 18:05 KST",
-      "hoursSinceCheck": 326.7,
+      "hoursSinceCheck": 330.7,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -120,7 +120,7 @@
       "productId": "9750439608",
       "productName": "위크위크 에스프레소 카페 원두 산미없는 고소한 다크골드 블렌드 홀빈, 10개, 1kg",
       "lastCheckedAt": "2026-12-23 07:45 KST",
-      "hoursSinceCheck": 241.1,
+      "hoursSinceCheck": 245.1,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -129,7 +129,7 @@
       "productId": "9448177129",
       "productName": "커필드 과테말라 싱글 오리진 원두, 1개, 1kg, 홀빈(분쇄안함)",
       "lastCheckedAt": "2026-12-20 01:19 KST",
-      "hoursSinceCheck": 319.5,
+      "hoursSinceCheck": 323.5,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -138,7 +138,7 @@
       "productId": "9463147601",
       "productName": "노블빈 다크초코 에스프레소 블렌드 원두 커피, 6개, 1kg, 홀빈(분쇄안함)",
       "lastCheckedAt": "2026-12-18 18:02 KST",
-      "hoursSinceCheck": 350.8,
+      "hoursSinceCheck": 354.8,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -147,7 +147,7 @@
       "productId": "8513943632",
       "productName": "블랙빈스 원두커피 케냐AA, 1개, 500g, 핸드드립",
       "lastCheckedAt": "2026-12-19 15:05 KST",
-      "hoursSinceCheck": 329.7,
+      "hoursSinceCheck": 333.7,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -156,7 +156,7 @@
       "productId": "9231453305",
       "productName": "파모빗 레몬 생강 착즙 NFC 100%",
       "lastCheckedAt": "2026-11-30 21:18 KST",
-      "hoursSinceCheck": 779.5,
+      "hoursSinceCheck": 783.5,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -165,7 +165,7 @@
       "productId": "7689350970",
       "productName": "네이쳐티 헤이즐넛 시럽",
       "lastCheckedAt": "2026-12-22 07:54 KST",
-      "hoursSinceCheck": 264.9,
+      "hoursSinceCheck": 268.9,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -174,7 +174,7 @@
       "productId": "8254072808",
       "productName": "물한방울 넣지않은 자연비책 유기농 레몬즙, 120개, 25g",
       "lastCheckedAt": "2026-12-01 13:04 KST",
-      "hoursSinceCheck": 763.8,
+      "hoursSinceCheck": 767.8,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -183,7 +183,7 @@
       "productId": "6702262397",
       "productName": "토스키 초콜렛향 시럽, 1L, 6개",
       "lastCheckedAt": "2026-11-17 15:47 KST",
-      "hoursSinceCheck": 1097.0,
+      "hoursSinceCheck": 1101.0,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -192,7 +192,7 @@
       "productId": "7637205700",
       "productName": "토스키 아마레나 체리 시럽",
       "lastCheckedAt": "2026-12-24 11:30 KST",
-      "hoursSinceCheck": 213.3,
+      "hoursSinceCheck": 217.3,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -201,7 +201,7 @@
       "productId": "8421648948",
       "productName": "리얼케어 매일레몬 리얼 유기농 레몬즙, 280g, 6개",
       "lastCheckedAt": "2026-12-05 11:10 KST",
-      "hoursSinceCheck": 669.7,
+      "hoursSinceCheck": 673.7,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -210,7 +210,7 @@
       "productId": "9312869448",
       "productName": "매드바닐라 리치 바닐라 시럽 홀빈, 1개, 300ml",
       "lastCheckedAt": "2026-12-30 12:18 KST",
-      "hoursSinceCheck": 68.5,
+      "hoursSinceCheck": 72.5,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -219,7 +219,7 @@
       "productId": "7677876919",
       "productName": "카일스 초콜릿 파우더, 1kg, 2개, 1개입",
       "lastCheckedAt": "2026-11-16 07:02 KST",
-      "hoursSinceCheck": 1129.8,
+      "hoursSinceCheck": 1133.8,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -228,7 +228,7 @@
       "productId": "6429453974",
       "productName": "카일스 블루베리 파우더",
       "lastCheckedAt": "2026-12-05 12:23 KST",
-      "hoursSinceCheck": 668.4,
+      "hoursSinceCheck": 672.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -237,7 +237,7 @@
       "productId": "7958862797",
       "productName": "더블데이 로얄 밀크티 파우더",
       "lastCheckedAt": "2026-12-10 15:39 KST",
-      "hoursSinceCheck": 545.2,
+      "hoursSinceCheck": 549.2,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -246,7 +246,7 @@
       "productId": "8581185653",
       "productName": "카페57 말차 파우더",
       "lastCheckedAt": "2026-12-05 04:14 KST",
-      "hoursSinceCheck": 676.6,
+      "hoursSinceCheck": 680.6,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -255,7 +255,7 @@
       "productId": "7973180924",
       "productName": "서울팩토리 리얼 딸기 베이스, 1개, 1.2kg",
       "lastCheckedAt": "2026-12-29 04:17 KST",
-      "hoursSinceCheck": 100.5,
+      "hoursSinceCheck": 104.5,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -264,7 +264,7 @@
       "productId": "7398460013",
       "productName": "엔아이에프 엔칸토 레몬 베이스, 1개, 1.8kg",
       "lastCheckedAt": "2026-12-09 11:35 KST",
-      "hoursSinceCheck": 573.2,
+      "hoursSinceCheck": 577.2,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -273,7 +273,7 @@
       "productId": "9454703444",
       "productName": "[로켓프레시] 카페 57 딸기청 (냉동), 1kg, 2개",
       "lastCheckedAt": "2026-12-29 18:58 KST",
-      "hoursSinceCheck": 85.9,
+      "hoursSinceCheck": 89.9,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -282,7 +282,7 @@
       "productId": "7802188371",
       "productName": "다하 제주 청귤청, 1kg, 1개입, 1개",
       "lastCheckedAt": "2026-12-21 19:35 KST",
-      "hoursSinceCheck": 277.2,
+      "hoursSinceCheck": 281.2,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -291,7 +291,7 @@
       "productId": "9425814767",
       "productName": "국내산 유자 98% 함량 무설탕 진짜 그대로 갈아만든 유자",
       "lastCheckedAt": "2026-12-28 10:28 KST",
-      "hoursSinceCheck": 118.4,
+      "hoursSinceCheck": 122.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -300,16 +300,7 @@
       "productId": "7809581724",
       "productName": "피비에스투 깨끗한 비정제원당",
       "lastCheckedAt": "2026-12-30 19:07 KST",
-      "hoursSinceCheck": 61.7,
-      "status": "option_mismatch",
-      "failedDays": 3,
-      "repeatedlyUnconfirmed": true
-    },
-    {
-      "productId": "7136952609",
-      "productName": "고려인삼 사양벌꿀",
-      "lastCheckedAt": "2026-12-29 08:06 KST",
-      "hoursSinceCheck": 96.7,
+      "hoursSinceCheck": 65.7,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -318,7 +309,7 @@
       "productId": "1518979233",
       "productName": "[로켓프레시] 산들 건포도, 1kg, 1개",
       "lastCheckedAt": "2026-12-13 08:47 KST",
-      "hoursSinceCheck": 480.0,
+      "hoursSinceCheck": 484.0,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -327,7 +318,7 @@
       "productId": "8248666571",
       "productName": "더푸드웨이 너츠그램 건포도",
       "lastCheckedAt": "2026-12-14 23:46 KST",
-      "hoursSinceCheck": 441.1,
+      "hoursSinceCheck": 445.1,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -336,7 +327,7 @@
       "productId": "9717971496",
       "productName": "화이트 컴파운드 초코칩 미디움 1kg 선인 토핑 [선주문]",
       "lastCheckedAt": "2026-11-17 07:19 KST",
-      "hoursSinceCheck": 1105.5,
+      "hoursSinceCheck": 1109.5,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -345,7 +336,7 @@
       "productId": "9742925540",
       "productName": "산810 건포도 칠레산",
       "lastCheckedAt": "2026-12-23 08:02 KST",
-      "hoursSinceCheck": 240.8,
+      "hoursSinceCheck": 244.8,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -354,7 +345,7 @@
       "productId": "9636554017",
       "productName": "[로켓프레시] 버블펄스 우베 타피오카 펄 (냉동)",
       "lastCheckedAt": "2026-12-08 02:01 KST",
-      "hoursSinceCheck": 606.8,
+      "hoursSinceCheck": 610.8,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -363,7 +354,7 @@
       "productId": "9103262508",
       "productName": "[영국산]칼리바우트 다크 청크 초콜릿, 1개, 1kg",
       "lastCheckedAt": "2026-12-10 08:39 KST",
-      "hoursSinceCheck": 552.2,
+      "hoursSinceCheck": 556.2,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -372,7 +363,7 @@
       "productId": "8168828141",
       "productName": "킹아일랜드 구운 코코넛칩 대용량, 500g, 1개",
       "lastCheckedAt": "2026-11-17 03:14 KST",
-      "hoursSinceCheck": 1109.6,
+      "hoursSinceCheck": 1113.6,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -381,7 +372,7 @@
       "productId": "5508832151",
       "productName": "사조동아원 맥선 박력다목적용 밀가루",
       "lastCheckedAt": "2026-12-23 18:28 KST",
-      "hoursSinceCheck": 230.4,
+      "hoursSinceCheck": 234.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -390,7 +381,7 @@
       "productId": "8670129070",
       "productName": "26년산 국산 토종 앉은뱅이 통밀가루(강력분) 앉은키 밀가루, 5개, 700g",
       "lastCheckedAt": "2026-12-09 15:33 KST",
-      "hoursSinceCheck": 569.3,
+      "hoursSinceCheck": 573.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -399,7 +390,7 @@
       "productId": "9192487825",
       "productName": "글로리판 인스턴트 드라이 이스트",
       "lastCheckedAt": "2026-12-02 07:26 KST",
-      "hoursSinceCheck": 745.4,
+      "hoursSinceCheck": 749.4,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -408,7 +399,7 @@
       "productId": "9629750440",
       "productName": "26년산 국산 우리밀 발아 통밀가루 500g 강력분",
       "lastCheckedAt": "2026-12-09 06:18 KST",
-      "hoursSinceCheck": 578.5,
+      "hoursSinceCheck": 582.5,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -417,7 +408,7 @@
       "productId": "9273627574",
       "productName": "카무트 브랜드 밀 100%",
       "lastCheckedAt": "2026-12-12 14:21 KST",
-      "hoursSinceCheck": 498.5,
+      "hoursSinceCheck": 502.5,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -426,7 +417,7 @@
       "productId": "7375985729",
       "productName": "방앗간청년 볶은 아몬드, 600g, 1개",
       "lastCheckedAt": "2026-12-22 00:33 KST",
-      "hoursSinceCheck": 272.3,
+      "hoursSinceCheck": 276.3,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -435,7 +426,7 @@
       "productId": "9288488595",
       "productName": "통 마카다미아 햇견과 스테어팜",
       "lastCheckedAt": "2026-12-30 12:58 KST",
-      "hoursSinceCheck": 67.9,
+      "hoursSinceCheck": 71.9,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -444,7 +435,7 @@
       "productId": "9183716207",
       "productName": "[로켓프레시] 끼리 크림치즈 베이킹 블럭, 200g, 1개입, 2개",
       "lastCheckedAt": "2026-12-24 11:12 KST",
-      "hoursSinceCheck": 213.6,
+      "hoursSinceCheck": 217.6,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -453,7 +444,7 @@
       "productId": "8814751901",
       "productName": "대한다업 유기농 보성녹차, 1.2g, 100개입, 5개",
       "lastCheckedAt": "2026-12-17 18:22 KST",
-      "hoursSinceCheck": 374.5,
+      "hoursSinceCheck": 378.5,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -462,7 +453,7 @@
       "productId": "82802",
       "productName": "녹차원 팔방미인 옥수수수염차",
       "lastCheckedAt": "2026-12-05 12:19 KST",
-      "hoursSinceCheck": 668.5,
+      "hoursSinceCheck": 672.5,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -471,7 +462,7 @@
       "productId": "9579630009",
       "productName": "녹차수도보성 산 녹차 티백, 1.2g, 50개입, 1개",
       "lastCheckedAt": "2026-12-10 00:46 KST",
-      "hoursSinceCheck": 560.1,
+      "hoursSinceCheck": 564.1,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -480,7 +471,7 @@
       "productId": "8940892943",
       "productName": "대한다업 히비스커스, 1.5g, 60개, 25개입",
       "lastCheckedAt": "2026-12-10 15:04 KST",
-      "hoursSinceCheck": 545.8,
+      "hoursSinceCheck": 549.8,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -489,7 +480,7 @@
       "productId": "7226088126",
       "productName": "유리아 페퍼민트 삼각티백, 1.2g, 100개입, 15개",
       "lastCheckedAt": "2026-12-10 15:29 KST",
-      "hoursSinceCheck": 545.3,
+      "hoursSinceCheck": 549.3,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -498,7 +489,7 @@
       "productId": "8054602080",
       "productName": "클룹 애사비소다 오리지널",
       "lastCheckedAt": "2026-12-30 03:20 KST",
-      "hoursSinceCheck": 77.5,
+      "hoursSinceCheck": 81.5,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -507,7 +498,7 @@
       "productId": "8457111396",
       "productName": "국산 100% 미담식품 깊고 구수한 돼지감자차 티백, 1g, 1개, 100개입",
       "lastCheckedAt": "2026-12-24 11:27 KST",
-      "hoursSinceCheck": 213.4,
+      "hoursSinceCheck": 217.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -516,7 +507,7 @@
       "productId": "9699363290",
       "productName": "국산 볶은 결명자차 HACCP 인증 생분해 삼각티백, 1g, 2개, 30개입",
       "lastCheckedAt": "2026-12-21 15:32 KST",
-      "hoursSinceCheck": 281.3,
+      "hoursSinceCheck": 285.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -525,7 +516,7 @@
       "productId": "7842617593",
       "productName": "[본사직영] 다예 100% 국산 옥수수수염차 개별포장 사각티백 40티백, 20g, 40개입, 1개",
       "lastCheckedAt": "2026-12-28 17:06 KST",
-      "hoursSinceCheck": 111.7,
+      "hoursSinceCheck": 115.7,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -534,7 +525,7 @@
       "productId": "7778899675",
       "productName": "립톤 아이스티 믹스 복숭아맛, 1.5kg, 1개입, 4개",
       "lastCheckedAt": "2026-11-23 13:02 KST",
-      "hoursSinceCheck": 955.8,
+      "hoursSinceCheck": 959.8,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -543,7 +534,7 @@
       "productId": "9720289330",
       "productName": "피버트리 프리미엄 토닉워터 캔, 8개, 150ml",
       "lastCheckedAt": "2026-12-24 02:47 KST",
-      "hoursSinceCheck": 222.0,
+      "hoursSinceCheck": 226.0,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -552,7 +543,7 @@
       "productId": "6291384423",
       "productName": "방앗간청년 압력으로 볶은 결명자차, 400g, 1개입, 2개",
       "lastCheckedAt": "2026-12-01 06:14 KST",
-      "hoursSinceCheck": 770.6,
+      "hoursSinceCheck": 774.6,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -561,7 +552,7 @@
       "productId": "330582133",
       "productName": "프리미어스티 아쌈 홍차, 2g, 25개입, 6개",
       "lastCheckedAt": "2026-12-10 15:33 KST",
-      "hoursSinceCheck": 545.3,
+      "hoursSinceCheck": 549.3,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -570,7 +561,7 @@
       "productId": "9724723787",
       "productName": "98파이 아이스컵 돔뚜껑 (1000개)",
       "lastCheckedAt": "2026-12-16 14:45 KST",
-      "hoursSinceCheck": 402.1,
+      "hoursSinceCheck": 406.1,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -579,7 +570,7 @@
       "productId": "9593766978",
       "productName": "아이팩피앤디 107파이 돔리드 PET 컵뚜껑 국산 투명, 1박스, 500개입, 돔 뚜껑",
       "lastCheckedAt": "2026-12-30 07:55 KST",
-      "hoursSinceCheck": 72.9,
+      "hoursSinceCheck": 76.9,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -588,7 +579,7 @@
       "productId": "9683639291",
       "productName": "아이팩피앤디 92파이 16온스 PET 아이스컵, 1박스, 100개, 470ml",
       "lastCheckedAt": "2026-12-10 15:02 KST",
-      "hoursSinceCheck": 545.8,
+      "hoursSinceCheck": 549.8,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -597,7 +588,7 @@
       "productId": "9593716376",
       "productName": "아이팩피앤디 107파이 32온스 PET 아이스컵 국산 투명, 1박스, 500개입, 1L",
       "lastCheckedAt": "2026-12-07 12:25 KST",
-      "hoursSinceCheck": 620.4,
+      "hoursSinceCheck": 624.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -606,7 +597,7 @@
       "productId": "9683149195",
       "productName": "천운패키지 1온스 소스컵 세트, 100개, 1개입",
       "lastCheckedAt": "2026-12-28 01:38 KST",
-      "hoursSinceCheck": 127.2,
+      "hoursSinceCheck": 131.2,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -615,7 +606,7 @@
       "productId": "8620395047",
       "productName": "제이디팩 자바라 빨대 7*210mm 투명 개별포장 500개 3500개 10000개, 1세트, 500개입",
       "lastCheckedAt": "2026-12-05 10:45 KST",
-      "hoursSinceCheck": 670.1,
+      "hoursSinceCheck": 674.1,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -624,7 +615,7 @@
       "productId": "9724890424",
       "productName": "개별포장 일자빨대 블랙, 1개, 500개입",
       "lastCheckedAt": "2026-12-28 01:47 KST",
-      "hoursSinceCheck": 127.0,
+      "hoursSinceCheck": 131.0,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -633,7 +624,7 @@
       "productId": "9739004686",
       "productName": "플라마트 테이크아웃 컵 홀더 8온스 1000개입 무지 에어 카페 커피 대용량 아이스 종이",
       "lastCheckedAt": "2026-11-29 12:09 KST",
-      "hoursSinceCheck": 812.7,
+      "hoursSinceCheck": 816.7,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -642,7 +633,7 @@
       "productId": "8900660404",
       "productName": "제이디팩 일자 빨대 7*280mm 검정 개별포장 500개, 1세트, 500개입",
       "lastCheckedAt": "2026-12-29 04:18 KST",
-      "hoursSinceCheck": 100.5,
+      "hoursSinceCheck": 104.5,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -651,7 +642,7 @@
       "productId": "9632198895",
       "productName": "플라마트 테이크아웃 컵 홀더 32온스(107파이) 800개입 무지 에어 카페 커피 대용량 아이스 종이",
       "lastCheckedAt": "2026-11-29 12:09 KST",
-      "hoursSinceCheck": 812.7,
+      "hoursSinceCheck": 816.7,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -660,7 +651,7 @@
       "productId": "2273239739",
       "productName": "네이처컨테이너 일회용 벤티빨대 개별포장 25cm 블랙 스트로우",
       "lastCheckedAt": "2026-12-30 19:34 KST",
-      "hoursSinceCheck": 61.3,
+      "hoursSinceCheck": 65.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -669,7 +660,7 @@
       "productId": "9767112517",
       "productName": "파스텔 자바라 빨대 벌크포장 (7mm x 21cm)",
       "lastCheckedAt": "2026-12-26 02:17 KST",
-      "hoursSinceCheck": 174.5,
+      "hoursSinceCheck": 178.5,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -678,7 +669,7 @@
       "productId": "8420892270",
       "productName": "포담팩 카페테이크아웃 종이컵홀더 16 20온스 레드 쿠키, 1개, 1000개",
       "lastCheckedAt": "2026-12-13 08:29 KST",
-      "hoursSinceCheck": 480.3,
+      "hoursSinceCheck": 484.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -687,7 +678,7 @@
       "productId": "9143127473",
       "productName": "포담팩 종이컵홀더 92파이 98파이 멀티홀더 홀리데이, 1000개",
       "lastCheckedAt": "2026-12-29 08:31 KST",
-      "hoursSinceCheck": 96.3,
+      "hoursSinceCheck": 100.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -696,7 +687,7 @@
       "productId": "7539257331",
       "productName": "버블빨대 투명 개별포장, 100개입, 1개",
       "lastCheckedAt": "2026-12-22 00:01 KST",
-      "hoursSinceCheck": 272.8,
+      "hoursSinceCheck": 276.8,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -705,7 +696,7 @@
       "productId": "7490493199",
       "productName": "포담팩 발수코팅 빅사 종이 컵캐리어 2구 무지, 1개, 100개",
       "lastCheckedAt": "2026-12-19 02:27 KST",
-      "hoursSinceCheck": 342.4,
+      "hoursSinceCheck": 346.4,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -714,7 +705,7 @@
       "productId": "1951259803",
       "productName": "냅킨공장 칵테일 무지 냅킨, Brown, 4개, 3000개입",
       "lastCheckedAt": "2026-12-30 02:45 KST",
-      "hoursSinceCheck": 78.1,
+      "hoursSinceCheck": 82.1,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -723,7 +714,7 @@
       "productId": "8308532704",
       "productName": "줄줄이 일회용 숟가락 개별포장 투명 1박스 1500개",
       "lastCheckedAt": "2026-12-15 20:03 KST",
-      "hoursSinceCheck": 420.8,
+      "hoursSinceCheck": 424.8,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -732,7 +723,7 @@
       "productId": "9481002366",
       "productName": "ProTap 일회용 니트릴 장갑 100매입",
       "lastCheckedAt": "2026-12-17 08:33 KST",
-      "hoursSinceCheck": 384.3,
+      "hoursSinceCheck": 388.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -741,7 +732,7 @@
       "productId": "9568006265",
       "productName": "TYP 배달봉투 배달비닐 정성 소 15L 1000장, 1000개, 15L",
       "lastCheckedAt": "2026-12-29 08:42 KST",
-      "hoursSinceCheck": 96.1,
+      "hoursSinceCheck": 100.1,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -750,7 +741,7 @@
       "productId": "9558872810",
       "productName": "일회용 부직포 위생모 머리카락 차단 통기성 헤어캡 대용량 100개입, 화이트, 1개",
       "lastCheckedAt": "2026-12-20 01:05 KST",
-      "hoursSinceCheck": 319.7,
+      "hoursSinceCheck": 323.7,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -759,7 +750,7 @@
       "productId": "9208915945",
       "productName": "이너홈 니트릴장갑 100p",
       "lastCheckedAt": "2026-12-29 08:29 KST",
-      "hoursSinceCheck": 96.3,
+      "hoursSinceCheck": 100.3,
       "status": "option_mismatch",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -768,7 +759,7 @@
       "productId": "8264684949",
       "productName": "[특가] 리틀데블스 니트릴장갑 블루 1000매 (100매 * 10pack), 10세트, 블루, S",
       "lastCheckedAt": "2026-11-26 13:29 KST",
-      "hoursSinceCheck": 883.3,
+      "hoursSinceCheck": 887.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -777,7 +768,7 @@
       "productId": "8901753615",
       "productName": "씨앤몰 [JE] 정성을담아 배달봉투 비닐봉투 대 4호 100매",
       "lastCheckedAt": "2026-12-17 08:44 KST",
-      "hoursSinceCheck": 384.1,
+      "hoursSinceCheck": 388.1,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -786,7 +777,7 @@
       "productId": "8626920610",
       "productName": "사자팩 일회용 누운수저세트 (수저+나무젓가락), 1개, 50개",
       "lastCheckedAt": "2026-12-17 12:58 KST",
-      "hoursSinceCheck": 379.9,
+      "hoursSinceCheck": 383.9,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -795,7 +786,7 @@
       "productId": "9557536554",
       "productName": "친환경 일회용 원형 접시 18cm, 1개, 50개입",
       "lastCheckedAt": "2026-12-19 02:24 KST",
-      "hoursSinceCheck": 342.4,
+      "hoursSinceCheck": 346.4,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -804,7 +795,7 @@
       "productId": "6571003107",
       "productName": "천운패키지 크라프트 종이쇼핑백(별중), 1묶음",
       "lastCheckedAt": "2026-12-05 12:23 KST",
-      "hoursSinceCheck": 668.4,
+      "hoursSinceCheck": 672.4,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -813,7 +804,7 @@
       "productId": "7630993549",
       "productName": "백색 종이쇼핑백 화이트 무지 종이가방 답례품 선물포장 행사용 고급 매트지 140g 두꺼운 튼튼한 쇼핑백 50매",
       "lastCheckedAt": "2026-12-29 19:34 KST",
-      "hoursSinceCheck": 85.3,
+      "hoursSinceCheck": 89.3,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -822,7 +813,7 @@
       "productId": "8657609121",
       "productName": "천운패키지 케이크 상자 2단 2호 + 리본 세트",
       "lastCheckedAt": "2026-12-30 19:49 KST",
-      "hoursSinceCheck": 61.0,
+      "hoursSinceCheck": 65.0,
       "status": "not_found",
       "failedDays": 3,
       "repeatedlyUnconfirmed": true
@@ -832,11 +823,11 @@
     {
       "query": "아이팩피앤디 92파이 돔리드 PET 컵뚜껑 1000개",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 30,
+      "requests": 9,
+      "observations": 33,
       "newToday": 11,
       "statuses": {
-        "ok": 8
+        "ok": 9
       }
     },
     {
@@ -854,33 +845,34 @@
     {
       "query": "엔칸토 자몽 음료베이스",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 31,
+      "requests": 9,
+      "observations": 34,
       "newToday": 10,
       "statuses": {
         "ok": 7,
-        "option_mismatch": 1
+        "option_mismatch": 1,
+        "not_found": 1
       }
     },
     {
       "query": "루이보스 티백 100개입",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 18,
+      "requests": 7,
+      "observations": 21,
       "newToday": 9,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
       "query": "아몬드 버터 1kg",
       "strategy": "learned",
-      "requests": 9,
-      "observations": 26,
+      "requests": 10,
+      "observations": 28,
       "newToday": 9,
       "statuses": {
         "ok": 7,
-        "not_found": 2
+        "not_found": 3
       }
     },
     {
@@ -928,11 +920,11 @@
     {
       "query": "가림 코코아파우더",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 16,
+      "requests": 6,
+      "observations": 19,
       "newToday": 7,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -968,65 +960,65 @@
     {
       "query": "EZn이지엔 위생 장갑 라이트",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 7,
+      "requests": 5,
+      "observations": 9,
       "newToday": 6,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "not_found": 1
       }
     },
     {
       "query": "[로켓프레시] 파오리 락토스프리 버터 10개입 125g 1개",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 10,
+      "requests": 8,
+      "observations": 11,
       "newToday": 6,
       "statuses": {
         "ok": 2,
-        "not_found": 5
+        "not_found": 6
       }
     },
     {
       "query": "국산 양평 쌀가루 (중력분) 가루미 제빵 글루텐프리",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 18,
+      "requests": 6,
+      "observations": 19,
       "newToday": 6,
       "statuses": {
-        "ok": 4,
+        "ok": 5,
         "option_mismatch": 1
       }
     },
     {
       "query": "그레인랩 검은콩 고칼슘 블랙9곡 두유",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 16,
+      "requests": 9,
+      "observations": 18,
       "newToday": 6,
       "statuses": {
-        "ok": 8
+        "ok": 9
       }
     },
     {
       "query": "네이쳐티 딥초코 2kg 1개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 17,
+      "requests": 7,
+      "observations": 19,
       "newToday": 6,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "not_found": 3
       }
     },
     {
       "query": "네이쳐티 카라멜 1L 10개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 17,
+      "requests": 7,
+      "observations": 19,
       "newToday": 6,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -1042,11 +1034,11 @@
     {
       "query": "리치너츠 건블루베리 미국산 1개 1kg",
       "strategy": "learned",
-      "requests": 9,
-      "observations": 18,
+      "requests": 10,
+      "observations": 20,
       "newToday": 6,
       "statuses": {
-        "ok": 9
+        "ok": 10
       }
     },
     {
@@ -1063,51 +1055,51 @@
     {
       "query": "베트남 로부스타 싱글오리진 홀빈 원두커피 1개 1kg",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 13,
+      "requests": 5,
+      "observations": 16,
       "newToday": 6,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
       "query": "서울팩토리 청포도 에이드",
       "strategy": "learned",
-      "requests": 9,
-      "observations": 21,
+      "requests": 10,
+      "observations": 23,
       "newToday": 6,
       "statuses": {
-        "ok": 9
+        "ok": 10
       }
     },
     {
       "query": "소이비랩 검은콩 저당두유 72개 190ml",
       "strategy": "learned",
-      "requests": 9,
-      "observations": 18,
+      "requests": 10,
+      "observations": 20,
       "newToday": 6,
       "statuses": {
-        "ok": 9
+        "ok": 10
       }
     },
     {
       "query": "엔칸토 한라봉 베이스",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 19,
+      "requests": 7,
+      "observations": 22,
       "newToday": 6,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
       "query": "종이컵 9온스 1000개",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 24,
+      "requests": 9,
+      "observations": 27,
       "newToday": 6,
       "statuses": {
-        "ok": 8
+        "ok": 9
       }
     },
     {
@@ -1143,31 +1135,31 @@
     {
       "query": "코멧 라텍스장갑 100매입",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 17,
+      "requests": 7,
+      "observations": 20,
       "newToday": 6,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
       "query": "토스키 초콜릿 소스 2kg 1개",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 16,
+      "requests": 9,
+      "observations": 18,
       "newToday": 6,
       "statuses": {
-        "ok": 8
+        "ok": 9
       }
     },
     {
       "query": "파이토메이드 고칼슘 & 비타민D 두유 검은콩 24개 190ml",
       "strategy": "learned",
-      "requests": 9,
-      "observations": 19,
+      "requests": 10,
+      "observations": 21,
       "newToday": 6,
       "statuses": {
-        "ok": 9
+        "ok": 10
       }
     },
     {
@@ -1213,11 +1205,11 @@
     {
       "query": "도심커피 베트남 로부스타 G1 원두",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 18,
+      "requests": 7,
+      "observations": 21,
       "newToday": 5,
       "statuses": {
-        "ok": 5,
+        "ok": 6,
         "not_found": 1
       }
     },
@@ -1256,43 +1248,43 @@
     {
       "query": "브론디 플러스 천연펄프 키친타월 150매 8개",
       "strategy": "individual",
-      "requests": 9,
-      "observations": 13,
+      "requests": 10,
+      "observations": 14,
       "newToday": 5,
       "statuses": {
-        "ok": 7,
+        "ok": 8,
         "not_found": 2
       }
     },
     {
       "query": "브리지톡 풀무원 스파클링 플레인 500ml 20개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 11,
+      "requests": 6,
+      "observations": 13,
       "newToday": 5,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
       "query": "아쌈 홍차 티백",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 17,
+      "requests": 9,
+      "observations": 20,
       "newToday": 5,
       "statuses": {
-        "ok": 7,
+        "ok": 8,
         "option_mismatch": 1
       }
     },
     {
       "query": "자연한입 매실청 1개 860ml",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 7,
+      "requests": 6,
+      "observations": 9,
       "newToday": 5,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "not_found": 2
       }
     },
@@ -1309,23 +1301,23 @@
     {
       "query": "카일스 초콜릿 파우더 1kg 2개",
       "strategy": "learned",
-      "requests": 5,
+      "requests": 6,
       "observations": 20,
       "newToday": 5,
       "statuses": {
         "ok": 4,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
       "query": "카일스 코코넛크림 파우더 1kg 1개",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 13,
+      "requests": 4,
+      "observations": 16,
       "newToday": 5,
       "statuses": {
         "not_found": 2,
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -1353,22 +1345,23 @@
     {
       "query": "26년산 국산 우리밀 발아 1개 500g",
       "strategy": "learned",
-      "requests": 7,
-      "observations": 12,
+      "requests": 8,
+      "observations": 13,
       "newToday": 4,
       "statuses": {
         "ok": 6,
-        "option_mismatch": 1
+        "option_mismatch": 2
       }
     },
     {
       "query": "26년산 햇밀 속이 편한 양평 우리밀 통밀가루 박력분 5개 500g",
       "strategy": "individual",
-      "requests": 4,
+      "requests": 5,
       "observations": 11,
       "newToday": 4,
       "statuses": {
-        "ok": 4
+        "ok": 4,
+        "option_mismatch": 1
       }
     },
     {
@@ -1395,11 +1388,11 @@
     {
       "query": "고소한 블렌드 브라질 콜롬비아 인도 원두커피 커피콩 1개 1kg 홀빈(분쇄안함)",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 16,
+      "requests": 7,
+      "observations": 18,
       "newToday": 4,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -1416,32 +1409,32 @@
     {
       "query": "네이쳐티 zero 헤이즐넛 시럽 10개 1L",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 9,
+      "requests": 7,
+      "observations": 11,
       "newToday": 4,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
       "query": "네이쳐티 스트롱민트초코 파우더 10개 1개입 800g",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 14,
+      "requests": 9,
+      "observations": 15,
       "newToday": 4,
       "statuses": {
-        "not_found": 6,
+        "not_found": 7,
         "ok": 2
       }
     },
     {
       "query": "누티푸드 크리머 스위텐드 385g 1개",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 6,
+      "requests": 5,
+      "observations": 7,
       "newToday": 4,
       "statuses": {
-        "option_mismatch": 1,
+        "option_mismatch": 2,
         "ok": 3
       }
     },
@@ -1478,6 +1471,17 @@
       }
     },
     {
+      "query": "레몬즙 1L",
+      "strategy": "individual",
+      "requests": 5,
+      "observations": 10,
+      "newToday": 4,
+      "statuses": {
+        "ok": 4,
+        "not_found": 1
+      }
+    },
+    {
       "query": "리얼 코코아매스 다크초콜릿 300g",
       "strategy": "individual",
       "requests": 6,
@@ -1485,6 +1489,17 @@
       "newToday": 4,
       "statuses": {
         "ok": 6
+      }
+    },
+    {
+      "query": "밋튜브 화이트 미트페이퍼 2개 200매",
+      "strategy": "individual",
+      "requests": 6,
+      "observations": 9,
+      "newToday": 4,
+      "statuses": {
+        "ok": 3,
+        "not_found": 3
       }
     },
     {
@@ -1500,22 +1515,22 @@
     {
       "query": "비에스필 카라멜시럽 펌프증정",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 13,
+      "requests": 6,
+      "observations": 14,
       "newToday": 4,
       "statuses": {
         "ok": 4,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
       "query": "에이투밀크 멸균우유",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 13,
+      "requests": 7,
+      "observations": 14,
       "newToday": 4,
       "statuses": {
-        "ok": 5,
+        "ok": 6,
         "option_mismatch": 1
       }
     },
@@ -1532,21 +1547,21 @@
     {
       "query": "우리차 옥수수수염차",
       "strategy": "learned",
-      "requests": 7,
-      "observations": 14,
+      "requests": 8,
+      "observations": 16,
       "newToday": 4,
       "statuses": {
-        "ok": 7
+        "ok": 8
       }
     },
     {
       "query": "워너빈 베트남 로부스타 G1 원두커피",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 11,
+      "requests": 7,
+      "observations": 12,
       "newToday": 4,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -1631,6 +1646,18 @@
       }
     },
     {
+      "query": "TYP 비닐 컵캐리어 1구 1000매",
+      "strategy": "individual",
+      "requests": 4,
+      "observations": 9,
+      "newToday": 3,
+      "statuses": {
+        "not_found": 1,
+        "option_mismatch": 2,
+        "ok": 1
+      }
+    },
+    {
       "query": "[98파이 아이스컵+돔리드세트]에코윌 일회용 600개 600ml 1세트",
       "strategy": "learned",
       "requests": 8,
@@ -1683,13 +1710,13 @@
     {
       "query": "너츠그램 아몬드슬라이스 1kg 1개",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 7,
+      "requests": 6,
+      "observations": 9,
       "newToday": 3,
       "statuses": {
         "not_found": 3,
         "option_mismatch": 1,
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -1705,22 +1732,22 @@
     {
       "query": "네이처모아 클래식 코코아파우더 150g 1개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 9,
+      "requests": 7,
+      "observations": 12,
       "newToday": 3,
       "statuses": {
-        "ok": 5,
+        "ok": 6,
         "not_found": 1
       }
     },
     {
       "query": "네이처컨테이너 일회용 개별포장 주황 스트로우 21cm 빨대 500개입 1개",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 10,
+      "requests": 7,
+      "observations": 11,
       "newToday": 3,
       "statuses": {
-        "ok": 5,
+        "ok": 6,
         "not_found": 1
       }
     },
@@ -1747,11 +1774,11 @@
     {
       "query": "네이쳐티 패션후르츠에이드 베이스",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 7,
+      "requests": 8,
+      "observations": 8,
       "newToday": 3,
       "statuses": {
-        "ok": 6,
+        "ok": 7,
         "not_found": 1
       }
     },
@@ -1769,11 +1796,11 @@
     {
       "query": "녹차수도보성 산 녹차 티백",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 13,
+      "requests": 7,
+      "observations": 15,
       "newToday": 3,
       "statuses": {
-        "not_found": 1,
+        "not_found": 2,
         "ok": 5
       }
     },
@@ -1821,42 +1848,43 @@
     {
       "query": "대한다업 보성에서 자란 블랙 보리차",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 8,
+      "requests": 6,
+      "observations": 10,
       "newToday": 3,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
       "query": "대한다업 옥수수차",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 10,
+      "requests": 7,
+      "observations": 11,
       "newToday": 3,
       "statuses": {
         "ok": 5,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
       "query": "대한다업 우엉차 1g 25개 100개입",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 11,
+      "requests": 9,
+      "observations": 12,
       "newToday": 3,
       "statuses": {
-        "ok": 8
+        "ok": 8,
+        "not_found": 1
       }
     },
     {
       "query": "덴마크 신선한 저지방 &",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 5,
+      "requests": 4,
+      "observations": 6,
       "newToday": 3,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -1936,22 +1964,22 @@
     {
       "query": "매드바닐라 리치 바닐라 시럽 홀빈 1개 300ml",
       "strategy": "individual",
-      "requests": 9,
-      "observations": 9,
+      "requests": 10,
+      "observations": 10,
       "newToday": 3,
       "statuses": {
-        "not_found": 9
+        "not_found": 10
       }
     },
     {
       "query": "매일두유 99.9 플레인 190ml 24개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 6,
+      "requests": 7,
+      "observations": 7,
       "newToday": 3,
       "statuses": {
         "ok": 5,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
@@ -1966,35 +1994,24 @@
       }
     },
     {
-      "query": "밋튜브 화이트 미트페이퍼 2개 200매",
-      "strategy": "individual",
-      "requests": 5,
-      "observations": 7,
-      "newToday": 3,
-      "statuses": {
-        "ok": 2,
-        "not_found": 3
-      }
-    },
-    {
       "query": "방수 라벨 스티커 1000매",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 9,
+      "requests": 6,
+      "observations": 11,
       "newToday": 3,
       "statuses": {
-        "not_found": 3,
+        "not_found": 4,
         "ok": 2
       }
     },
     {
       "query": "버블펄스 타피오카 블랙 펄",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 10,
+      "requests": 4,
+      "observations": 13,
       "newToday": 3,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -2010,11 +2027,11 @@
     {
       "query": "베버시티 파인애플베이스 1kg 1개",
       "strategy": "learned",
-      "requests": 9,
-      "observations": 10,
+      "requests": 10,
+      "observations": 12,
       "newToday": 3,
       "statuses": {
-        "ok": 9
+        "ok": 10
       }
     },
     {
@@ -2104,11 +2121,11 @@
     {
       "query": "서울팩토리 자몽에이드",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 9,
+      "requests": 6,
+      "observations": 11,
       "newToday": 3,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -2134,11 +2151,11 @@
     {
       "query": "아쌈 CTC BP 밀크티 카페용 대용량 아만프리미엄티 1kg 1개입 1개",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 8,
+      "requests": 5,
+      "observations": 11,
       "newToday": 3,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -2155,11 +2172,11 @@
     {
       "query": "야스티 순 땅콩버터 크리미 100% 무첨가 500g 1개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 7,
+      "requests": 6,
+      "observations": 8,
       "newToday": 3,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -2196,11 +2213,11 @@
     {
       "query": "엔칸토 바나나라떼 파우더 1개 1개입 1kg",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 12,
+      "requests": 7,
+      "observations": 13,
       "newToday": 3,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -2226,11 +2243,11 @@
     {
       "query": "와치아테 멸균우유 1.5% 1L 4개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 12,
+      "requests": 7,
+      "observations": 14,
       "newToday": 3,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -2319,13 +2336,13 @@
     {
       "query": "이노라이즈 프리미엄 초콜릿파우더 32% 2개 500g",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 9,
+      "requests": 8,
+      "observations": 11,
       "newToday": 3,
       "statuses": {
         "option_mismatch": 1,
         "not_found": 4,
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -2352,11 +2369,11 @@
     {
       "query": "제이넛터 무가당 100% 땅콩버터 크런치 2개 500g",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 8,
+      "requests": 7,
+      "observations": 10,
       "newToday": 3,
       "statuses": {
-        "ok": 5,
+        "ok": 6,
         "not_found": 1
       }
     },
@@ -2415,11 +2432,11 @@
     {
       "query": "청년농원 저온가공 우엉차 삼각티백 50개입 1개 1g",
       "strategy": "learned",
-      "requests": 7,
-      "observations": 8,
+      "requests": 8,
+      "observations": 9,
       "newToday": 3,
       "statuses": {
-        "ok": 7
+        "ok": 8
       }
     },
     {
@@ -2455,11 +2472,11 @@
     {
       "query": "케냐 AA 스페셜티 더클린 커피 곰팡이 독소 free 300g 1개 홀빈(분쇄안함)",
       "strategy": "learned",
-      "requests": 8,
-      "observations": 9,
+      "requests": 9,
+      "observations": 10,
       "newToday": 3,
       "statuses": {
-        "ok": 8
+        "ok": 9
       }
     },
     {
@@ -2485,22 +2502,22 @@
     {
       "query": "클로에코 6mm 21cm PHA 빨대 개별포장 화이트 해양분해",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 9,
+      "requests": 7,
+      "observations": 12,
       "newToday": 3,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "not_found": 3
       }
     },
     {
       "query": "태국 무가당 카네이션 쿠킹 앤 베이커리 연유 1kg",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 6,
+      "requests": 4,
+      "observations": 7,
       "newToday": 3,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -2516,11 +2533,11 @@
     {
       "query": "토스키 스트로베리 시럽 1L 1개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 6,
+      "requests": 7,
+      "observations": 7,
       "newToday": 3,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -2567,12 +2584,12 @@
     {
       "query": "파베글라스 무가당 카카오매스 다크초콜릿",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 12,
+      "requests": 9,
+      "observations": 13,
       "newToday": 3,
       "statuses": {
         "not_found": 5,
-        "option_mismatch": 2,
+        "option_mismatch": 3,
         "ok": 1
       }
     },
@@ -2599,22 +2616,22 @@
     {
       "query": "프리미어스티 스탠디팩 아쌈 CTC 100g 1개",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 7,
+      "requests": 7,
+      "observations": 9,
       "newToday": 3,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "option_mismatch": 3
       }
     },
     {
       "query": "프리미엄 뉴바닐라 파우더 1kg 1개입 1개",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 4,
+      "requests": 4,
+      "observations": 7,
       "newToday": 3,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -2682,11 +2699,11 @@
     {
       "query": "( 1 + 1 ) 메이크센스 방수 라벨 스티커 네임 견출지 520개 2개입 화이트",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 6,
+      "requests": 4,
+      "observations": 8,
       "newToday": 2,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -2713,23 +2730,12 @@
     {
       "query": "KP 92파이 16온스 490ml 아이스컵 국산형 투명 PET 1박스 1000개",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 7,
+      "requests": 6,
+      "observations": 8,
       "newToday": 2,
       "statuses": {
         "not_found": 1,
-        "ok": 4
-      }
-    },
-    {
-      "query": "TYP 비닐 컵캐리어 1구 1000매",
-      "strategy": "individual",
-      "requests": 3,
-      "observations": 6,
-      "newToday": 2,
-      "statuses": {
-        "not_found": 1,
-        "option_mismatch": 2
+        "ok": 5
       }
     },
     {
@@ -2810,34 +2816,34 @@
     {
       "query": "냅킨공장 칵테일감사 튤립 냅킨 화이트 5개 3000개",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 10,
+      "requests": 9,
+      "observations": 12,
       "newToday": 2,
       "statuses": {
         "option_mismatch": 1,
         "not_found": 4,
-        "ok": 3
+        "ok": 4
       }
     },
     {
       "query": "너츠그램 아몬드슬라이스",
       "strategy": "individual",
-      "requests": 3,
+      "requests": 4,
       "observations": 3,
       "newToday": 2,
       "statuses": {
-        "not_found": 2,
+        "not_found": 3,
         "ok": 1
       }
     },
     {
       "query": "넛츠그린 무가당 아몬드버터 크런치 200g 1개",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 2,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -2885,11 +2891,12 @@
     {
       "query": "네이처컨테이너 일회용 개별포장 주황 500개입 1개",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 2,
+      "requests": 2,
+      "observations": 3,
       "newToday": 2,
       "statuses": {
-        "option_mismatch": 1
+        "option_mismatch": 1,
+        "not_found": 1
       }
     },
     {
@@ -2917,11 +2924,11 @@
     {
       "query": "네이쳐티 넘치는복숭아 베이스 2개 1kg",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 8,
+      "requests": 9,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "option_mismatch": 4,
+        "option_mismatch": 5,
         "not_found": 4
       }
     },
@@ -2940,11 +2947,11 @@
     {
       "query": "네이쳐티 얼그레이 밀크티 파우더 1kg 1개",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 8,
+      "requests": 7,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "not_found": 2,
+        "not_found": 3,
         "option_mismatch": 3,
         "ok": 1
       }
@@ -3024,11 +3031,11 @@
     {
       "query": "대한다업 유기농 보성 현미 녹차 100개입",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 8,
+      "requests": 5,
+      "observations": 10,
       "newToday": 2,
       "statuses": {
-        "ok": 1,
+        "ok": 2,
         "not_found": 3
       }
     },
@@ -3066,11 +3073,11 @@
     {
       "query": "대한다업 캐모마일차 1g 10개 100개입",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 2,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "not_found": 1
       }
     },
@@ -3109,11 +3116,11 @@
     {
       "query": "더블데이 리치 고구마 라떼 파우더 1개 800g 1개입",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 9,
+      "requests": 7,
+      "observations": 10,
       "newToday": 2,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -3151,11 +3158,11 @@
     {
       "query": "라벨스티커 유통기한 소비기한 식품관리 스티커 방수재질 1롤1000매",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 4,
+      "requests": 4,
+      "observations": 6,
       "newToday": 2,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -3177,17 +3184,6 @@
       "newToday": 2,
       "statuses": {
         "ok": 6
-      }
-    },
-    {
-      "query": "레몬즙 1L",
-      "strategy": "individual",
-      "requests": 4,
-      "observations": 7,
-      "newToday": 2,
-      "statuses": {
-        "ok": 3,
-        "not_found": 1
       }
     },
     {
@@ -3224,11 +3220,11 @@
     {
       "query": "링티 제로 에너지 스파클링 레몬라임맛 24개 500ml",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 7,
+      "requests": 8,
+      "observations": 8,
       "newToday": 2,
       "statuses": {
-        "ok": 7
+        "ok": 8
       }
     },
     {
@@ -3254,11 +3250,11 @@
     {
       "query": "모카씨엔티 아이스티 레몬맛 분말 14g 40개입 5개",
       "strategy": "learned",
-      "requests": 7,
-      "observations": 8,
+      "requests": 8,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "ok": 7
+        "ok": 8
       }
     },
     {
@@ -3316,12 +3312,12 @@
     {
       "query": "배대감 국산 볶음콩가루",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 6,
+      "requests": 4,
+      "observations": 7,
       "newToday": 2,
       "statuses": {
         "ok": 1,
-        "not_found": 2
+        "not_found": 3
       }
     },
     {
@@ -3357,11 +3353,11 @@
     {
       "query": "브로일링커피 화로 블렌드 Brazier 1개 1kg",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 2,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -3397,11 +3393,11 @@
     {
       "query": "비비드유 라벨스티커 방수 다용도 잘떨어지는 1개 500개입",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 7,
+      "requests": 5,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "ok": 3,
+        "ok": 4,
         "not_found": 1
       }
     },
@@ -3450,11 +3446,11 @@
     {
       "query": "샷 시럽 헤이즐넛 1000ml",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 3,
+      "requests": 3,
+      "observations": 6,
       "newToday": 2,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -3501,11 +3497,11 @@
     {
       "query": "세일즈카페 다크초콜릿 시그니쳐 블렌드 에스프레소 분쇄 1kg 5개",
       "strategy": "learned",
-      "requests": 7,
-      "observations": 9,
+      "requests": 8,
+      "observations": 10,
       "newToday": 2,
       "statuses": {
-        "ok": 6,
+        "ok": 7,
         "not_found": 1
       }
     },
@@ -3543,11 +3539,11 @@
     {
       "query": "쏘굿 오트 언스위트 밀크 1L 3개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 13,
+      "requests": 7,
+      "observations": 15,
       "newToday": 2,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -3627,12 +3623,12 @@
     {
       "query": "앵커 버터 (냉동) 100g 1개",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 8,
+      "requests": 9,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
         "not_found": 3,
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -3669,11 +3665,11 @@
     {
       "query": "에티오피아 예가체프 시다모 네추럴 커피 원두 로스팅 홀빈 분쇄안함 500g 1개",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 2,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -3710,11 +3706,22 @@
     {
       "query": "엘리펀트앤썬 태국 저당 코코넛밀크(코코넛추출물 85%) 6개 400ml",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 8,
+      "requests": 7,
+      "observations": 10,
       "newToday": 2,
       "statuses": {
-        "ok": 6
+        "ok": 7
+      }
+    },
+    {
+      "query": "오곡형제 쪄서 볶은 국산 콩가루 콩고물 떡고물 인절미가루 1개 500g",
+      "strategy": "individual",
+      "requests": 5,
+      "observations": 6,
+      "newToday": 2,
+      "statuses": {
+        "ok": 4,
+        "not_found": 1
       }
     },
     {
@@ -3761,21 +3768,21 @@
     {
       "query": "워너빈 에티오피아 예가체프 G4 원두커피 홀빈(분쇄안함) 1kg 1개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 6,
+      "requests": 6,
+      "observations": 7,
       "newToday": 2,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
       "query": "워너빈 온두라스 코판 SHG 원두커피 1kg 1개",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 8,
+      "requests": 7,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -3813,12 +3820,13 @@
     {
       "query": "이너블릭 볶은 우엉차 삼각티백 1g 100개입 5개",
       "strategy": "learned",
-      "requests": 7,
+      "requests": 8,
       "observations": 8,
       "newToday": 2,
       "statuses": {
         "ok": 6,
-        "not_found": 1
+        "not_found": 1,
+        "api_error": 1
       }
     },
     {
@@ -3855,22 +3863,23 @@
     {
       "query": "인도네시아 프리미엄 로브스타 저렴하고 맛있고 고소한 1개 1kg 홀빈(분쇄안함)",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 11,
+      "requests": 5,
+      "observations": 14,
       "newToday": 2,
       "statuses": {
         "ok": 3,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
       "query": "일자빨대 블랙 개별포장 500개입",
       "strategy": "learned",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 4,
       "newToday": 2,
       "statuses": {
-        "not_found": 2
+        "not_found": 2,
+        "ok": 1
       }
     },
     {
@@ -3884,13 +3893,23 @@
       }
     },
     {
-      "query": "잠바주스 스파클링 워터 만다린 20개 500ml",
+      "query": "자연정미 유기농 비정제 원당 설탕 1개 5kg",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 2,
       "statuses": {
-        "ok": 3
+        "ok": 4
+      }
+    },
+    {
+      "query": "잠바주스 스파클링 워터 만다린 20개 500ml",
+      "strategy": "learned",
+      "requests": 4,
+      "observations": 4,
+      "newToday": 2,
+      "statuses": {
+        "ok": 4
       }
     },
     {
@@ -3968,22 +3987,22 @@
     {
       "query": "청수생약 계피 가루 분말 1kg 1개",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 5,
+      "requests": 4,
+      "observations": 7,
       "newToday": 2,
       "statuses": {
-        "ok": 2,
+        "ok": 3,
         "not_found": 1
       }
     },
     {
       "query": "출출허니 100% 국내산 순수 사양벌꿀 4개 2kg",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 11,
+      "requests": 8,
+      "observations": 13,
       "newToday": 2,
       "statuses": {
-        "ok": 6,
+        "ok": 7,
         "not_found": 1
       }
     },
@@ -4041,11 +4060,11 @@
     {
       "query": "커필드 카라멜 소스",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 19,
+      "requests": 7,
+      "observations": 23,
       "newToday": 2,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -4061,11 +4080,12 @@
     {
       "query": "컬러푸드 옐로우라벨 코코아파우더 2개 500g",
       "strategy": "individual",
-      "requests": 5,
+      "requests": 6,
       "observations": 6,
       "newToday": 2,
       "statuses": {
-        "ok": 5
+        "ok": 5,
+        "option_mismatch": 1
       }
     },
     {
@@ -4124,11 +4144,11 @@
     {
       "query": "테틀리 얼그레이티 2g 100개입 1개",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 7,
+      "requests": 7,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "ok": 6
+        "ok": 7
       }
     },
     {
@@ -4145,23 +4165,23 @@
     {
       "query": "토스키 레몬 시럽 1L 2개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 13,
+      "requests": 6,
+      "observations": 15,
       "newToday": 2,
       "statuses": {
-        "ok": 4,
+        "ok": 5,
         "not_found": 1
       }
     },
     {
       "query": "토스키 카라멜 시럽 1L 3개",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 9,
+      "requests": 7,
+      "observations": 10,
       "newToday": 2,
       "statuses": {
         "ok": 2,
-        "not_found": 4
+        "not_found": 5
       }
     },
     {
@@ -4190,21 +4210,21 @@
     {
       "query": "토스키 피치 시럽",
       "strategy": "learned",
-      "requests": 2,
-      "observations": 5,
+      "requests": 3,
+      "observations": 7,
       "newToday": 2,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
       "query": "투데이넛 아몬드슬라이스 300g 1개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 9,
+      "requests": 6,
+      "observations": 10,
       "newToday": 2,
       "statuses": {
-        "ok": 4,
+        "ok": 5,
         "not_found": 1
       }
     },
@@ -4241,11 +4261,11 @@
     {
       "query": "파오리 기버터 바 200g 1개",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 8,
+      "requests": 9,
+      "observations": 9,
       "newToday": 2,
       "statuses": {
-        "ok": 8
+        "ok": 9
       }
     },
     {
@@ -4261,11 +4281,11 @@
     {
       "query": "푸른들판 블루베리 농축 분말 가루 파우더 불루베리 열매 과일 스무디 파우더 2개 180g",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 5,
+      "requests": 6,
+      "observations": 6,
       "newToday": 2,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -4383,21 +4403,21 @@
     {
       "query": "26년산 햇밀 가정용 속이 편한 양평 우리밀 통밀가루 강력분 500g 1개",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 10,
+      "requests": 6,
+      "observations": 12,
       "newToday": 1,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
       "query": "CONA 프리미엄 바닐라 파우더 1kg 1개입 1개",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -4455,12 +4475,12 @@
     {
       "query": "VOTEM 히비스커스 삼각티백",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 4,
+      "requests": 4,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
         "option_mismatch": 1,
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -4486,11 +4506,11 @@
     {
       "query": "[베렉스커피] 디카페인 콜롬비아 수프리모 슈가케인 너티초코 원두 1개 500g",
       "strategy": "learned",
-      "requests": 6,
-      "observations": 9,
+      "requests": 7,
+      "observations": 11,
       "newToday": 1,
       "statuses": {
-        "ok": 5,
+        "ok": 6,
         "not_found": 1
       }
     },
@@ -4535,14 +4555,25 @@
       }
     },
     {
+      "query": "고려인삼 사양벌꿀 750g 2개",
+      "strategy": "individual",
+      "requests": 2,
+      "observations": 2,
+      "newToday": 1,
+      "statuses": {
+        "option_mismatch": 1,
+        "ok": 1
+      }
+    },
+    {
       "query": "골든브릭스 크림 바닐라 소스 1개 2kg",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 4,
+      "requests": 4,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
         "not_found": 1,
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -4580,11 +4611,11 @@
     {
       "query": "꿀 1kg",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 8,
+      "requests": 4,
+      "observations": 11,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -4642,22 +4673,22 @@
     {
       "query": "네이처모아 코코아 다크 컴파운드 초코칩 200g 1개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 9,
+      "requests": 6,
+      "observations": 13,
       "newToday": 1,
       "statuses": {
-        "ok": 4,
+        "ok": 5,
         "not_found": 1
       }
     },
     {
       "query": "네이쳐티 넘치는 블루베리 베이스",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 8,
+      "requests": 4,
+      "observations": 10,
       "newToday": 1,
       "statuses": {
-        "ok": 2,
+        "ok": 3,
         "not_found": 1
       }
     },
@@ -4735,6 +4766,16 @@
       }
     },
     {
+      "query": "다크 로스팅 원두 1kg",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 3,
+      "newToday": 1,
+      "statuses": {
+        "not_found": 1
+      }
+    },
+    {
       "query": "닥터루트 페퍼민트 삼각티백 1.2g 100개입 1개",
       "strategy": "individual",
       "requests": 2,
@@ -4799,22 +4840,22 @@
     {
       "query": "대한다업 유기농 보성말차 100g 10개",
       "strategy": "individual",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 1,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
       "query": "대한다업 캐모마일차",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 4,
+      "requests": 6,
+      "observations": 5,
       "newToday": 1,
       "statuses": {
         "not_found": 1,
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -4864,11 +4905,11 @@
     {
       "query": "덴마크 신선한 저지방 & 칼슘 1A등급 올데이 밀크",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -4894,11 +4935,11 @@
     {
       "query": "래빗커피 하우스 블렌드 브라질 콜롬비아 원두커피 1개 500g 홀빈(분쇄안함)",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -4924,12 +4965,12 @@
     {
       "query": "리치너츠 칠레산 건포도 1kg",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 5,
+      "requests": 5,
+      "observations": 7,
       "newToday": 1,
       "statuses": {
         "option_mismatch": 3,
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -5040,11 +5081,11 @@
     {
       "query": "모카씨엔티 아이스티 복숭아 14g 40개입 1개",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 1,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -5081,11 +5122,12 @@
     {
       "query": "발로나 무가당 코코아파우더 무설탕 카카오파우더 3개 1개입 100g",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 6,
+      "requests": 5,
+      "observations": 7,
       "newToday": 1,
       "statuses": {
-        "ok": 4
+        "ok": 4,
+        "not_found": 1
       }
     },
     {
@@ -5112,11 +5154,11 @@
     {
       "query": "베이킹&토핑 미니 마쉬멜로 1개 500g",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 5,
+      "requests": 5,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -5165,11 +5207,11 @@
     {
       "query": "브릭글로 엠보싱 비닐 위생장갑 도톰형",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 5,
+      "requests": 5,
+      "observations": 7,
       "newToday": 1,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -5185,11 +5227,11 @@
     {
       "query": "비정제 사탕수수 원당 지퍼백 3kg 1개",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 5,
+      "requests": 6,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -5257,11 +5299,11 @@
     {
       "query": "삼육두유 바리스타 두유 950ml 12개",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -5360,11 +5402,11 @@
     {
       "query": "소다미 매실원액 1L 1개",
       "strategy": "learned",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 3,
       "newToday": 1,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -5420,11 +5462,11 @@
     {
       "query": "아이팩피앤디 107파이 돔리드 PET 컵뚜껑 국산 투명 1박스 500개입 돔 뚜껑",
       "strategy": "individual",
-      "requests": 9,
+      "requests": 10,
       "observations": 4,
       "newToday": 1,
       "statuses": {
-        "not_found": 9
+        "not_found": 10
       }
     },
     {
@@ -5471,11 +5513,11 @@
     {
       "query": "에코윌 PLA빨대 개별포장 7 21 커피주스용 1개 5000개입",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 3,
+      "requests": 3,
+      "observations": 5,
       "newToday": 1,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -5532,13 +5574,23 @@
       }
     },
     {
-      "query": "엔칸토 허니자몽블랙티 음료베이스 1개 1.8kg",
-      "strategy": "individual",
-      "requests": 6,
-      "observations": 9,
+      "query": "엔칸토 청포도 베이스 1.8kg 1개",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
-        "not_found": 4,
+        "ok": 1
+      }
+    },
+    {
+      "query": "엔칸토 허니자몽블랙티 음료베이스 1개 1.8kg",
+      "strategy": "individual",
+      "requests": 7,
+      "observations": 10,
+      "newToday": 1,
+      "statuses": {
+        "not_found": 5,
         "option_mismatch": 2
       }
     },
@@ -5560,17 +5612,6 @@
       "newToday": 1,
       "statuses": {
         "ok": 4
-      }
-    },
-    {
-      "query": "오곡형제 쪄서 볶은 국산 콩가루 콩고물 떡고물 인절미가루 1개 500g",
-      "strategy": "individual",
-      "requests": 4,
-      "observations": 4,
-      "newToday": 1,
-      "statuses": {
-        "ok": 3,
-        "not_found": 1
       }
     },
     {
@@ -5597,12 +5638,12 @@
     {
       "query": "오프라이스 고칼슘 검은콩두유 190ml 20개",
       "strategy": "individual",
-      "requests": 5,
+      "requests": 6,
       "observations": 5,
       "newToday": 1,
       "statuses": {
         "ok": 3,
-        "not_found": 2
+        "not_found": 3
       }
     },
     {
@@ -5619,12 +5660,12 @@
     {
       "query": "우리차 우엉차 1g 100개입 15개",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 3,
+      "requests": 5,
+      "observations": 5,
       "newToday": 1,
       "statuses": {
         "not_found": 1,
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -5711,22 +5752,22 @@
     {
       "query": "이노라이즈 이노미 고구마 파우더 1kg",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 5,
+      "requests": 4,
+      "observations": 8,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
       "query": "이노라이즈 이노미 그린티 파우더 1kg",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 6,
+      "requests": 7,
+      "observations": 9,
       "newToday": 1,
       "statuses": {
         "not_found": 2,
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -5796,12 +5837,12 @@
     {
       "query": "자스민 티백 100개입",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 7,
+      "requests": 4,
+      "observations": 8,
       "newToday": 1,
       "statuses": {
         "option_mismatch": 1,
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -5814,16 +5855,6 @@
         "not_found": 2,
         "option_mismatch": 5,
         "ok": 1
-      }
-    },
-    {
-      "query": "자연정미 유기농 비정제 원당 설탕 1개 5kg",
-      "strategy": "learned",
-      "requests": 3,
-      "observations": 3,
-      "newToday": 1,
-      "statuses": {
-        "ok": 3
       }
     },
     {
@@ -5861,11 +5892,11 @@
     {
       "query": "제이디팩 자바라 빨대 7*250mm 검정 벌크포장 500개",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 3,
       "newToday": 1,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -5944,11 +5975,11 @@
     {
       "query": "카일스 블랙티 파우더 500g 1개",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 12,
+      "requests": 4,
+      "observations": 13,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -5975,12 +6006,12 @@
     {
       "query": "카페57 상온 자몽 베이스",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 5,
+      "requests": 6,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
         "not_found": 4,
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -6049,12 +6080,12 @@
     {
       "query": "코에코에 프렌즈블랜드 스페셜티 원두 1개 1kg",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 1,
       "statuses": {
         "option_mismatch": 1,
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -6080,11 +6111,11 @@
     {
       "query": "콜롬비아 엑셀소 디카페인 마운틴 워터 500g 1개",
       "strategy": "learned",
-      "requests": 5,
-      "observations": 5,
+      "requests": 6,
+      "observations": 6,
       "newToday": 1,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -6111,12 +6142,12 @@
     {
       "query": "키친타월 12롤",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 5,
+      "requests": 4,
+      "observations": 7,
       "newToday": 1,
       "statuses": {
         "ok": 1,
-        "not_found": 2
+        "not_found": 3
       }
     },
     {
@@ -6164,22 +6195,22 @@
     {
       "query": "토스키 시럽",
       "strategy": "learned",
-      "requests": 2,
-      "observations": 4,
+      "requests": 3,
+      "observations": 7,
       "newToday": 1,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
       "query": "토스키 초콜렛향 시럽 1L 6개",
       "strategy": "individual",
-      "requests": 9,
+      "requests": 10,
       "observations": 3,
       "newToday": 1,
       "statuses": {
         "option_mismatch": 7,
-        "not_found": 2
+        "not_found": 3
       }
     },
     {
@@ -6195,11 +6226,11 @@
     {
       "query": "토스키 코코넛 시럽 1L 3개",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 1,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -6247,11 +6278,11 @@
     {
       "query": "파오리 가염버터 10p 125g 2개",
       "strategy": "individual",
-      "requests": 6,
-      "observations": 7,
+      "requests": 7,
+      "observations": 8,
       "newToday": 1,
       "statuses": {
-        "ok": 1,
+        "ok": 2,
         "not_found": 5
       }
     },
@@ -6339,11 +6370,11 @@
     {
       "query": "피비에스투 깨끗한 비정제원당 3kg 2개",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 3,
+      "requests": 8,
+      "observations": 5,
       "newToday": 1,
       "statuses": {
-        "option_mismatch": 5,
+        "option_mismatch": 6,
         "not_found": 2
       }
     },
@@ -6370,11 +6401,11 @@
     {
       "query": "한끼공간 햇 아몬드슬라이스 2개 800g",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 1,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -6402,11 +6433,11 @@
     {
       "query": "후버 100% NFC 착즙 레몬즙 2개 1L",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 7,
+      "requests": 5,
+      "observations": 8,
       "newToday": 1,
       "statuses": {
-        "ok": 2,
+        "ok": 3,
         "not_found": 2
       }
     },
@@ -6424,12 +6455,12 @@
     {
       "query": "히비스커스 티백 100개입",
       "strategy": "learned",
-      "requests": 4,
+      "requests": 5,
       "observations": 6,
       "newToday": 1,
       "statuses": {
         "ok": 3,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
@@ -6548,11 +6579,12 @@
     {
       "query": "[로켓프레시] 네이쳐티 블랙 타피오카 즉석컵펄(냉동) 720g 1개",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 3,
+      "requests": 2,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
-        "ok": 1
+        "ok": 1,
+        "option_mismatch": 1
       }
     },
     {
@@ -6588,21 +6620,21 @@
     {
       "query": "colorfood 코코아 파우더 300g",
       "strategy": "learned",
-      "requests": 2,
-      "observations": 4,
+      "requests": 3,
+      "observations": 5,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
       "query": "개별포장 일자빨대 블랙",
       "strategy": "individual",
-      "requests": 8,
-      "observations": 7,
+      "requests": 9,
+      "observations": 8,
       "newToday": 0,
       "statuses": {
-        "not_found": 6,
+        "not_found": 7,
         "option_mismatch": 2
       }
     },
@@ -6632,21 +6664,11 @@
     {
       "query": "고려인삼 사양벌꿀",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 3,
+      "requests": 2,
+      "observations": 5,
       "newToday": 0,
       "statuses": {
-        "ok": 1
-      }
-    },
-    {
-      "query": "고려인삼 사양벌꿀 750g 2개",
-      "strategy": "individual",
-      "requests": 1,
-      "observations": 0,
-      "newToday": 0,
-      "statuses": {
-        "option_mismatch": 1
+        "ok": 2
       }
     },
     {
@@ -6693,11 +6715,11 @@
     {
       "query": "국산 볶은 결명자차 HACCP 인증 생분해 삼각티백 1g 2개 30개입",
       "strategy": "learned",
-      "requests": 2,
-      "observations": 4,
+      "requests": 3,
+      "observations": 6,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -6733,23 +6755,23 @@
     {
       "query": "그라도스커피 달콤한 블렌드 콜롬비아 과테말라 1개 1kg",
       "strategy": "individual",
-      "requests": 6,
+      "requests": 7,
       "observations": 3,
       "newToday": 0,
       "statuses": {
         "not_found": 1,
         "ok": 2,
-        "option_mismatch": 3
+        "option_mismatch": 4
       }
     },
     {
       "query": "그라도스커피 스페셜 블렌드 브라질 콜롬비아 에티오피아",
       "strategy": "individual",
-      "requests": 4,
-      "observations": 4,
+      "requests": 5,
+      "observations": 5,
       "newToday": 0,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -6775,11 +6797,11 @@
     {
       "query": "그린버블스 생분해 옥수수빨대 100개",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 3,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -6835,21 +6857,21 @@
     {
       "query": "넛츠피아 아몬드 슬라이스 150g 2개",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
       "query": "넛츠피아 피칸 분태",
       "strategy": "individual",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -6895,12 +6917,12 @@
     {
       "query": "네이쳐티 초코렛파우더 800g 1개 1개입",
       "strategy": "individual",
-      "requests": 3,
-      "observations": 3,
+      "requests": 4,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
         "option_mismatch": 2,
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -6936,11 +6958,11 @@
     {
       "query": "녹차 라떼 파우더 1kg",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 6,
+      "requests": 4,
+      "observations": 7,
       "newToday": 0,
       "statuses": {
-        "ok": 2,
+        "ok": 3,
         "not_found": 1
       }
     },
@@ -7061,11 +7083,12 @@
     {
       "query": "닥터루트 페퍼민트 삼각티백 1.2g 100개입 1개",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 0,
+      "requests": 2,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "option_mismatch": 1
+        "option_mismatch": 1,
+        "ok": 1
       }
     },
     {
@@ -7091,22 +7114,22 @@
     {
       "query": "대한다업 데일리 말차 바닐라 라떼 20g 1개 10개입",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 3,
+      "requests": 3,
+      "observations": 5,
       "newToday": 0,
       "statuses": {
-        "not_found": 1,
+        "not_found": 2,
         "ok": 1
       }
     },
     {
       "query": "대한다업 보성에서 자란 블랙 1.5g 60개입 1개",
       "strategy": "individual",
-      "requests": 7,
-      "observations": 0,
+      "requests": 8,
+      "observations": 1,
       "newToday": 0,
       "statuses": {
-        "not_found": 7
+        "not_found": 8
       }
     },
     {
@@ -7164,21 +7187,21 @@
     {
       "query": "더 진한 자스민차 생분해 삼각티백 PLA원단",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
       "query": "더바른상회 아몬드 슬라이스 800g",
       "strategy": "learned",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -7194,11 +7217,11 @@
     {
       "query": "더블데이 옐로우패션 복숭아 요거트 파우더 10개 800g",
       "strategy": "individual",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -7286,11 +7309,11 @@
     {
       "query": "딥플러스 헤이즐넛 시럽 1L 1개",
       "strategy": "learned",
-      "requests": 4,
-      "observations": 11,
+      "requests": 5,
+      "observations": 13,
       "newToday": 0,
       "statuses": {
-        "ok": 4
+        "ok": 5
       }
     },
     {
@@ -7307,11 +7330,11 @@
     {
       "query": "레드 개별포장 11mm 25cm 친환경PLA 롱빨대 국내생산",
       "strategy": "individual",
-      "requests": 5,
-      "observations": 6,
+      "requests": 6,
+      "observations": 7,
       "newToday": 0,
       "statuses": {
-        "ok": 5
+        "ok": 6
       }
     },
     {
@@ -7327,11 +7350,11 @@
     {
       "query": "리얼 코코아매스 다크초콜릿 300g",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 4,
+      "requests": 4,
+      "observations": 5,
       "newToday": 0,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -7388,31 +7411,32 @@
     {
       "query": "문경 오미담 오미자청 1L",
       "strategy": "individual",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
       "query": "물 한방울 안 넣은 하동 황제 황매실청 특허 유산균 함유 1개 1L",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 3,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 2,
+        "option_mismatch": 1
       }
     },
     {
       "query": "미디엄로스트 신맛 없는 구수한 커피 원두 로스팅 홀빈 분쇄안함 1개 500g",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 3,
+      "requests": 3,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -7479,11 +7503,11 @@
     {
       "query": "배대감 대용량 국산 고소한 미숫가루 2kg 1개",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 1,
+      "requests": 3,
+      "observations": 2,
       "newToday": 0,
       "statuses": {
-        "ok": 1,
+        "ok": 2,
         "option_mismatch": 1
       }
     },
@@ -7550,11 +7574,11 @@
     {
       "query": "사자팩 일회용 누운수저세트 (수저+나무젓가락) 1개 50개",
       "strategy": "individual",
-      "requests": 9,
+      "requests": 10,
       "observations": 0,
       "newToday": 0,
       "statuses": {
-        "not_found": 9
+        "not_found": 10
       }
     },
     {
@@ -7576,6 +7600,16 @@
       "statuses": {
         "option_mismatch": 8,
         "not_found": 1
+      }
+    },
+    {
+      "query": "사조동아원 맥선 박력다목적용 밀가루 20kg 1개",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 2,
+      "newToday": 0,
+      "statuses": {
+        "ok": 1
       }
     },
     {
@@ -7772,6 +7806,16 @@
       }
     },
     {
+      "query": "아이팩피앤디 107파이 32온스 PET 아이스컵 국산 투명 1박스 500개입 1L",
+      "strategy": "individual",
+      "requests": 1,
+      "observations": 2,
+      "newToday": 0,
+      "statuses": {
+        "not_found": 1
+      }
+    },
+    {
       "query": "아이팩피앤디 107파이 돔리드 PET 컵뚜껑 국산 투명 1박스 500개입",
       "strategy": "individual",
       "requests": 1,
@@ -7845,11 +7889,11 @@
     {
       "query": "양평 가루미 쌀가루 강력분 1kg",
       "strategy": "individual",
-      "requests": 1,
-      "observations": 3,
+      "requests": 2,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
@@ -7895,12 +7939,12 @@
     {
       "query": "에이투밀크 멸균우유 1L 3개",
       "strategy": "individual",
-      "requests": 6,
+      "requests": 7,
       "observations": 5,
       "newToday": 0,
       "statuses": {
         "ok": 1,
-        "not_found": 5
+        "not_found": 6
       }
     },
     {
@@ -8017,21 +8061,21 @@
     {
       "query": "우유 1L 12개",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 4,
+      "requests": 3,
+      "observations": 6,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
       "query": "워너빈 베트남 로부스타 G1 원두커피 에스프레소(고움) 500g 1개",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 5,
+      "requests": 4,
+      "observations": 7,
       "newToday": 0,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -8057,12 +8101,12 @@
     {
       "query": "유리아 자스민차 삼각티백 1.2g 30개입 1개",
       "strategy": "individual",
-      "requests": 4,
+      "requests": 5,
       "observations": 2,
       "newToday": 0,
       "statuses": {
         "not_found": 1,
-        "option_mismatch": 2,
+        "option_mismatch": 3,
         "ok": 1
       }
     },
@@ -8201,22 +8245,22 @@
     {
       "query": "조은약초 계피 분말 250g 20개",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 2,
+      "requests": 3,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
-        "ok": 1,
+        "ok": 2,
         "not_found": 1
       }
     },
     {
       "query": "조은약초 더 편한 결명자차 진액 560g 10개",
       "strategy": "individual",
-      "requests": 1,
-      "observations": 1,
+      "requests": 2,
+      "observations": 3,
       "newToday": 0,
       "statuses": {
-        "ok": 1
+        "ok": 2
       }
     },
     {
@@ -8291,6 +8335,16 @@
       }
     },
     {
+      "query": "초코 파우더 1kg",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 3,
+      "newToday": 0,
+      "statuses": {
+        "ok": 1
+      }
+    },
+    {
       "query": "친환경 일회용 원형 접시 18cm 1개 50개입",
       "strategy": "individual",
       "requests": 9,
@@ -8304,11 +8358,11 @@
     {
       "query": "친환경PLA빨대 카페용 대용량박스 환경부 인증 EL724 1개 2000개입",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 3,
+      "requests": 3,
+      "observations": 4,
       "newToday": 0,
       "statuses": {
-        "ok": 2
+        "ok": 3
       }
     },
     {
@@ -8329,6 +8383,26 @@
       "newToday": 0,
       "statuses": {
         "option_mismatch": 9
+      }
+    },
+    {
+      "query": "카일스 블루베리 파우더 1kg 1개입 1개",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 0,
+      "newToday": 0,
+      "statuses": {
+        "not_found": 1
+      }
+    },
+    {
+      "query": "카일스 빅고구마 라떼 파우더 500g 1개 1개입",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 1,
+      "newToday": 0,
+      "statuses": {
+        "ok": 1
       }
     },
     {
@@ -8428,11 +8502,11 @@
     {
       "query": "코멧 천연펄프 실속 키친타올 2겹 250매",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 6,
+      "requests": 4,
+      "observations": 9,
       "newToday": 0,
       "statuses": {
-        "ok": 3
+        "ok": 4
       }
     },
     {
@@ -8682,12 +8756,13 @@
     {
       "query": "파베글라스 루미에르 다크초코칩 1kg",
       "strategy": "individual",
-      "requests": 2,
-      "observations": 7,
+      "requests": 3,
+      "observations": 13,
       "newToday": 0,
       "statuses": {
         "not_found": 1,
-        "ok": 1
+        "ok": 1,
+        "option_mismatch": 1
       }
     },
     {
@@ -8754,12 +8829,12 @@
     {
       "query": "포담팩 종이컵홀더 92 98파이 멀티홀더 레드 복주머니",
       "strategy": "learned",
-      "requests": 3,
-      "observations": 8,
+      "requests": 4,
+      "observations": 9,
       "newToday": 0,
       "statuses": {
         "ok": 2,
-        "not_found": 1
+        "not_found": 2
       }
     },
     {
@@ -8800,6 +8875,16 @@
       "newToday": 0,
       "statuses": {
         "ok": 1,
+        "not_found": 1
+      }
+    },
+    {
+      "query": "포담팩 종이컵홀더 아이스 92컵 98컵 멀티홀더 그린 클로버 1개 1000개",
+      "strategy": "learned",
+      "requests": 1,
+      "observations": 1,
+      "newToday": 0,
+      "statuses": {
         "not_found": 1
       }
     },
